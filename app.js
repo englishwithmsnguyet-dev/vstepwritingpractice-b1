@@ -1447,6 +1447,19 @@ function switchStep(stepTarget, options) {
     return;
   }
 
+  // B1 Mandatory Idea Selection Gate: must select exactly 3 ideas per section before leaving Step 1
+  if (targetKey !== 'read' && currentTopic && typeof validateB1IdeaSelection === 'function') {
+    const ideaCheck = validateB1IdeaSelection(currentTopic);
+    if (!ideaCheck.valid) {
+      showToast(`⚠️ Bậc B1 bắt buộc chọn đủ 3 gợi ý cho mỗi phần! ${ideaCheck.missing.join(' • ')}`, 'warning');
+      const card = document.querySelector('.idea-selection-card');
+      if (card && typeof card.scrollIntoView === 'function') {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      return;
+    }
+  }
+
   // Step 4 Pre-Write Confirmation Gate ("Bạn đã hoàn thành BƯỚC 1, 2, 3 chưa?" + real history verification)
   const skipConfirm = Boolean(options && options.skipStep4Confirm);
   const currentUserName = sessionStorage.getItem('current_user_name') || '';
@@ -2313,21 +2326,75 @@ function getSelectedIdeaIndices(topic, groupType) {
   return [0, 1, 2].slice(0, total);
 }
 
+function getTopicIdeaGroupsForB1(topic) {
+  if (!topic || !hasSelectableIdeas(topic)) return { bItems: [], dItems: [] };
+  let details = topic.details;
+  if (!details && topic.approaches && topic.approaches.length > 0) {
+    details = topic.approaches[0].details;
+  }
+  if (!details) return { bItems: [], dItems: [] };
+  const getMaxLen = (obj) => {
+    if (!obj) return 0;
+    const bLen = (obj.benefits || obj.causes || obj.reasons || obj.views || obj.factors || []).length;
+    const dLen = (obj.drawbacks || obj.effects || obj.solutions || obj.problems || obj.measures || []).length;
+    return Math.max(bLen, dLen);
+  };
+  let ideasObj = details.ideas_b1;
+  if (!ideasObj || (getMaxLen(ideasObj) <= 3 && details.ideas_b2 && getMaxLen(details.ideas_b2) > 3)) {
+    ideasObj = details.ideas_b2;
+  }
+  if (!ideasObj) ideasObj = details.ideas_b1 || details.ideas_b2;
+  if (!ideasObj) return { bItems: [], dItems: [] };
+  return {
+    bItems: ideasObj.benefits || ideasObj.causes || ideasObj.reasons || ideasObj.views || ideasObj.factors || [],
+    dItems: ideasObj.drawbacks || ideasObj.effects || ideasObj.solutions || ideasObj.problems || ideasObj.measures || []
+  };
+}
+
+function validateB1IdeaSelection(topic) {
+  if (!topic || !hasSelectableIdeas(topic)) {
+    return { valid: true, missing: [], reqB: 0, reqD: 0, selBCount: 0, selDCount: 0 };
+  }
+  const { bItems, dItems } = getTopicIdeaGroupsForB1(topic);
+  const reqB = bItems.length > 0 ? Math.min(3, bItems.length) : 0;
+  const reqD = dItems.length > 0 ? Math.min(3, dItems.length) : 0;
+  const selB = bItems.length > 0 ? getSelectedIdeaIndices(topic, 'benefits') : [];
+  const selD = dItems.length > 0 ? getSelectedIdeaIndices(topic, 'drawbacks') : [];
+  const missing = [];
+  if (reqB > 0 && selB.length < reqB) {
+    missing.push(`Phần 1 mới chọn ${selB.length}/${reqB} ý (cần chọn thêm ${reqB - selB.length} ý)`);
+  }
+  if (reqD > 0 && selD.length < reqD) {
+    missing.push(`Phần 2 mới chọn ${selD.length}/${reqD} ý (cần chọn thêm ${reqD - selD.length} ý)`);
+  }
+  return {
+    valid: missing.length === 0,
+    missing,
+    reqB,
+    reqD,
+    selBCount: selB.length,
+    selDCount: selD.length
+  };
+}
+
 function toggleIdeaSelection(groupType, index) {
   const topic = currentTopic;
   if (!topic || !hasSelectableIdeas(topic)) return;
+  const { bItems, dItems } = getTopicIdeaGroupsForB1(topic);
+  const groupTotal = groupType === 'benefits' ? bItems.length : dItems.length;
+  const reqCount = Math.min(3, groupTotal);
   const currentSelected = getSelectedIdeaIndices(topic, groupType);
   const exists = currentSelected.includes(index);
   let updated = [];
   if (exists) {
     if (currentSelected.length <= 1) {
-      showToast("Bạn cần giữ ít nhất 1 gợi ý rồi chọn thêm cho đủ 3 gợi ý nhé!", "warning");
+      showToast(`Bậc B1 bắt buộc chọn đủ ${reqCount} gợi ý cho mỗi phần! Hãy chọn thêm ý khác trước khi bỏ bớt nhé.`, "warning");
       return;
     }
     updated = currentSelected.filter(i => i !== index);
   } else {
-    if (currentSelected.length >= 3) {
-      showToast("Mỗi phần chọn tối đa 3 gợi ý! Hãy bỏ tick 1 ý trước nếu bạn muốn đổi sang ý này nhé.", "warning");
+    if (currentSelected.length >= reqCount) {
+      showToast(`Mỗi phần bậc B1 chọn đúng ${reqCount} gợi ý! Hãy bỏ tick 1 ý trước nếu bạn muốn đổi sang ý này nhé.`, "warning");
       return;
     }
     updated = [...currentSelected, index].sort((a, b) => a - b);
@@ -2344,7 +2411,13 @@ function toggleIdeaSelection(groupType, index) {
   }
   renderOutline();
   renderVietnameseOutline();
-  showToast("Đã cập nhật lựa chọn gợi ý!", "info");
+
+  if (updated.length < reqCount) {
+    const need = reqCount - updated.length;
+    showToast(`⚠️ Bạn mới chọn ${updated.length}/${reqCount} gợi ý. Hãy tick thêm ${need} gợi ý nữa cho đủ ${reqCount} ý nhé!`, "warning");
+  } else {
+    showToast(`✅ Đã chọn đủ ${reqCount}/${reqCount} gợi ý cho phần này!`, "success");
+  }
 }
 
 function renderIdeaSelectionComponent(topic) {
@@ -2427,17 +2500,31 @@ function renderIdeaSelectionComponent(topic) {
     }
   }
 
+  const reqB = bItems.length > 0 ? Math.min(3, bItems.length) : 0;
+  const reqD = dItems.length > 0 ? Math.min(3, dItems.length) : 0;
+  const bValid = reqB === 0 || selB.length === reqB;
+  const dValid = reqD === 0 || selD.length === reqD;
+  const allValid = bValid && dValid;
+  const guideDetail = (reqB > 0 && reqD > 0)
+    ? `<strong>${reqB} ${bLabel.toLowerCase()} &amp; ${reqD} ${dLabel.toLowerCase()}</strong>`
+    : `<strong>${reqB} ${bLabel.toLowerCase()}</strong>`;
+
   return `
-    <div class="reading-section-card idea-selection-card" style="margin-bottom: 1.5rem;">
+    <div class="reading-section-card idea-selection-card" style="margin-bottom: 1.5rem;${!allValid ? ' border: 1.5px solid rgba(239, 68, 68, 0.55);' : ''}">
       <div class="idea-selection-header">
         <div>
           <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; flex-wrap: wrap;">
             <h3 style="margin-bottom: 0;">🎯 Tự chọn Gợi ý Luận điểm bạn muốn đưa vào bài viết</h3>
-            <span class="badge" style="background: rgba(99, 102, 241, 0.15); color: var(--accent-primary); font-weight: 700; font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px;">TÙY CHỌN 5 GỢI Ý</span>
+            <span class="badge" style="background: rgba(99, 102, 241, 0.15); color: var(--accent-primary); font-weight: 700; font-size: 0.75rem; padding: 0.2rem 0.65rem; border-radius: 999px;">BẮT BUỘC CHỌN ĐỦ 3 GỢI Ý / PHẦN</span>
           </div>
-          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0;">
-            Học viên được chọn sẵn <strong>3 gợi ý</strong> (và có thể tự do bỏ tick để đổi sang 3 ý mình tự tin nhất). Dàn ý tóm tắt và bài tập diễn đạt (luyện dịch câu) bên dưới sẽ tự động hiển thị theo đúng các ý bạn đã chọn!
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0;">
+            Đối với bậc B1, học viên <strong>bắt buộc chọn đủ ${guideDetail}</strong> (hệ thống chọn sẵn 3 ý — nếu muốn đổi ý khác, hãy bỏ tick 1 ý rồi chọn ý mới cho đủ 3). Dàn ý tóm tắt và bài tập diễn đạt bên dưới sẽ tự động cập nhật theo 3 ý bạn chọn!
           </p>
+          ${!allValid ? `
+            <div style="margin-top: 0.65rem; padding: 0.55rem 0.85rem; border-radius: 10px; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.38); color: #dc2626; font-size: 0.85rem; font-weight: 700;">
+              ⚠️ Bạn chưa chọn đủ 3 gợi ý cho mỗi phần! Hãy tick chọn đủ 3 ý trước khi chuyển sang Bước 2, 3, 4 nhé.
+            </div>
+          ` : ''}
         </div>
       </div>
 
@@ -2448,7 +2535,7 @@ function renderIdeaSelectionComponent(topic) {
               <span class="idea-group-title benefit">
                 <span>${bIcon}</span> ${bLabel}
               </span>
-              <span class="idea-group-badge">Đã chọn: ${selB.length} / ${bItems.length} ý</span>
+              <span class="idea-group-badge" style="${bValid ? 'background: rgba(16, 185, 129, 0.14); color: #059669; border-color: rgba(16, 185, 129, 0.35);' : 'background: rgba(239, 68, 68, 0.14); color: #dc2626; border-color: rgba(239, 68, 68, 0.4);'}">${bValid ? `✓ Đủ ${selB.length}/${reqB} ý` : `⚠️ ${selB.length}/${reqB} ý (thiếu ${reqB - selB.length})`}</span>
             </div>
             ${bItems.map((b, idx) => {
               const isChecked = selB.includes(idx);
@@ -2476,7 +2563,7 @@ function renderIdeaSelectionComponent(topic) {
               <span class="idea-group-title drawback">
                 <span>${dIcon}</span> ${dLabel}
               </span>
-              <span class="idea-group-badge">Đã chọn: ${selD.length} / ${dItems.length} ý</span>
+              <span class="idea-group-badge" style="${dValid ? 'background: rgba(16, 185, 129, 0.14); color: #059669; border-color: rgba(16, 185, 129, 0.35);' : 'background: rgba(239, 68, 68, 0.14); color: #dc2626; border-color: rgba(239, 68, 68, 0.4);'}">${dValid ? `✓ Đủ ${selD.length}/${reqD} ý` : `⚠️ ${selD.length}/${reqD} ý (thiếu ${reqD - selD.length})`}</span>
             </div>
             ${dItems.map((d, idx) => {
               const isChecked = selD.includes(idx);
@@ -7743,6 +7830,12 @@ function getSequentialStepGate(stepKey, catId, topicId, topic) {
     const withVocab = !!(topic && topic.details && topic.details.vocab_step);
 
     const missing = [];
+    if (typeof validateB1IdeaSelection === 'function') {
+      const ideaCheck = validateB1IdeaSelection(topic);
+      if (!ideaCheck.valid) {
+        missing.push(`BƯỚC 01 (Chọn đủ 3 gợi ý/phần): ${ideaCheck.missing.join('; ')}`);
+      }
+    }
     if (!prog.readDone && readSec < 10) {
       missing.push(`BƯỚC 01 (Đọc hiểu đề): cần xem tối thiểu 10 giây (còn ${Math.max(1, 10 - readSec)}s)`);
     }
