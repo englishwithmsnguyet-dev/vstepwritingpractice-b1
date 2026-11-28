@@ -2454,10 +2454,21 @@ function renderIdeaSelectionComponent(topic) {
     : null;
   const topicTagsLower = ((Array.isArray(topic.tags) ? topic.tags.join(', ') : (topic.tags || ''))).toLowerCase();
 
-  let bLabel = isOpinion ? "LÝ DO QUAN ĐIỂM" : (isDiscussion ? "QUAN ĐIỂM 1" : "THUẬN LỢI / LỢI ÍCH");
+  let bLabel = isOpinion ? "LÝ DO ĐỒNG Ý" : (isDiscussion ? "QUAN ĐIỂM 1" : "THUẬN LỢI / LỢI ÍCH");
   let dLabel = isOpinion ? "LÝ DO ĐỐI LẬP" : (isDiscussion ? "QUAN ĐIỂM 2" : "BẤT LỢI / HẠN CHẾ");
   let bIcon = isOpinion ? "💬" : (isDiscussion ? "👥" : "✨");
   let dIcon = isOpinion ? "💭" : (isDiscussion ? "🗣️" : "⚠️");
+
+  if (isOpinion && activeApp && activeApp.name) {
+    const appName = activeApp.name.toUpperCase();
+    if (appName.includes('PHẢN ĐỐI') || appName.includes('KHÔNG ĐỒNG Ý') || appName.includes('DISAGREE')) {
+      bLabel = "LÝ DO KHÔNG ĐỒNG Ý / PHẢN ĐỐI";
+      bIcon = "🚫";
+    } else {
+      bLabel = "LÝ DO ĐỒNG Ý";
+      bIcon = "✅";
+    }
+  }
 
   if (isCausesSolutions) {
     const subtype = typeof getTopicSubtypeLabel === 'function' ? getTopicSubtypeLabel(topic, 2) : '';
@@ -2661,7 +2672,7 @@ function buildTranslationExercises(topic, transLevel, category) {
       : null;
     if (activeApp && activeApp.name) {
       const appName = activeApp.name.toUpperCase();
-      if (appName.includes('PHẢN ĐỐI')) {
+      if (appName.includes('PHẢN ĐỐI') || appName.includes('KHÔNG ĐỒNG Ý') || appName.includes('DISAGREE')) {
         benefitLabel = "Lý do phản đối";
         drawbackLabel = "Lý do phản đối";
       } else {
