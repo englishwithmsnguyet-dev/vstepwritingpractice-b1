@@ -134916,16 +134916,20 @@ const ESSAY_DATA = [
               },
               {
                 "title": "NGUYÊN NHÂN 03: QUAN NIỆM VỀ HÔN NHÂN THAY ĐỔI (CHANGING VIEWS ON MARRIAGE)",
-                "point_vi": "Quan niệm về hôn nhân của nhiều người hiện đại đã thay đổi.",
-                "point_en": "Many modern people's views on marriage have changed.",
+                "point_vi": "Quan niệm về hôn nhân đang thay đổi trong xã hội hiện đại.",
+                "point_en": "People's views on marriage are changing in modern society.",
                 "point_collocations": [
                   {
                     "en": "views on marriage",
                     "vi": "quan niệm về hôn nhân"
                   },
                   {
-                    "en": "have changed",
-                    "vi": "đã thay đổi"
+                    "en": "be changing",
+                    "vi": "đang thay đổi"
+                  },
+                  {
+                    "en": "modern society",
+                    "vi": "xã hội hiện đại"
                   }
                 ],
                 "evidence_vi": "Nhiều người ngày nay ưu tiên sự độc lập và phát triển sự nghiệp, nên họ chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.",
@@ -134983,13 +134987,13 @@ const ESSAY_DATA = [
                     "vi": "cởi mở hơn trước"
                   }
                 ],
-                "evidence_vi": "Xã hội giảm dần sự kỳ thị hay đánh giá tiêu cực và tôn trọng sự đa dạng về cấu trúc gia đình.",
-                "evidence_en": "Society has reduced stigma and negative judgment and now respects the diversity of family structures.",
+                "evidence_vi": "Xã hội ngày nay ít kỳ thị hay đánh giá tiêu cực hơn và tôn trọng sự đa dạng về cấu trúc gia đình.",
+                "evidence_en": "Society today has less stigma and negative judgment and respects the diversity of family structures.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "reduce stigma",
-                      "vi": "giảm sự kỳ thị"
+                      "en": "less stigma",
+                      "vi": "ít kỳ thị hơn"
                     },
                     {
                       "en": "negative judgment",
@@ -135348,16 +135352,20 @@ const ESSAY_DATA = [
               },
               {
                 "title": "NGUYÊN NHÂN 03: QUAN NIỆM VỀ HÔN NHÂN THAY ĐỔI (CHANGING VIEWS ON MARRIAGE)",
-                "point_vi": "Quan niệm về hôn nhân của nhiều người hiện đại đã thay đổi.",
-                "point_en": "Many modern people's views on marriage have changed.",
+                "point_vi": "Quan niệm về hôn nhân đang thay đổi trong xã hội hiện đại.",
+                "point_en": "People's views on marriage are changing in modern society.",
                 "point_collocations": [
                   {
                     "en": "views on marriage",
                     "vi": "quan niệm về hôn nhân"
                   },
                   {
-                    "en": "have changed",
-                    "vi": "đã thay đổi"
+                    "en": "be changing",
+                    "vi": "đang thay đổi"
+                  },
+                  {
+                    "en": "modern society",
+                    "vi": "xã hội hiện đại"
                   }
                 ],
                 "evidence_vi": "Nhiều người ngày nay ưu tiên sự độc lập và phát triển sự nghiệp, nên họ chọn sinh con hoặc nhận con nuôi mà không cần kết hôn.",
@@ -135415,13 +135423,13 @@ const ESSAY_DATA = [
                     "vi": "cởi mở hơn trước"
                   }
                 ],
-                "evidence_vi": "Xã hội giảm dần sự kỳ thị hay đánh giá tiêu cực và tôn trọng sự đa dạng về cấu trúc gia đình.",
-                "evidence_en": "Society has reduced stigma and negative judgment and now respects the diversity of family structures.",
+                "evidence_vi": "Xã hội ngày nay ít kỳ thị hay đánh giá tiêu cực hơn và tôn trọng sự đa dạng về cấu trúc gia đình.",
+                "evidence_en": "Society today has less stigma and negative judgment and respects the diversity of family structures.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "reduce stigma",
-                      "vi": "giảm sự kỳ thị"
+                      "en": "less stigma",
+                      "vi": "ít kỳ thị hơn"
                     },
                     {
                       "en": "negative judgment",
@@ -135677,7 +135685,7 @@ const ESSAY_DATA = [
               {
                 "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN NGÀY CÀNG TĂNG (RISING DIVORCE RATES)",
                 "point_vi": "Tỷ lệ ly hôn đang gia tăng đều đặn trong xã hội hiện đại.",
-                "point_en": "Divorce rates have been rising steadily in modern society.",
+                "point_en": "Divorce rates are rising steadily in modern society.",
                 "point_collocations": [
                   {
                     "en": "divorce rates",
@@ -135745,8 +135753,8 @@ const ESSAY_DATA = [
               },
               {
                 "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN (UNPLANNED PREGNANCIES)",
-                "point_vi": "Tình trạng mang thai ngoài ý muốn ngày càng phổ biến hơn ở người trẻ.",
-                "point_en": "Unplanned pregnancies have become more common among young people.",
+                "point_vi": "Tình trạng mang thai ngoài ý muốn đang ngày càng phổ biến ở người trẻ.",
+                "point_en": "Unplanned pregnancies are becoming more common among young people.",
                 "point_collocations": [
                   {
                     "en": "unplanned pregnancies",
@@ -135875,16 +135883,16 @@ const ESSAY_DATA = [
               },
               {
                 "title": "NGUYÊN NHÂN 04: QUAN ĐIỂM XÃ HỘI THAY ĐỔI (CHANGING SOCIAL ATTITUDES)",
-                "point_vi": "Quan điểm xã hội ngày nay đã cởi mở hơn nhiều đối với các gia đình đơn thân.",
-                "point_en": "Social attitudes today have shifted positively toward single-parent families.",
+                "point_vi": "Quan điểm xã hội ngày nay cởi mở hơn nhiều đối với các gia đình đơn thân.",
+                "point_en": "Social attitudes today are much more open toward single-parent families.",
                 "point_collocations": [
                   {
                     "en": "social attitudes",
                     "vi": "quan điểm xã hội"
                   },
                   {
-                    "en": "shift positively toward",
-                    "vi": "thay đổi tích cực / cởi mở hơn đối với"
+                    "en": "much more open toward",
+                    "vi": "cởi mở hơn nhiều đối với"
                   },
                   {
                     "en": "single-parent families",
@@ -136197,7 +136205,7 @@ const ESSAY_DATA = [
               {
                 "title": "NGUYÊN NHÂN 01: TỶ LỆ LY HÔN NGÀY CÀNG TĂNG (RISING DIVORCE RATES)",
                 "point_vi": "Tỷ lệ ly hôn đang gia tăng đều đặn trong xã hội hiện đại.",
-                "point_en": "Divorce rates have been rising steadily in modern society.",
+                "point_en": "Divorce rates are rising steadily in modern society.",
                 "point_collocations": [
                   {
                     "en": "divorce rates",
@@ -136265,8 +136273,8 @@ const ESSAY_DATA = [
               },
               {
                 "title": "NGUYÊN NHÂN 02: MANG THAI NGOÀI Ý MUỐN (UNPLANNED PREGNANCIES)",
-                "point_vi": "Tình trạng mang thai ngoài ý muốn ngày càng phổ biến hơn ở người trẻ.",
-                "point_en": "Unplanned pregnancies have become more common among young people.",
+                "point_vi": "Tình trạng mang thai ngoài ý muốn đang ngày càng phổ biến ở người trẻ.",
+                "point_en": "Unplanned pregnancies are becoming more common among young people.",
                 "point_collocations": [
                   {
                     "en": "unplanned pregnancies",
@@ -136395,16 +136403,16 @@ const ESSAY_DATA = [
               },
               {
                 "title": "NGUYÊN NHÂN 04: QUAN ĐIỂM XÃ HỘI THAY ĐỔI (CHANGING SOCIAL ATTITUDES)",
-                "point_vi": "Quan điểm xã hội ngày nay đã cởi mở hơn nhiều đối với các gia đình đơn thân.",
-                "point_en": "Social attitudes today have shifted positively toward single-parent families.",
+                "point_vi": "Quan điểm xã hội ngày nay cởi mở hơn nhiều đối với các gia đình đơn thân.",
+                "point_en": "Social attitudes today are much more open toward single-parent families.",
                 "point_collocations": [
                   {
                     "en": "social attitudes",
                     "vi": "quan điểm xã hội"
                   },
                   {
-                    "en": "shift positively toward",
-                    "vi": "thay đổi tích cực / cởi mở hơn đối với"
+                    "en": "much more open toward",
+                    "vi": "cởi mở hơn nhiều đối với"
                   },
                   {
                     "en": "single-parent families",
