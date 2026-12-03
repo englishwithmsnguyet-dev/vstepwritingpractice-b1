@@ -10252,15 +10252,20 @@ document.addEventListener('DOMContentLoaded', () => {
     showAccountLockedModal('tab_switch');
   }
 
-  // Restore saved session name & class if student refreshed
+  // Restore saved session name & class if student refreshed (ignore blocked B212 on B1 room)
   const savedName = sessionStorage.getItem('current_user_name');
   const savedClass = sessionStorage.getItem('current_user_class');
-  if (savedName && document.getElementById('gateway-name')) {
-    document.getElementById('gateway-name').value = savedName;
-  }
-  if (savedClass && document.getElementById('gateway-class')) {
-    document.getElementById('gateway-class').value = savedClass;
-    updateClassAccessUI();
+  if ((savedClass || '').toUpperCase() === 'B212') {
+    sessionStorage.removeItem('current_user_name');
+    sessionStorage.removeItem('current_user_class');
+  } else {
+    if (savedName && document.getElementById('gateway-name')) {
+      document.getElementById('gateway-name').value = savedName;
+    }
+    if (savedClass && document.getElementById('gateway-class')) {
+      document.getElementById('gateway-class').value = savedClass;
+      updateClassAccessUI();
+    }
   }
   updateStudentProfileDisplay();
   if (savedName && window.StudentHistorySync && typeof window.StudentHistorySync.pullFromCloud === 'function') {
@@ -10673,9 +10678,15 @@ async function submitGatewayAccess() {
     cleanClass = noToneClass;
   }
 
-  const ALLOWED_CLASS_KEYS = ['CB210', 'CB211', 'CB213', 'ONB103', '0NB103', 'B212'];
+  if (cleanClass === 'B212') {
+    errorEl.textContent = '🔒 Lớp B212 chỉ truy cập PHÒNG VIẾT LUẬN B2, không mở PHÒNG VIẾT LUẬN B1! Vui lòng truy cập đúng trang PHÒNG VIẾT LUẬN B2.';
+    errorEl.style.display = 'block';
+    return;
+  }
+
+  const ALLOWED_CLASS_KEYS = ['CB210', 'CB211', 'CB213', 'ONB103', '0NB103'];
   if (!ALLOWED_CLASS_KEYS.includes(cleanClass)) {
-    errorEl.textContent = 'Hệ thống hiện chỉ mở cho các lớp: CB210, CB211, CB213, ONB103, B212!';
+    errorEl.textContent = 'Hệ thống PHÒNG VIẾT LUẬN B1 hiện chỉ mở cho các lớp: CB210, CB211, CB213, ONB103!';
     errorEl.style.display = 'block';
     return;
   }
@@ -10841,9 +10852,9 @@ function isCategoryAllowedForUser(catId) {
     return true;
   }
 
-  // Class B212: Categories 1 & 2 are opened; Categories 3 & 4 are locked
+  // Class B212: NOT allowed on PHÒNG VIẾT LUẬN B1 (only B2 room)
   if (userClass === 'B212') {
-    return catId === 1 || catId === 2 || String(catId) === '1' || String(catId) === '2';
+    return false;
   }
 
   // Classes ONB103, 0NB103, CB211, CB213: Categories 1 & 2 are opened
@@ -10874,19 +10885,8 @@ function isTopicAllowedForUser(catId, topicId, topic) {
     return false;
   }
 
-  // Class B212:
-  // - Category 1 (TYPE 01): ALL topics are opened (full 5 steps)
-  // - Category 2 (TYPE 02): ONLY Topic 3 (Obesity) and Topic 9 (Single-parent families) are opened (steps 1-3 only)
-  // - Categories 3, 4: locked
+  // Class B212: NOT allowed on PHÒNG VIẾT LUẬN B1 (only B2 room)
   if (userClass === 'B212') {
-    if (catId === 1 || String(catId) === '1') return true;
-    if (catId === 2 || String(catId) === '2') {
-      const tid = Number(topicId || (topic ? topic.id : 0));
-      const ten = topic ? (topic.title_en || '').toLowerCase() : '';
-      const isObesity = (tid === 3 || ten.includes('obesity'));
-      const isSingleParent = (tid === 9 || ten.includes('single-parent') || ten.includes('single parent') || ten.includes('single families'));
-      return isObesity || isSingleParent;
-    }
     return false;
   }
 
@@ -10909,23 +10909,8 @@ function isStepAllowedForUser(stepKey, catId, topicId, topic) {
     return true;
   }
 
-  // Class B212:
-  // - Category 1 (TYPE 01): ALL topics have ALL steps (1..5) unlocked!
-  // - Category 2 (TYPE 02): Topic 3 (Obesity) & Topic 9 (Single-parent families) are unlocked ONLY for steps 1, 2, 3 ('read', 'vocab', 'trans'); steps 4 & 5 ('write', 'model') are locked!
-  // - Categories 3, 4: locked
+  // Class B212: NOT allowed on PHÒNG VIẾT LUẬN B1 (only B2 room)
   if (userClass === 'B212') {
-    if (catId === 1 || String(catId) === '1') {
-      return true; // All steps 1..5 unlocked for all topics in Category 1!
-    }
-    if (catId === 2 || String(catId) === '2') {
-      if (typeof isTopicAllowedForUser === 'function' && !isTopicAllowedForUser(catId, topicId, topic)) {
-        return false;
-      }
-      if (stepKey === 'write' || stepKey === 'model') {
-        return false;
-      }
-      return true;
-    }
     return false;
   }
 
