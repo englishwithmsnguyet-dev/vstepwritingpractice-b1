@@ -8997,7 +8997,15 @@ function renderSampleEssay() {
   }
   
   const essayText = currentSampleLevel === 'B1' ? topic.details.sample_b1 : topic.details.sample_b2;
-  if (textEl) textEl.innerHTML = essayText || '<div class="empty-state">Chưa có bài mẫu cho cấp độ này.</div>';
+  const templateNote = currentSampleLevel === 'B1'
+    ? (topic.details.sample_b1_template_note || '')
+    : (topic.details.sample_b2_template_note || '');
+  const noteHtml = templateNote ? `
+    <div style="margin-bottom: 0.9rem; padding: 0.75rem 1rem; background: #fffbeb; border: 1px solid #f59e0b; border-left: 4px solid #d97706; border-radius: 8px; color: #78350f; font-size: 0.9rem; line-height: 1.55;">
+      <strong style="color: #92400e;">📌 Lưu ý điều chỉnh dàn ý ${currentSampleLevel} (đề cá biệt):</strong> ${templateNote}
+    </div>
+  ` : '';
+  if (textEl) textEl.innerHTML = essayText ? (noteHtml + essayText) : '<div class="empty-state">Chưa có bài mẫu cho cấp độ này.</div>';
 }
 
 function switchSampleLevel(level) {
@@ -10221,7 +10229,15 @@ function renderStep4ModelEssay() {
     `;
   }
   
+  const templateNote = topic.details.sample_b1_template_note || '';
+  const templateNoteHtml = templateNote ? `
+    <div style="margin-bottom: 1.15rem; padding: 0.85rem 1.15rem; background: #fffbeb; border: 1.5px solid #f59e0b; border-left: 5px solid #d97706; border-radius: 12px; color: #78350f; font-size: 0.94rem; line-height: 1.65;">
+      <strong style="color: #92400e;">📌 Lưu ý điều chỉnh dàn ý B1 (đề cá biệt):</strong> ${templateNote}
+    </div>
+  ` : '';
+
   container.innerHTML = `
+    ${templateNoteHtml}
     <div class="essay-comparison-grid">
       <div class="essay-col">
         <h4>BÀI LUẬN TIẾNG ANH (B1)</h4>
