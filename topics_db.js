@@ -310122,12 +310122,3298 @@ const ESSAY_DATA = [
         "title_en": "People should travel during Tet holiday instead of staying at home.",
         "title_vi": "Mọi người nên đi du lịch trong dịp Tết thay vì ở nhà.",
         "paraphrases": [
-          "Travelling during Tet holidays is a better choice than staying at home.",
-          "Spending the Tet holiday traveling can be more beneficial than staying at home."
+          {
+            "en": "Travelling during Tet Holiday is a better choice than staying at home.",
+            "vi": "Đi du lịch trong dịp Tết là lựa chọn tốt hơn so với việc ở nhà."
+          },
+          {
+            "en": "Spending the Lunar New Year holiday travelling is preferable to remaining at home.",
+            "vi": "Dành kỳ nghỉ Tết Nguyên đán để đi du lịch đáng lựa chọn hơn là ở nhà."
+          },
+          {
+            "en": "Going on holiday trips during Tet brings more benefits than celebrating at home.",
+            "vi": "Đi du lịch trong dịp Tết mang lại nhiều lợi ích hơn so với đón Tết tại nhà."
+          },
+          {
+            "en": "escaping from daily routines, refreshing one's mind, and recharging energy",
+            "vi": "thoát khỏi thói quen hằng ngày, làm mới tinh thần và nạp lại năng lượng"
+          },
+          {
+            "en": "exploring new destinations, broadening cultural awareness, and creating family memories",
+            "vi": "khám phá điểm đến mới, mở rộng nhận thức văn hóa và tạo kỷ niệm gia đình"
+          },
+          {
+            "en": "preserving long-standing traditions and strengthening multi-generational family bonds",
+            "vi": "bảo tồn truyền thống lâu đời và thắt chặt tình cảm gia đình nhiều thế hệ"
+          },
+          {
+            "en": "avoiding high peak-season travel expenses, traffic congestion, and crowded attractions",
+            "vi": "tránh chi phí du lịch mùa cao điểm đắt đỏ, ùn tắc giao thông và điểm du lịch đông đúc"
+          }
         ],
         "context": "Tet Holiday is the most important traditional celebration in many Asian countries and is often a time for family reunions, cultural activities, and relaxation. While many people prefer staying at home to spend time with relatives and take part in traditional customs, others choose to travel during the holiday to explore new places and enjoy different experiences. Some people believe that travelling during Tet is a better choice than staying at home.",
         "prompt": "Do you agree or disagree that people should travel during Tet Holiday instead of staying at home? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "context_vi": "Tết Nguyên đán là lễ kỷ niệm truyền thống quan trọng nhất ở nhiều quốc gia châu Á và thường là thời điểm đoàn tụ gia đình, tham gia các hoạt động văn hóa và nghỉ ngơi. Trong khi nhiều người thích ở nhà để dành thời gian bên người thân và thực hiện các phong tục truyền thống, những người khác lại chọn đi du lịch trong kỳ nghỉ để khám phá những vùng đất mới và tận hưởng những trải nghiệm khác nhau. Một số người tin rằng đi du lịch trong dịp Tết là lựa chọn tốt hơn so với việc ở nhà.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng mọi người nên đi du lịch trong dịp Tết thay vì ở nhà? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÚP THƯ GIÃN VÀ THOÁT KHỎI THÓI QUEN HẰNG NGÀY",
+                    "point_vi": "Du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày.",
+                    "point_en": "Travelling during Tet helps people relax and escape from their daily routines.",
+                    "point_collocations": [
+                      {
+                        "en": "daily routines",
+                        "vi": "thói quen hằng ngày"
+                      },
+                      {
+                        "en": "take a break",
+                        "vi": "nghỉ ngơi"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể nghỉ ngơi sau một năm làm việc và học tập vất vả. Họ có thể đến những địa điểm đẹp và tận hưởng không khí trong lành. Du lịch giúp họ cảm thấy vui vẻ hơn và giảm căng thẳng.",
+                    "evidence_en": "People can take a break after a busy year of work and study. They can visit beautiful places and enjoy fresh air. Travelling helps them feel happier and reduce stress.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "take a break",
+                          "vi": "nghỉ ngơi"
+                        },
+                        {
+                          "en": "work pressure",
+                          "vi": "áp lực công việc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a change of environment",
+                          "vi": "sự thay đổi môi trường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "improve one's mood",
+                          "vi": "cải thiện tâm trạng"
+                        },
+                        {
+                          "en": "recharge one's energy",
+                          "vi": "nạp lại năng lượng"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: KHÁM PHÁ ĐỊA ĐIỂM MỚI VÀ TRẢI NGHIỆM VĂN HÓA KHÁC NHAU",
+                    "point_vi": "Du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau.",
+                    "point_en": "Travelling during Tet provides opportunities to explore new places and experience different cultures.",
+                    "point_collocations": [
+                      {
+                        "en": "explore new places",
+                        "vi": "khám phá địa điểm mới"
+                      },
+                      {
+                        "en": "cultural awareness",
+                        "vi": "nhận thức văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể tham quan những địa điểm du lịch nổi tiếng. Họ có thể thưởng thức các món ăn địa phương và tìm hiểu phong tục của những vùng miền khác nhau. Họ có thể có thêm những trải nghiệm mới và học hỏi nhiều điều thú vị.",
+                    "evidence_en": "People can visit famous tourist attractions. They can try local food and learn about the customs of different regions. They can gain new experiences and learn interesting things.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "tourist attractions",
+                          "vi": "điểm tham quan du lịch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "local food",
+                          "vi": "món ăn địa phương"
+                        },
+                        {
+                          "en": "regional customs",
+                          "vi": "phong tục vùng miền"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "gain new experiences",
+                          "vi": "có thêm trải nghiệm mới"
+                        },
+                        {
+                          "en": "broaden one's knowledge",
+                          "vi": "mở rộng kiến thức"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: GIÚP CÁC GIA ĐÌNH TẠO NÊN NHỮNG KỶ NIỆM ĐẶC BIỆT BÊN NHAU",
+                    "point_vi": "Du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau.",
+                    "point_en": "Travelling during Tet helps families create special memories together.",
+                    "point_collocations": [
+                      {
+                        "en": "family trip",
+                        "vi": "chuyến đi gia đình"
+                      },
+                      {
+                        "en": "valuable memories",
+                        "vi": "những kỷ niệm đáng quý"
+                      }
+                    ],
+                    "evidence_vi": "Các thành viên trong gia đình có thể dành nhiều thời gian bên nhau hơn. Họ có thể tham quan những địa điểm thú vị và chụp ảnh cùng nhau. Những chuyến đi này giúp các thành viên trở nên gắn bó hơn.",
+                    "evidence_en": "Family members can spend more time together. They can visit interesting places and take photos together. These trips help family members become closer.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "spend time together",
+                          "vi": "dành thời gian bên nhau"
+                        },
+                        {
+                          "en": "quality time",
+                          "vi": "khoảng thời gian ý nghĩa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "take photos together",
+                          "vi": "chụp ảnh cùng nhau"
+                        },
+                        {
+                          "en": "enjoyable activities",
+                          "vi": "các hoạt động thú vị"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "become closer",
+                          "vi": "trở nên gắn bó hơn"
+                        },
+                        {
+                          "en": "strengthen family relationships",
+                          "vi": "củng cố tình cảm gia đình"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÚP THƯ GIÃN VÀ THOÁT KHỎI THÓI QUEN HẰNG NGÀY",
+                    "point_vi": "Du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày.",
+                    "point_en": "Travelling during Tet helps people relax and escape from their daily routines.",
+                    "point_collocations": [
+                      {
+                        "en": "escape from a busy schedule",
+                        "vi": "thoát khỏi lịch trình bận rộn"
+                      },
+                      {
+                        "en": "refresh one's mind",
+                        "vi": "làm mới tinh thần"
+                      }
+                    ],
+                    "evidence_vi": "Du lịch giúp mọi người tạm thời thoát khỏi lịch trình bận rộn và áp lực công việc. Việc thay đổi môi trường có thể giúp họ làm mới tinh thần và cải thiện tâm trạng. Các hoạt động ngoài trời có thể cải thiện sức khỏe thể chất và tinh thần. Sau kỳ nghỉ, họ có thể quay lại công việc với nhiều năng lượng và động lực hơn.",
+                    "evidence_en": "Travelling allows people to temporarily escape from their busy schedules and work pressure. A change of environment can help them refresh their minds and improve their mood. Outdoor activities can improve their physical and mental health. After the holiday, they can return to work with more energy and motivation.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "escape from a busy schedule",
+                          "vi": "thoát khỏi lịch trình bận rộn"
+                        },
+                        {
+                          "en": "work pressure",
+                          "vi": "áp lực công việc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a change of environment",
+                          "vi": "sự thay đổi môi trường"
+                        },
+                        {
+                          "en": "refresh one's mind",
+                          "vi": "làm mới tinh thần"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical and mental health",
+                          "vi": "sức khỏe thể chất và tinh thần"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "recharge one's energy",
+                          "vi": "nạp lại năng lượng"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: KHÁM PHÁ ĐỊA ĐIỂM MỚI VÀ TRẢI NGHIỆM VĂN HÓA KHÁC NHAU",
+                    "point_vi": "Du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau.",
+                    "point_en": "Travelling during Tet provides opportunities to explore new places and experience different cultures.",
+                    "point_collocations": [
+                      {
+                        "en": "explore new places",
+                        "vi": "khám phá địa điểm mới"
+                      },
+                      {
+                        "en": "broaden one's knowledge",
+                        "vi": "mở rộng kiến thức"
+                      }
+                    ],
+                    "evidence_vi": "Du lịch giúp mọi người khám phá vẻ đẹp và đặc điểm riêng của những vùng miền khác nhau. Họ có thể trải nghiệm các phong tục địa phương và hiểu thêm về lối sống của người dân ở những nơi khác. Những trải nghiệm này giúp mở rộng kiến thức và nâng cao nhận thức về văn hóa. Nhờ đó, họ có thể trở nên cởi mở hơn và hiểu biết hơn về thế giới xung quanh.",
+                    "evidence_en": "Travelling allows people to discover the beauty and unique features of different regions. They can experience local customs and learn more about the lifestyles of people in other places. These experiences help broaden people's knowledge and increase their cultural awareness. As a result, they can become more open-minded and knowledgeable about the world around them.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "unique features",
+                          "vi": "đặc điểm riêng biệt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "regional customs",
+                          "vi": "phong tục vùng miền"
+                        },
+                        {
+                          "en": "local lifestyles",
+                          "vi": "lối sống địa phương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "broaden one's knowledge",
+                          "vi": "mở rộng kiến thức"
+                        },
+                        {
+                          "en": "cultural awareness",
+                          "vi": "nhận thức văn hóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "open-minded",
+                          "vi": "cởi mở"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: GIÚP CÁC GIA ĐÌNH TẠO NÊN NHỮNG KỶ NIỆM ĐẶC BIỆT BÊN NHAU",
+                    "point_vi": "Du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau.",
+                    "point_en": "Travelling during Tet helps families create special memories together.",
+                    "point_collocations": [
+                      {
+                        "en": "quality time",
+                        "vi": "khoảng thời gian ý nghĩa"
+                      },
+                      {
+                        "en": "strengthen family relationships",
+                        "vi": "củng cố tình cảm gia đình"
+                      }
+                    ],
+                    "evidence_vi": "Một chuyến đi gia đình tạo cơ hội để các thành viên tận hưởng khoảng thời gian ý nghĩa bên nhau ngoài môi trường thường ngày. Họ có thể cùng tham gia các hoạt động thú vị và chia sẻ những trải nghiệm đáng nhớ. Những khoảnh khắc chung này có thể củng cố mối quan hệ giữa các thành viên. Những kỷ niệm từ các chuyến đi có thể trở thành những điều đáng quý trong cuộc sống gia đình.",
+                    "evidence_en": "A family trip gives members a chance to enjoy quality time together outside their daily environment. They can take part in enjoyable activities and share memorable experiences. These shared moments can strengthen relationships between family members. The memories from these trips can become valuable parts of family life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family trip",
+                          "vi": "chuyến đi gia đình"
+                        },
+                        {
+                          "en": "quality time",
+                          "vi": "khoảng thời gian ý nghĩa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "enjoyable activities",
+                          "vi": "các hoạt động thú vị"
+                        },
+                        {
+                          "en": "memorable experiences",
+                          "vi": "những trải nghiệm đáng nhớ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "shared moments",
+                          "vi": "những khoảnh khắc chung"
+                        },
+                        {
+                          "en": "strengthen family relationships",
+                          "vi": "củng cố tình cảm gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "valuable memories",
+                          "vi": "những kỷ niệm đáng quý"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "take a break",
+                  "vi": "nghỉ ngơi",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "daily routines",
+                  "vi": "thói quen hằng ngày",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "work pressure",
+                  "vi": "áp lực công việc",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "escape from a busy schedule",
+                  "vi": "thoát khỏi lịch trình bận rộn",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "a change of environment",
+                  "vi": "sự thay đổi môi trường",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "refresh one's mind",
+                  "vi": "làm mới tinh thần",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "explore new places",
+                  "vi": "khám phá địa điểm mới",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "tourist attractions",
+                  "vi": "điểm tham quan du lịch",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "local food",
+                  "vi": "món ăn địa phương",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "regional customs",
+                  "vi": "phong tục vùng miền",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "unique features",
+                  "vi": "đặc điểm riêng biệt",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "local lifestyles",
+                  "vi": "lối sống địa phương",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "family trip",
+                  "vi": "chuyến đi gia đình",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "spend time together",
+                  "vi": "dành thời gian bên nhau",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "take photos together",
+                  "vi": "chụp ảnh cùng nhau",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "become closer",
+                  "vi": "trở nên gắn bó hơn",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "quality time",
+                  "vi": "khoảng thời gian ý nghĩa",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "enjoyable activities",
+                  "vi": "các hoạt động thú vị",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "routine",
+                    "ipa": "/ruːˈtiːn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "thói quen hằng ngày",
+                    "example_en": "A holiday trip helps workers escape from their daily routine.",
+                    "example_vi": "Một chuyến du lịch nghỉ lễ giúp người đi làm thoát khỏi thói quen hằng ngày.",
+                    "word_family": [
+                      {
+                        "word": "routinely",
+                        "pos": "adv"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "temporarily",
+                    "ipa": "/ˌtempəˈrerəli/",
+                    "pos": "adv",
+                    "level": "B2",
+                    "vi": "tạm thời",
+                    "example_en": "Travelling allows people to temporarily forget work pressure.",
+                    "example_vi": "Du lịch cho phép mọi người tạm thời quên đi áp lực công việc.",
+                    "word_family": [
+                      {
+                        "word": "temporary",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "refresh",
+                    "ipa": "/rɪˈfreʃ/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "làm mới, giúp tỉnh táo lại",
+                    "example_en": "Mountain air can quickly refresh your mind after a long year.",
+                    "example_vi": "Không khí vùng núi có thể nhanh chóng làm mới tinh thần sau một năm dài.",
+                    "word_family": [
+                      {
+                        "word": "refreshing",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "refreshed",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "mood",
+                    "ipa": "/muːd/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "tâm trạng",
+                    "example_en": "Visiting a peaceful beach improves people's mood right away.",
+                    "example_vi": "Ghé thăm một bãi biển yên bình cải thiện tâm trạng của mọi người ngay lập tức.",
+                    "word_family": [
+                      {
+                        "word": "moody",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "recharge",
+                    "ipa": "/ˌriːˈtʃɑːrdʒ/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "nạp lại (năng lượng)",
+                    "example_en": "Employees need a real break during Tet to recharge their energy.",
+                    "example_vi": "Nhân viên cần một kỳ nghỉ thực sự trong dịp Tết để nạp lại năng lượng.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "motivation",
+                    "ipa": "/ˌməʊtɪˈveɪʃn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "động lực",
+                    "example_en": "People return to work with higher motivation after a relaxing trip.",
+                    "example_vi": "Mọi người quay lại làm việc với động lực cao hơn sau một chuyến đi thư giãn.",
+                    "word_family": [
+                      {
+                        "word": "motivate",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "motivated",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "attraction",
+                    "ipa": "/əˈtrækʃn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "điểm tham quan, sức hút",
+                    "example_en": "Families enjoy visiting famous tourist attractions in central Vietnam.",
+                    "example_vi": "Các gia đình thích tham quan những điểm du lịch nổi tiếng ở miền Trung Việt Nam.",
+                    "word_family": [
+                      {
+                        "word": "attract",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "attractive",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "custom",
+                    "ipa": "/ˈkʌstəm/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "phong tục, tập quán",
+                    "example_en": "Travellers can learn about interesting local customs in each province.",
+                    "example_vi": "Du khách có thể tìm hiểu những phong tục địa phương thú vị ở mỗi tỉnh thành.",
+                    "word_family": [
+                      {
+                        "word": "customary",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "feature",
+                    "ipa": "/ˈfiːtʃər/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "đặc điểm, nét đặc trưng",
+                    "example_en": "Every region has its own unique cultural features during Tet.",
+                    "example_vi": "Mỗi vùng miền có những đặc điểm văn hóa riêng biệt trong dịp Tết.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "lifestyle",
+                    "ipa": "/ˈlaɪfstaɪl/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "lối sống",
+                    "example_en": "Visiting rural towns shows travellers a calmer local lifestyle.",
+                    "example_vi": "Ghé thăm các thị trấn nông thôn cho du khách thấy một lối sống địa phương bình yên hơn.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "broaden",
+                    "ipa": "/ˈbrɔːdn/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "mở rộng",
+                    "example_en": "Travelling to new regions helps young people broaden their knowledge.",
+                    "example_vi": "Đi du lịch đến những vùng đất mới giúp người trẻ mở rộng kiến thức.",
+                    "word_family": [
+                      {
+                        "word": "broad",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "awareness",
+                    "ipa": "/əˈweərnəs/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "nhận thức, sự hiểu biết",
+                    "example_en": "Direct cultural trips increase children's cultural awareness naturally.",
+                    "example_vi": "Những chuyến đi văn hóa trực tiếp nâng cao nhận thức văn hóa của trẻ một cách tự nhiên.",
+                    "word_family": [
+                      {
+                        "word": "aware",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "open-minded",
+                    "ipa": "/ˌəʊpən ˈmaɪndɪd/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "cởi mở, phóng khoáng",
+                    "example_en": "Meeting people from different regions makes travellers more open-minded.",
+                    "example_vi": "Gặp gỡ người dân ở nhiều vùng khác nhau giúp du khách trở nên cởi mở hơn.",
+                    "word_family": [
+                      {
+                        "word": "open-mindedness",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "memorable",
+                    "ipa": "/ˈmemərəbl/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "đáng nhớ",
+                    "example_en": "A Tet trip to the mountains creates truly memorable experiences.",
+                    "example_vi": "Một chuyến du lịch Tết lên vùng núi tạo nên những trải nghiệm thực sự đáng nhớ.",
+                    "word_family": [
+                      {
+                        "word": "memory",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "memorize",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "strengthen",
+                    "ipa": "/ˈstreŋθn/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "củng cố, thắt chặt",
+                    "example_en": "Shared holiday activities strengthen relationships inside the family.",
+                    "example_vi": "Các hoạt động nghỉ lễ chung giúp củng cố mối quan hệ trong gia đình.",
+                    "word_family": [
+                      {
+                        "word": "strength",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "strong",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "valuable",
+                    "ipa": "/ˈvæljuəbl/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "đáng quý, có giá trị",
+                    "example_en": "Photos from family holidays become valuable memories for years.",
+                    "example_vi": "Những bức ảnh từ kỳ nghỉ gia đình trở thành những kỷ niệm đáng quý suốt nhiều năm.",
+                    "word_family": [
+                      {
+                        "word": "value",
+                        "pos": "n"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_reason_1",
+                    "badge": "LÝ DO ĐỒNG Ý 01",
+                    "theme": "Thư giãn & thoát khỏi thói quen hằng ngày",
+                    "color": "blue",
+                    "cards": [
+                      {
+                        "en": "take a break",
+                        "vi": "nghỉ ngơi",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "People can take a break after a busy year of work and study.",
+                        "example_vi": "Mọi người có thể nghỉ ngơi sau một năm làm việc và học tập vất vả."
+                      },
+                      {
+                        "en": "daily routines",
+                        "vi": "thói quen hằng ngày",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Travelling during Tet helps people escape from their daily routines.",
+                        "example_vi": "Du lịch trong dịp Tết giúp mọi người thoát khỏi thói quen hằng ngày."
+                      },
+                      {
+                        "en": "work pressure",
+                        "vi": "áp lực công việc",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A short trip allows employees to forget heavy work pressure.",
+                        "example_vi": "Một chuyến đi ngắn cho phép nhân viên quên đi áp lực công việc nặng nề."
+                      },
+                      {
+                        "en": "escape from a busy schedule",
+                        "vi": "thoát khỏi lịch trình bận rộn",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Holiday travel helps workers escape from a busy schedule temporarily.",
+                        "example_vi": "Du lịch dịp lễ giúp người đi làm tạm thời thoát khỏi lịch trình bận rộn."
+                      },
+                      {
+                        "en": "a change of environment",
+                        "vi": "sự thay đổi môi trường",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "A change of environment brings fresh energy to tired office workers.",
+                        "example_vi": "Sự thay đổi môi trường mang lại nguồn năng lượng mới cho nhân viên văn phòng mệt mỏi."
+                      },
+                      {
+                        "en": "refresh one's mind",
+                        "vi": "làm mới tinh thần",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Spending time near nature can refresh one's mind effectively.",
+                        "example_vi": "Dành thời gian gần gũi thiên nhiên có thể làm mới tinh thần hiệu quả."
+                      },
+                      {
+                        "en": "improve one's mood",
+                        "vi": "cải thiện tâm trạng",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Relaxing on a sunny beach can quickly improve one's mood.",
+                        "example_vi": "Thư giãn trên bãi biển đầy nắng có thể nhanh chóng cải thiện tâm trạng."
+                      },
+                      {
+                        "en": "physical and mental health",
+                        "vi": "sức khỏe thể chất và tinh thần",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Outdoor activities during trips benefit both physical and mental health.",
+                        "example_vi": "Các hoạt động ngoài trời trong chuyến đi có lợi cho cả sức khỏe thể chất và tinh thần."
+                      },
+                      {
+                        "en": "recharge one's energy",
+                        "vi": "nạp lại năng lượng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "A peaceful Tet vacation helps people recharge one's energy for the new year.",
+                        "example_vi": "Một kỳ nghỉ Tết yên bình giúp mọi người nạp lại năng lượng cho năm mới."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_2",
+                    "badge": "LÝ DO ĐỒNG Ý 02",
+                    "theme": "Khám phá địa điểm mới & trải nghiệm văn hóa",
+                    "color": "purple",
+                    "cards": [
+                      {
+                        "en": "explore new places",
+                        "vi": "khám phá địa điểm mới",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Tet gives families enough free days to explore new places.",
+                        "example_vi": "Tết mang lại đủ ngày nghỉ để các gia đình khám phá địa điểm mới."
+                      },
+                      {
+                        "en": "tourist attractions",
+                        "vi": "điểm tham quan du lịch",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Travellers can visit famous tourist attractions across the country.",
+                        "example_vi": "Du khách có thể tham quan các điểm tham quan du lịch nổi tiếng khắp cả nước."
+                      },
+                      {
+                        "en": "local food",
+                        "vi": "món ăn địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tourists enjoy trying delicious local food in every city.",
+                        "example_vi": "Du khách thích thưởng thức món ăn địa phương ngon miệng ở mỗi thành phố."
+                      },
+                      {
+                        "en": "regional customs",
+                        "vi": "phong tục vùng miền",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Travelling during Tet lets people observe diverse regional customs.",
+                        "example_vi": "Du lịch dịp Tết cho phép mọi người quan sát phong tục vùng miền đa dạng."
+                      },
+                      {
+                        "en": "unique features",
+                        "vi": "đặc điểm riêng biệt",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Each region shows unique features in its architecture and festivals.",
+                        "example_vi": "Mỗi vùng miền thể hiện những đặc điểm riêng biệt qua kiến trúc và lễ hội."
+                      },
+                      {
+                        "en": "local lifestyles",
+                        "vi": "lối sống địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Visiting small towns helps travellers understand local lifestyles better.",
+                        "example_vi": "Ghé thăm các thị trấn nhỏ giúp du khách hiểu rõ hơn về lối sống địa phương."
+                      },
+                      {
+                        "en": "broaden one's knowledge",
+                        "vi": "mở rộng kiến thức",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Cultural travel is a great way to broaden one's knowledge about history.",
+                        "example_vi": "Du lịch văn hóa là cách tuyệt vời để mở rộng kiến thức về lịch sử."
+                      },
+                      {
+                        "en": "cultural awareness",
+                        "vi": "nhận thức văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Real travel experiences steadily raise people's cultural awareness.",
+                        "example_vi": "Những trải nghiệm du lịch thực tế nâng cao đều đặn nhận thức văn hóa của mọi người."
+                      },
+                      {
+                        "en": "open-minded",
+                        "vi": "cởi mở",
+                        "type": "Tính từ",
+                        "level": "B2",
+                        "example_en": "Experiencing different traditions helps people become more open-minded.",
+                        "example_vi": "Trải nghiệm các truyền thống khác nhau giúp mọi người trở nên cởi mở hơn."
+                      },
+                      {
+                        "en": "gain new experiences",
+                        "vi": "có thêm trải nghiệm mới",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Children can gain new experiences when travelling with their parents.",
+                        "example_vi": "Trẻ em có thể có thêm trải nghiệm mới khi đi du lịch cùng cha mẹ."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_3",
+                    "badge": "LÝ DO ĐỒNG Ý 03",
+                    "theme": "Tạo kỷ niệm gia đình đặc biệt bên nhau",
+                    "color": "teal",
+                    "cards": [
+                      {
+                        "en": "family trip",
+                        "vi": "chuyến đi gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A family trip during Tet brings excitement to both parents and children.",
+                        "example_vi": "Một chuyến đi gia đình vào dịp Tết mang lại niềm hào hứng cho cả cha mẹ và con cái."
+                      },
+                      {
+                        "en": "spend time together",
+                        "vi": "dành thời gian bên nhau",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Busy family members rarely have a full week to spend time together.",
+                        "example_vi": "Các thành viên bận rộn trong gia đình hiếm khi có trọn một tuần để dành thời gian bên nhau."
+                      },
+                      {
+                        "en": "take photos together",
+                        "vi": "chụp ảnh cùng nhau",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Families love to visit scenic spots and take photos together.",
+                        "example_vi": "Các gia đình rất thích tham quan thắng cảnh và chụp ảnh cùng nhau."
+                      },
+                      {
+                        "en": "become closer",
+                        "vi": "trở nên gắn bó hơn",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Travelling together helps parents and children become closer.",
+                        "example_vi": "Đi du lịch cùng nhau giúp cha mẹ và con cái trở nên gắn bó hơn."
+                      },
+                      {
+                        "en": "quality time",
+                        "vi": "khoảng thời gian ý nghĩa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "A vacation gives loved ones uninterrupted quality time away from chores.",
+                        "example_vi": "Một kỳ nghỉ mang lại cho người thân khoảng thời gian ý nghĩa trọn vẹn tránh xa việc nhà."
+                      },
+                      {
+                        "en": "enjoyable activities",
+                        "vi": "các hoạt động thú vị",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Relatives can join enjoyable activities like sightseeing and hiking.",
+                        "example_vi": "Người thân có thể tham gia các hoạt động thú vị như ngắm cảnh và đi bộ đường dài."
+                      },
+                      {
+                        "en": "memorable experiences",
+                        "vi": "những trải nghiệm đáng nhớ",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Exploring a new city creates memorable experiences for the whole family.",
+                        "example_vi": "Khám phá một thành phố mới tạo nên những trải nghiệm đáng nhớ cho cả gia đình."
+                      },
+                      {
+                        "en": "shared moments",
+                        "vi": "những khoảnh khắc chung",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Happy shared moments during trips build lasting emotional closeness.",
+                        "example_vi": "Những khoảnh khắc chung vui vẻ trong chuyến đi xây dựng sự gắn kết tình cảm bền lâu."
+                      },
+                      {
+                        "en": "strengthen family relationships",
+                        "vi": "củng cố tình cảm gia đình",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Travelling together can significantly strengthen family relationships.",
+                        "example_vi": "Đi du lịch cùng nhau có thể củng cố đáng kể tình cảm gia đình."
+                      },
+                      {
+                        "en": "valuable memories",
+                        "vi": "những kỷ niệm đáng quý",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Family trips leave behind valuable memories for every generation.",
+                        "example_vi": "Các chuyến đi gia đình để lại những kỷ niệm đáng quý cho mọi thế hệ."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_tet",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Tet Holiday",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "Tet Holiday",
+                        "vi": "Tết Nguyên đán",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet Holiday is the biggest traditional celebration in Vietnam.",
+                        "example_vi": "Tết Nguyên đán là lễ kỷ niệm truyền thống lớn nhất tại Việt Nam."
+                      },
+                      {
+                        "en": "Lunar New Year",
+                        "vi": "Tết Nguyên đán",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many families prepare special dishes for the Lunar New Year.",
+                        "example_vi": "Nhiều gia đình chuẩn bị các món ăn đặc biệt cho dịp Tết Nguyên đán."
+                      },
+                      {
+                        "en": "traditional celebration",
+                        "vi": "lễ kỷ niệm truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet is a meaningful traditional celebration across many Asian countries.",
+                        "example_vi": "Tết là một lễ kỷ niệm truyền thống đầy ý nghĩa ở nhiều quốc gia châu Á."
+                      },
+                      {
+                        "en": "family reunion",
+                        "vi": "sự đoàn tụ gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet is an ideal time for a warm family reunion after a busy year.",
+                        "example_vi": "Tết là thời điểm lý tưởng cho một sự đoàn tụ gia đình ấm áp sau một năm bận rộn."
+                      },
+                      {
+                        "en": "cultural activities",
+                        "vi": "hoạt động văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Local festivals offer many interesting cultural activities during Tet.",
+                        "example_vi": "Các lễ hội địa phương mang đến nhiều hoạt động văn hóa thú vị trong dịp Tết."
+                      },
+                      {
+                        "en": "traditional values",
+                        "vi": "các giá trị truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Celebrating Tet at home helps children respect traditional values.",
+                        "example_vi": "Đón Tết tại nhà giúp trẻ em trân trọng các giá trị truyền thống."
+                      },
+                      {
+                        "en": "spend the holiday at home",
+                        "vi": "dành kỳ nghỉ ở nhà",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Many older people prefer to spend the holiday at home with relatives.",
+                        "example_vi": "Nhiều người lớn tuổi thích dành kỳ nghỉ ở nhà cùng họ hàng."
+                      },
+                      {
+                        "en": "travel during the holiday",
+                        "vi": "đi du lịch trong kỳ nghỉ",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Young families increasingly choose to travel during the holiday.",
+                        "example_vi": "Các gia đình trẻ ngày càng chọn đi du lịch trong kỳ nghỉ."
+                      },
+                      {
+                        "en": "tourist destinations",
+                        "vi": "các điểm đến du lịch",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Famous tourist destinations often become very busy during Tet.",
+                        "example_vi": "Các điểm đến du lịch nổi tiếng thường trở nên rất đông đúc vào dịp Tết."
+                      },
+                      {
+                        "en": "personal preferences",
+                        "vi": "sở thích cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Choosing to stay home or travel depends largely on personal preferences.",
+                        "example_vi": "Chọn ở nhà hay đi du lịch phụ thuộc phần lớn vào sở thích cá nhân."
+                      },
+                      {
+                        "en": "have different priorities",
+                        "vi": "có những ưu tiên khác nhau",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Families have different priorities when planning their Tet break.",
+                        "example_vi": "Các gia đình có những ưu tiên khác nhau khi lên kế hoạch cho kỳ nghỉ Tết."
+                      },
+                      {
+                        "en": "make the most of the holiday",
+                        "vi": "tận dụng tối đa kỳ nghỉ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Good planning helps people make the most of the holiday.",
+                        "example_vi": "Lên kế hoạch tốt giúp mọi người tận dụng tối đa kỳ nghỉ."
+                      },
+                      {
+                        "en": "a memorable holiday",
+                        "vi": "một kỳ nghỉ đáng nhớ",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Spending quality time with loved ones creates a memorable holiday.",
+                        "example_vi": "Dành khoảng thời gian ý nghĩa bên người thân tạo nên một kỳ nghỉ đáng nhớ."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>travelling during Tet helps people relax and escape from their daily routines</em>.</strong> First, people can take a real break after a busy year of work and study. In addition, they can visit beautiful places and enjoy fresh air away from noisy cities. As a result, travelling helps them feel much happier and reduce stress effectively.\n\n<strong>Another important reason is that <em>travelling during Tet provides opportunities to explore new places and experience different cultures</em>.</strong> Specifically, people can visit famous tourist attractions across the country or abroad. Moreover, they can try delicious local food and learn about the customs of different regions. Therefore, they can gain new experiences and learn many interesting things about the world.\n\n<strong>A further reason supporting my viewpoint is that <em>travelling during Tet helps families create special memories together</em>.</strong> For example, family members can spend more meaningful time together without worrying about daily housework. Furthermore, they can visit interesting places and take photos together during the trip. Consequently, these trips help family members become closer and enjoy a truly memorable holiday.\n\nIn conclusion, I strongly agree with the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that families plan carefully to make the most of their Tet vacation.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày</em>.</strong> Trước hết, mọi người có thể thực sự nghỉ ngơi sau một năm làm việc và học tập vất vả. Ngoài ra, họ có thể đến những địa điểm đẹp và tận hưởng không khí trong lành tránh xa thành phố ồn ào. Kết quả là du lịch giúp họ cảm thấy vui vẻ hơn nhiều và giảm căng thẳng hiệu quả.\n\n<strong>Một lý do quan trọng khác là <em>du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau</em>.</strong> Cụ thể, mọi người có thể tham quan những địa điểm du lịch nổi tiếng trong nước hoặc nước ngoài. Hơn nữa, họ có thể thưởng thức các món ăn địa phương ngon miệng và tìm hiểu phong tục của những vùng miền khác nhau. Vì vậy, họ có thể có thêm những trải nghiệm mới và học hỏi nhiều điều thú vị về thế giới.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau</em>.</strong> Chẳng hạn, các thành viên trong gia đình có thể dành nhiều thời gian ý nghĩa bên nhau hơn mà không phải lo lắng về việc nhà hằng ngày. Bên cạnh đó, họ có thể tham quan những địa điểm thú vị và chụp ảnh cùng nhau trong chuyến đi. Do đó, những chuyến đi này giúp các thành viên trở nên gắn bó hơn và tận hưởng một kỳ nghỉ thực sự đáng nhớ.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là các gia đình cần lên kế hoạch cẩn thận để tận dụng tối đa kỳ nghỉ Tết của mình.",
+              "sample_b2": "Nowadays, the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong> has attracted growing attention across modern society. From my perspective, I strongly agree with this viewpoint because travelling during the Lunar New Year brings genuine relaxation, cultural enrichment, and unforgettable family bonding. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>travelling during Tet helps people relax and escape from their daily routines</em>.</strong> Going on a holiday trip allows workers and students to temporarily escape from their busy schedules and heavy work pressure. A refreshing change of environment can help them refresh their minds and noticeably improve their mood. In addition, outdoor activities at beaches or mountain resorts can improve both their physical and mental health. After the holiday, they can return to work and study with far more energy and motivation.\n\n<strong>Secondly, <em>travelling during Tet provides opportunities to explore new places and experience different cultures</em>.</strong> Visiting new destinations allows people to discover the natural beauty and unique features of different regions. Travellers can experience regional customs directly and learn more about the local lifestyles of people in other places. These firsthand experiences help broaden people's knowledge and steadily increase their cultural awareness. As a result, they can become more open-minded and knowledgeable about the world around them.\n\n<strong>Finally, <em>travelling during Tet helps families create special memories together</em>.</strong> A well-planned family trip gives members a valuable chance to enjoy quality time together outside their daily environment and household chores. Parents and children can take part in enjoyable activities and share memorable experiences throughout the journey. These shared moments can strengthen relationships between family members naturally. Over time, the valuable memories from these trips become treasured parts of family life.\n\nIn conclusion, I strongly agree with the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong>. Recharging one's energy, broadening cultural horizons, and building lasting family memories all make holiday travel deeply rewarding. Therefore, families with the means and desire to explore should make the most of the Tet break through meaningful trips.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong> đã thu hút ngày càng nhiều sự chú ý trong xã hội hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì du lịch trong dịp Tết Nguyên đán mang lại sự thư giãn thực sự, làm phong phú vốn văn hóa và gắn kết gia đình khó quên. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày</em>.</strong> Tham gia một chuyến du lịch nghỉ lễ cho phép người đi làm và học sinh tạm thời thoát khỏi lịch trình bận rộn và áp lực công việc nặng nề. Sự thay đổi môi trường mới mẻ có thể giúp họ làm mới tinh thần và cải thiện tâm trạng rõ rệt. Ngoài ra, các hoạt động ngoài trời tại bãi biển hay khu nghỉ dưỡng vùng núi có thể cải thiện cả sức khỏe thể chất lẫn tinh thần. Sau kỳ nghỉ, họ có thể quay lại công việc và học tập với nhiều năng lượng và động lực hơn nhiều.\n\n<strong>Thứ hai, <em>du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau</em>.</strong> Ghé thăm những điểm đến mới giúp mọi người khám phá vẻ đẹp thiên nhiên và đặc điểm riêng biệt của các vùng miền khác nhau. Du khách có thể trực tiếp trải nghiệm các phong tục vùng miền và hiểu thêm về lối sống địa phương của người dân ở những nơi khác. Những trải nghiệm trực tiếp này giúp mở rộng kiến thức và nâng cao đều đặn nhận thức về văn hóa. Nhờ đó, họ có thể trở nên cởi mở hơn và hiểu biết hơn về thế giới xung quanh.\n\n<strong>Cuối cùng, <em>du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau</em>.</strong> Một chuyến đi gia đình được lên kế hoạch chu đáo tạo cơ hội quý giá để các thành viên tận hưởng khoảng thời gian ý nghĩa bên nhau ngoài môi trường thường ngày và việc nhà. Cha mẹ và con cái có thể cùng tham gia các hoạt động thú vị và chia sẻ những trải nghiệm đáng nhớ suốt hành trình. Những khoảnh khắc chung này có thể củng cố mối quan hệ giữa các thành viên một cách tự nhiên. Theo thời gian, những kỷ niệm đáng quý từ các chuyến đi trở thành phần trân quý trong cuộc sống gia đình.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong>. Việc nạp lại năng lượng, mở rộng tầm nhìn văn hóa và xây dựng kỷ niệm gia đình bền vững đều khiến du lịch dịp lễ trở nên vô cùng xứng đáng. Vì vậy, những gia đình có điều kiện và mong muốn khám phá nên tận dụng tối đa kỳ nghỉ Tết qua những chuyến đi ý nghĩa.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Ở nhà sum vầy hay đi du lịch dịp Tết Nguyên đán?",
+                    "summary": "Phân tích hai xu hướng đón Tết hiện đại: đi du lịch để nghỉ ngơi, khám phá văn hóa mới và ở nhà giữ gìn phong tục truyền thống, sum họp gia đình nhiều thế hệ.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Tuổi Trẻ",
+                    "title": "Du lịch mùa Tết: Trải nghiệm mới mẻ và bài toán chi phí, quá tải",
+                    "summary": "Đánh giá cơ hội tạo kỷ niệm gia đình khi du lịch dịp Tết cùng những bất tiện phổ biến như giá phòng tăng cao, ùn tắc giao thông và đông đúc tại điểm tham quan.",
+                    "url": "https://tuoitre.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "BBC Travel",
+                    "title": "Lunar New Year Traditions and Changing Holiday Habits in Asia",
+                    "summary": "Examines how families balance traditional Lunar New Year customs and multi-generational reunions with the growing trend of holiday travel.",
+                    "url": "https://www.bbc.com/travel"
+                  },
+                  {
+                    "source": "National Geographic",
+                    "title": "How Tet and Lunar New Year Celebrations Bring Families Together",
+                    "summary": "Highlights the cultural meaning of Tet customs, traditional food, and family gatherings alongside modern ways of making the most of the holiday.",
+                    "url": "https://www.nationalgeographic.com/culture/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: DUY TRÌ PHONG TỤC TRUYỀN THỐNG VÀ ĐÓN TẾT TRỌN VẸN",
+                    "point_vi": "Ở nhà giúp mọi người duy trì phong tục truyền thống và đón Tết một cách trọn vẹn.",
+                    "point_en": "Staying at home allows people to maintain traditional customs and celebrate Tet properly.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional customs",
+                        "vi": "phong tục truyền thống"
+                      },
+                      {
+                        "en": "preserve cultural heritage",
+                        "vi": "bảo tồn di sản văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể chuẩn bị các món ăn truyền thống cho ngày Tết. Họ có thể trang trí nhà cửa để tạo không khí ngày Tết. Họ có thể tham gia các hoạt động truyền thống cùng gia đình.",
+                    "evidence_en": "People can prepare traditional dishes for Tet. They can decorate their houses to create a festive atmosphere. They can take part in traditional activities with their families.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "traditional dishes",
+                          "vi": "món ăn truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "decorate the house",
+                          "vi": "trang trí nhà cửa"
+                        },
+                        {
+                          "en": "festive atmosphere",
+                          "vi": "không khí lễ hội"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional activities",
+                          "vi": "hoạt động truyền thống"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: ĐOÀN TỤ VÀ THẮT CHẶT TÌNH CẢM GIA ĐÌNH",
+                    "point_vi": "Ở nhà tạo cơ hội để các thành viên đoàn tụ và thắt chặt tình cảm gia đình.",
+                    "point_en": "Staying at home gives family members opportunities to reunite and strengthen family bonds.",
+                    "point_collocations": [
+                      {
+                        "en": "family reunion",
+                        "vi": "sự đoàn tụ gia đình"
+                      },
+                      {
+                        "en": "strengthen family bonds",
+                        "vi": "thắt chặt tình cảm gia đình"
+                      }
+                    ],
+                    "evidence_vi": "Các thành viên có thể cùng nhau ăn những bữa cơm gia đình. Họ có thể thăm ông bà và họ hàng trong dịp Tết. Họ có thể trò chuyện và chia sẻ những khoảnh khắc vui vẻ bên nhau.",
+                    "evidence_en": "Family members can have family meals together. They can visit their grandparents and relatives during Tet. They can talk and share happy moments together.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family meals",
+                          "vi": "những bữa ăn gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "visit grandparents and relatives",
+                          "vi": "thăm ông bà và họ hàng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "share happy moments",
+                          "vi": "chia sẻ những khoảnh khắc vui vẻ"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: DU LỊCH DỊP TẾT CÓ THỂ TỐN KÉM VÀ GÂY CĂNG THẲNG",
+                    "point_vi": "Đi du lịch trong dịp Tết có thể tốn kém và gây căng thẳng.",
+                    "point_en": "Travelling during Tet can be expensive and stressful.",
+                    "point_collocations": [
+                      {
+                        "en": "travel expenses",
+                        "vi": "chi phí du lịch"
+                      },
+                      {
+                        "en": "crowded tourist attractions",
+                        "vi": "các điểm du lịch đông đúc"
+                      }
+                    ],
+                    "evidence_vi": "Khách sạn và phương tiện đi lại có thể đắt hơn trong dịp Tết. Các địa điểm du lịch nổi tiếng thường rất đông đúc. Mọi người có thể phải chờ đợi lâu khi sử dụng các phương tiện giao thông.",
+                    "evidence_en": "Hotels and transport can be more expensive during Tet. Famous tourist attractions are often very crowded. People may have to wait a long time when using public transport.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "hotels and transport",
+                          "vi": "khách sạn và phương tiện đi lại"
+                        },
+                        {
+                          "en": "expensive",
+                          "vi": "đắt đỏ"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "crowded tourist attractions",
+                          "vi": "các điểm du lịch đông đúc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "wait a long time",
+                          "vi": "chờ đợi lâu"
+                        },
+                        {
+                          "en": "long queues",
+                          "vi": "hàng người xếp hàng dài"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: DUY TRÌ PHONG TỤC TRUYỀN THỐNG VÀ ĐÓN TẾT TRỌN VẸN",
+                    "point_vi": "Ở nhà giúp mọi người duy trì phong tục truyền thống và đón Tết một cách trọn vẹn.",
+                    "point_en": "Staying at home allows people to maintain traditional customs and celebrate Tet properly.",
+                    "point_collocations": [
+                      {
+                        "en": "long-standing traditions",
+                        "vi": "truyền thống lâu đời"
+                      },
+                      {
+                        "en": "preserve cultural heritage",
+                        "vi": "bảo tồn di sản văn hóa"
+                      }
+                    ],
+                    "evidence_vi": "Ở nhà giúp mọi người có thêm thời gian chuẩn bị và thực hiện các phong tục quan trọng trong dịp Tết. Họ có thể hướng dẫn những thành viên trẻ hơn trong gia đình thực hiện các truyền thống lâu đời. Những hoạt động này góp phần bảo tồn di sản văn hóa của đất nước. Chúng cũng giúp thế hệ trẻ hiểu rõ hơn về ý nghĩa và giá trị của ngày Tết.",
+                    "evidence_en": "Staying at home gives people more time to prepare for and practise important Tet customs. They can teach younger family members how to follow long-standing traditions. These activities contribute to preserving the country's cultural heritage. They also help younger generations better understand the meaning and values of Tet.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "traditional customs",
+                          "vi": "phong tục truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "long-standing traditions",
+                          "vi": "truyền thống lâu đời"
+                        },
+                        {
+                          "en": "pass down traditions",
+                          "vi": "truyền lại truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "preserve cultural heritage",
+                          "vi": "bảo tồn di sản văn hóa"
+                        },
+                        {
+                          "en": "cultural identity",
+                          "vi": "bản sắc văn hóa"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "the meaning and values of Tet",
+                          "vi": "ý nghĩa và giá trị của ngày Tết"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: ĐOÀN TỤ VÀ THẮT CHẶT TÌNH CẢM GIA ĐÌNH",
+                    "point_vi": "Ở nhà tạo cơ hội để các thành viên đoàn tụ và thắt chặt tình cảm gia đình.",
+                    "point_en": "Staying at home gives family members opportunities to reunite and strengthen family bonds.",
+                    "point_collocations": [
+                      {
+                        "en": "a valuable opportunity",
+                        "vi": "một cơ hội quý giá"
+                      },
+                      {
+                        "en": "family gathering",
+                        "vi": "buổi sum họp gia đình"
+                      }
+                    ],
+                    "evidence_vi": "Tết là cơ hội quý giá để các thành viên trong gia đình đoàn tụ sau một năm bận rộn. Những buổi sum họp giúp mọi người kết nối lại với ông bà và họ hàng. Dành thời gian bên nhau giúp các thành viên thấu hiểu và hỗ trợ lẫn nhau hơn. Những hoạt động này giúp duy trì mối quan hệ thân thiết giữa các thế hệ.",
+                    "evidence_en": "Tet is a valuable opportunity for family members to reunite after a busy year. Family gatherings allow people to reconnect with their grandparents and relatives. Spending time together helps family members understand and support one another better. These activities help maintain close relationships between different generations.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "a valuable opportunity",
+                          "vi": "một cơ hội quý giá"
+                        },
+                        {
+                          "en": "family reunion",
+                          "vi": "sự đoàn tụ gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "family gathering",
+                          "vi": "buổi sum họp gia đình"
+                        },
+                        {
+                          "en": "reconnect with relatives",
+                          "vi": "kết nối lại với họ hàng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "support one another",
+                          "vi": "hỗ trợ lẫn nhau"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "different generations",
+                          "vi": "các thế hệ khác nhau"
+                        },
+                        {
+                          "en": "strengthen family bonds",
+                          "vi": "thắt chặt tình cảm gia đình"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: DU LỊCH DỊP TẾT CÓ THỂ TỐN KÉM VÀ GÂY CĂNG THẲNG",
+                    "point_vi": "Đi du lịch trong dịp Tết có thể tốn kém và gây căng thẳng.",
+                    "point_en": "Travelling during Tet can be expensive and stressful.",
+                    "point_collocations": [
+                      {
+                        "en": "peak season",
+                        "vi": "mùa cao điểm"
+                      },
+                      {
+                        "en": "traffic congestion",
+                        "vi": "ùn tắc giao thông"
+                      }
+                    ],
+                    "evidence_vi": "Chi phí du lịch có thể tăng đáng kể trong mùa cao điểm Tết. Những điểm đến nổi tiếng thường thu hút lượng lớn du khách trong thời gian này. Tình trạng ùn tắc giao thông và xếp hàng dài có thể khiến chuyến đi trở nên mệt mỏi. Những bất tiện này có thể khiến mọi người không thể tận hưởng trọn vẹn kỳ nghỉ.",
+                    "evidence_en": "Travel expenses may increase significantly during the Tet holiday peak season. Popular destinations often attract large numbers of tourists during this period. Traffic congestion and long queues can make the trip exhausting. These inconveniences may prevent people from fully enjoying their holiday.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "travel expenses",
+                          "vi": "chi phí du lịch"
+                        },
+                        {
+                          "en": "increase significantly",
+                          "vi": "tăng đáng kể"
+                        },
+                        {
+                          "en": "peak season",
+                          "vi": "mùa cao điểm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "large numbers of tourists",
+                          "vi": "số lượng lớn khách du lịch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traffic congestion",
+                          "vi": "ùn tắc giao thông"
+                        },
+                        {
+                          "en": "long queues",
+                          "vi": "hàng người xếp hàng dài"
+                        },
+                        {
+                          "en": "exhausting",
+                          "vi": "gây mệt mỏi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inconveniences",
+                          "vi": "những điều bất tiện"
+                        },
+                        {
+                          "en": "fully enjoy the holiday",
+                          "vi": "tận hưởng trọn vẹn kỳ nghỉ"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "traditional customs",
+                  "vi": "phong tục truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "traditional dishes",
+                  "vi": "món ăn truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "decorate the house",
+                  "vi": "trang trí nhà cửa",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "festive atmosphere",
+                  "vi": "không khí lễ hội",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "traditional activities",
+                  "vi": "hoạt động truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "long-standing traditions",
+                  "vi": "truyền thống lâu đời",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "family meals",
+                  "vi": "những bữa ăn gia đình",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "visit grandparents and relatives",
+                  "vi": "thăm ông bà và họ hàng",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "share happy moments",
+                  "vi": "chia sẻ những khoảnh khắc vui vẻ",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "family reunion",
+                  "vi": "sự đoàn tụ gia đình",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "a valuable opportunity",
+                  "vi": "một cơ hội quý giá",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "family gathering",
+                  "vi": "buổi sum họp gia đình",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "travel expenses",
+                  "vi": "chi phí du lịch",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "hotels and transport",
+                  "vi": "khách sạn và phương tiện đi lại",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "expensive",
+                  "vi": "đắt đỏ",
+                  "type": "Tính từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "crowded tourist attractions",
+                  "vi": "các điểm du lịch đông đúc",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "wait a long time",
+                  "vi": "chờ đợi lâu",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "peak season",
+                  "vi": "mùa cao điểm",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "decorate",
+                    "ipa": "/ˈdekəreɪt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "trang trí",
+                    "example_en": "Families decorate their houses with peach blossoms before Tet.",
+                    "example_vi": "Các gia đình trang trí nhà cửa bằng hoa đào trước Tết.",
+                    "word_family": [
+                      {
+                        "word": "decoration",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "decorative",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "festive",
+                    "ipa": "/ˈfestɪv/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "mang không khí lễ hội",
+                    "example_en": "Red lanterns and flowers create a warm festive atmosphere.",
+                    "example_vi": "Đèn lồng đỏ và hoa tạo nên một không khí lễ hội ấm áp.",
+                    "word_family": [
+                      {
+                        "word": "festival",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "preserve",
+                    "ipa": "/prɪˈzɜːrv/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "bảo tồn, giữ gìn",
+                    "example_en": "Celebrating Tet at home helps preserve our cultural heritage.",
+                    "example_vi": "Đón Tết tại nhà giúp bảo tồn di sản văn hóa của chúng ta.",
+                    "word_family": [
+                      {
+                        "word": "preservation",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "heritage",
+                    "ipa": "/ˈherɪtɪdʒ/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "di sản",
+                    "example_en": "Traditional Tet customs are an important part of national heritage.",
+                    "example_vi": "Các phong tục Tết truyền thống là một phần quan trọng của di sản dân tộc.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "identity",
+                    "ipa": "/aɪˈdentəti/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "bản sắc",
+                    "example_en": "Practising old customs protects a nation's cultural identity.",
+                    "example_vi": "Thực hành những phong tục lâu đời bảo vệ bản sắc văn hóa của một dân tộc.",
+                    "word_family": [
+                      {
+                        "word": "identify",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "reunite",
+                    "ipa": "/ˌriːjuːˈnaɪt/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "đoàn tụ, sum họp",
+                    "example_en": "Tet is the best time for distant relatives to reunite at home.",
+                    "example_vi": "Tết là thời điểm tuyệt vời nhất để họ hàng xa đoàn tụ tại nhà.",
+                    "word_family": [
+                      {
+                        "word": "reunion",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "gathering",
+                    "ipa": "/ˈɡæðərɪŋ/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "buổi sum họp, tụ họp",
+                    "example_en": "Family gatherings bring laughter and warmth to the whole house.",
+                    "example_vi": "Những buổi sum họp gia đình mang lại tiếng cười và sự ấm áp cho cả ngôi nhà.",
+                    "word_family": [
+                      {
+                        "word": "gather",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "reconnect",
+                    "ipa": "/ˌriːkəˈnekt/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "kết nối lại",
+                    "example_en": "Visiting grandparents helps young people reconnect with their roots.",
+                    "example_vi": "Thăm ông bà giúp người trẻ kết nối lại với cội nguồn của mình.",
+                    "word_family": [
+                      {
+                        "word": "connection",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "bond",
+                    "ipa": "/bɒnd/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "mối gắn kết, tình cảm gắn bó",
+                    "example_en": "Cooking together during Tet builds strong family bonds.",
+                    "example_vi": "Cùng nhau nấu ăn trong dịp Tết xây dựng mối gắn kết gia đình bền chặt.",
+                    "word_family": [
+                      {
+                        "word": "bonding",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "generation",
+                    "ipa": "/ˌdʒenəˈreɪʃn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "thế hệ",
+                    "example_en": "Tet dinners bring three generations together around one table.",
+                    "example_vi": "Những bữa cơm Tết gắn kết ba thế hệ quây quần bên một bàn ăn.",
+                    "word_family": [
+                      {
+                        "word": "generational",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "crowded",
+                    "ipa": "/ˈkraʊdɪd/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "đông đúc",
+                    "example_en": "Airports and tourist beaches are often extremely crowded during Tet.",
+                    "example_vi": "Sân bay và các bãi biển du lịch thường cực kỳ đông đúc vào dịp Tết.",
+                    "word_family": [
+                      {
+                        "word": "crowd",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "overcrowded",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "significantly",
+                    "ipa": "/sɪɡˈnɪfɪkəntli/",
+                    "pos": "adv",
+                    "level": "B2",
+                    "vi": "một cách đáng kể",
+                    "example_en": "Flight tickets and hotel rooms increase significantly during peak season.",
+                    "example_vi": "Vé máy bay và phòng khách sạn tăng đáng kể trong mùa cao điểm.",
+                    "word_family": [
+                      {
+                        "word": "significant",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "congestion",
+                    "ipa": "/kənˈdʒestʃən/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự ùn tắc",
+                    "example_en": "Heavy traffic congestion can delay holiday trips for several hours.",
+                    "example_vi": "Tình trạng ùn tắc giao thông nghiêm trọng có thể làm chậm chuyến đi nhiều giờ.",
+                    "word_family": [
+                      {
+                        "word": "congested",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "queue",
+                    "ipa": "/kjuː/",
+                    "pos": "n / v",
+                    "level": "B1",
+                    "vi": "hàng người xếp hàng; xếp hàng",
+                    "example_en": "Tourists often face long queues at restaurants and theme parks.",
+                    "example_vi": "Du khách thường phải đối mặt với hàng dài xếp hàng tại nhà hàng và công viên.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "exhausting",
+                    "ipa": "/ɪɡˈzɔːstɪŋ/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "gây mệt mỏi, kiệt sức",
+                    "example_en": "Waiting in traffic jams makes peak-season travel truly exhausting.",
+                    "example_vi": "Chờ đợi trong kẹt xe khiến việc du lịch mùa cao điểm thực sự gây mệt mỏi.",
+                    "word_family": [
+                      {
+                        "word": "exhausted",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "exhaustion",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "inconvenience",
+                    "ipa": "/ˌɪnkənˈviːniəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự bất tiện",
+                    "example_en": "Travel delays and high prices cause unnecessary inconvenience for families.",
+                    "example_vi": "Sự chậm trễ khi đi lại và giá cả cao gây ra bất tiện không đáng có cho gia đình.",
+                    "word_family": [
+                      {
+                        "word": "inconvenient",
+                        "pos": "adj"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_reason_1",
+                    "badge": "LÝ DO PHẢN ĐỐI 01",
+                    "theme": "Duy trì phong tục truyền thống & đón Tết trọn vẹn",
+                    "color": "rose",
+                    "cards": [
+                      {
+                        "en": "traditional customs",
+                        "vi": "phong tục truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Staying at home helps families practise traditional customs properly.",
+                        "example_vi": "Ở nhà giúp các gia đình thực hành các phong tục truyền thống một cách trọn vẹn."
+                      },
+                      {
+                        "en": "traditional dishes",
+                        "vi": "món ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Relatives gather in the kitchen to cook traditional dishes for Tet.",
+                        "example_vi": "Người thân quây quần trong bếp để nấu các món ăn truyền thống ngày Tết."
+                      },
+                      {
+                        "en": "decorate the house",
+                        "vi": "trang trí nhà cửa",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Parents and children decorate the house together before New Year's Eve.",
+                        "example_vi": "Cha mẹ và con cái cùng nhau trang trí nhà cửa trước đêm giao thừa."
+                      },
+                      {
+                        "en": "festive atmosphere",
+                        "vi": "không khí lễ hội",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Fresh flowers and clean rooms create a joyful festive atmosphere.",
+                        "example_vi": "Hoa tươi và những căn phòng gọn gàng tạo nên không khí lễ hội rộn ràng."
+                      },
+                      {
+                        "en": "traditional activities",
+                        "vi": "hoạt động truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Giving lucky money is one of the most loved traditional activities.",
+                        "example_vi": "Lì xì là một trong những hoạt động truyền thống được yêu thích nhất."
+                      },
+                      {
+                        "en": "long-standing traditions",
+                        "vi": "truyền thống lâu đời",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Grandparents teach children how to respect long-standing traditions.",
+                        "example_vi": "Ông bà dạy con cháu cách trân trọng những truyền thống lâu đời."
+                      },
+                      {
+                        "en": "pass down traditions",
+                        "vi": "truyền lại truyền thống",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Staying home during Tet allows parents to pass down traditions naturally.",
+                        "example_vi": "Ở nhà trong dịp Tết cho phép cha mẹ truyền lại truyền thống một cách tự nhiên."
+                      },
+                      {
+                        "en": "preserve cultural heritage",
+                        "vi": "bảo tồn di sản văn hóa",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Celebrating Tet properly helps preserve cultural heritage for the future.",
+                        "example_vi": "Đón Tết trọn vẹn giúp bảo tồn di sản văn hóa cho tương lai."
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Traditional festivals play a central role in protecting cultural identity.",
+                        "example_vi": "Các lễ hội truyền thống đóng vai trò trung tâm trong việc bảo vệ bản sắc văn hóa."
+                      },
+                      {
+                        "en": "the meaning and values of Tet",
+                        "vi": "ý nghĩa và giá trị của ngày Tết",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Younger generations learn the meaning and values of Tet through home rituals.",
+                        "example_vi": "Thế hệ trẻ hiểu ý nghĩa và giá trị của ngày Tết qua các nghi thức tại nhà."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_2",
+                    "badge": "LÝ DO PHẢN ĐỐI 02",
+                    "theme": "Đoàn tụ & thắt chặt tình cảm gia đình",
+                    "color": "orange",
+                    "cards": [
+                      {
+                        "en": "family meals",
+                        "vi": "những bữa ăn gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Sharing warm family meals is the highlight of Tet holiday.",
+                        "example_vi": "Cùng ăn những bữa ăn gia đình ấm cúng là điểm nhấn của kỳ nghỉ Tết."
+                      },
+                      {
+                        "en": "visit grandparents and relatives",
+                        "vi": "thăm ông bà và họ hàng",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "People often visit grandparents and relatives on the first days of Tet.",
+                        "example_vi": "Mọi người thường thăm ông bà và họ hàng vào những ngày đầu năm."
+                      },
+                      {
+                        "en": "share happy moments",
+                        "vi": "chia sẻ những khoảnh khắc vui vẻ",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Family members talk and share happy moments around the tea table.",
+                        "example_vi": "Các thành viên gia đình trò chuyện và chia sẻ những khoảnh khắc vui vẻ bên bàn trà."
+                      },
+                      {
+                        "en": "family reunion",
+                        "vi": "sự đoàn tụ gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet is the most meaningful occasion for a complete family reunion.",
+                        "example_vi": "Tết là dịp ý nghĩa nhất cho một sự đoàn tụ gia đình trọn vẹn."
+                      },
+                      {
+                        "en": "a valuable opportunity",
+                        "vi": "một cơ hội quý giá",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "The Tet break offers a valuable opportunity to see distant relatives.",
+                        "example_vi": "Kỳ nghỉ Tết mang lại một cơ hội quý giá để gặp gỡ họ hàng ở xa."
+                      },
+                      {
+                        "en": "family gathering",
+                        "vi": "buổi sum họp gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Every family gathering reminds people of love and gratitude.",
+                        "example_vi": "Mỗi buổi sum họp gia đình nhắc nhở mọi người về tình yêu thương và lòng biết ơn."
+                      },
+                      {
+                        "en": "reconnect with relatives",
+                        "vi": "kết nối lại với họ hàng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Staying home gives busy adults time to reconnect with relatives.",
+                        "example_vi": "Ở nhà mang lại cho người lớn bận rộn thời gian để kết nối lại với họ hàng."
+                      },
+                      {
+                        "en": "support one another",
+                        "vi": "hỗ trợ lẫn nhau",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Close conversations help family members understand and support one another.",
+                        "example_vi": "Những cuộc trò chuyện gần gũi giúp các thành viên thấu hiểu và hỗ trợ lẫn nhau."
+                      },
+                      {
+                        "en": "strengthen family bonds",
+                        "vi": "thắt chặt tình cảm gia đình",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Spending Tet together at home can deeply strengthen family bonds.",
+                        "example_vi": "Đón Tết cùng nhau tại nhà có thể thắt chặt sâu sắc tình cảm gia đình."
+                      },
+                      {
+                        "en": "different generations",
+                        "vi": "các thế hệ khác nhau",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet celebrations bridge the gap between different generations.",
+                        "example_vi": "Các hoạt động đón Tết thu hẹp khoảng cách giữa các thế hệ khác nhau."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_3",
+                    "badge": "LÝ DO PHẢN ĐỐI 03",
+                    "theme": "Du lịch dịp Tết tốn kém & gây căng thẳng",
+                    "color": "cyan",
+                    "cards": [
+                      {
+                        "en": "travel expenses",
+                        "vi": "chi phí du lịch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Travel expenses often double during the Lunar New Year week.",
+                        "example_vi": "Chi phí du lịch thường tăng gấp đôi trong tuần lễ Tết Nguyên đán."
+                      },
+                      {
+                        "en": "hotels and transport",
+                        "vi": "khách sạn và phương tiện đi lại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Hotels and transport cost much more during major holidays.",
+                        "example_vi": "Khách sạn và phương tiện đi lại tốn kém hơn nhiều vào các dịp lễ lớn."
+                      },
+                      {
+                        "en": "expensive",
+                        "vi": "đắt đỏ",
+                        "type": "Tính từ",
+                        "level": "B1",
+                        "example_en": "Travelling with a large family during Tet can be very expensive.",
+                        "example_vi": "Đi du lịch cùng một gia đình đông người vào dịp Tết có thể rất đắt đỏ."
+                      },
+                      {
+                        "en": "crowded tourist attractions",
+                        "vi": "các điểm du lịch đông đúc",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Crowded tourist attractions make it hard to relax or take photos.",
+                        "example_vi": "Các điểm du lịch đông đúc khiến mọi người khó thư giãn hay chụp ảnh."
+                      },
+                      {
+                        "en": "wait a long time",
+                        "vi": "chờ đợi lâu",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Travellers often have to wait a long time at airports and stations.",
+                        "example_vi": "Du khách thường phải chờ đợi lâu tại sân bay và nhà ga."
+                      },
+                      {
+                        "en": "peak season",
+                        "vi": "mùa cao điểm",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Booking rooms during the Tet peak season requires a big budget.",
+                        "example_vi": "Đặt phòng trong mùa cao điểm Tết đòi hỏi một khoản ngân sách lớn."
+                      },
+                      {
+                        "en": "increase significantly",
+                        "vi": "tăng đáng kể",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Airfares and meal prices increase significantly during Tet.",
+                        "example_vi": "Giá vé máy bay và giá bữa ăn tăng đáng kể trong dịp Tết."
+                      },
+                      {
+                        "en": "large numbers of tourists",
+                        "vi": "số lượng lớn khách du lịch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Popular coastal cities attract large numbers of tourists every spring.",
+                        "example_vi": "Các thành phố biển nổi tiếng thu hút số lượng lớn khách du lịch mỗi mùa xuân."
+                      },
+                      {
+                        "en": "traffic congestion",
+                        "vi": "ùn tắc giao thông",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Severe traffic congestion wastes hours on busy highways.",
+                        "example_vi": "Tình trạng ùn tắc giao thông nghiêm trọng làm lãng phí nhiều giờ trên các tuyến cao tốc."
+                      },
+                      {
+                        "en": "long queues",
+                        "vi": "hàng người xếp hàng dài",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Standing in long queues at ticket counters tires out young children.",
+                        "example_vi": "Đứng trong hàng người xếp hàng dài tại quầy vé làm trẻ nhỏ mệt mỏi."
+                      },
+                      {
+                        "en": "exhausting",
+                        "vi": "gây mệt mỏi",
+                        "type": "Tính từ",
+                        "level": "B2",
+                        "example_en": "Crowded resorts and delayed flights can make a holiday exhausting.",
+                        "example_vi": "Các khu nghỉ dưỡng đông đúc và chuyến bay bị trễ có thể khiến kỳ nghỉ gây mệt mỏi."
+                      },
+                      {
+                        "en": "fully enjoy the holiday",
+                        "vi": "tận hưởng trọn vẹn kỳ nghỉ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "High costs and crowds stop people from fully enjoying the holiday.",
+                        "example_vi": "Chi phí cao và cảnh đông đúc ngăn mọi người tận hưởng trọn vẹn kỳ nghỉ."
+                      },
+                      {
+                        "en": "inconveniences",
+                        "vi": "những điều bất tiện",
+                        "type": "Danh từ",
+                        "level": "B2",
+                        "example_en": "Staying home helps families avoid unnecessary travel inconveniences.",
+                        "example_vi": "Ở nhà giúp các gia đình tránh được những điều bất tiện không đáng có khi đi du lịch."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_tet",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Tet Holiday",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "Tet Holiday",
+                        "vi": "Tết Nguyên đán",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet Holiday is the biggest traditional celebration in Vietnam.",
+                        "example_vi": "Tết Nguyên đán là lễ kỷ niệm truyền thống lớn nhất tại Việt Nam."
+                      },
+                      {
+                        "en": "Lunar New Year",
+                        "vi": "Tết Nguyên đán",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many families prepare special dishes for the Lunar New Year.",
+                        "example_vi": "Nhiều gia đình chuẩn bị các món ăn đặc biệt cho dịp Tết Nguyên đán."
+                      },
+                      {
+                        "en": "traditional celebration",
+                        "vi": "lễ kỷ niệm truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet is a meaningful traditional celebration across many Asian countries.",
+                        "example_vi": "Tết là một lễ kỷ niệm truyền thống đầy ý nghĩa ở nhiều quốc gia châu Á."
+                      },
+                      {
+                        "en": "family reunion",
+                        "vi": "sự đoàn tụ gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Tet is an ideal time for a warm family reunion after a busy year.",
+                        "example_vi": "Tết là thời điểm lý tưởng cho một sự đoàn tụ gia đình ấm áp sau một năm bận rộn."
+                      },
+                      {
+                        "en": "cultural activities",
+                        "vi": "hoạt động văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Local festivals offer many interesting cultural activities during Tet.",
+                        "example_vi": "Các lễ hội địa phương mang đến nhiều hoạt động văn hóa thú vị trong dịp Tết."
+                      },
+                      {
+                        "en": "traditional values",
+                        "vi": "các giá trị truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Celebrating Tet at home helps children respect traditional values.",
+                        "example_vi": "Đón Tết tại nhà giúp trẻ em trân trọng các giá trị truyền thống."
+                      },
+                      {
+                        "en": "spend the holiday at home",
+                        "vi": "dành kỳ nghỉ ở nhà",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Many older people prefer to spend the holiday at home with relatives.",
+                        "example_vi": "Nhiều người lớn tuổi thích dành kỳ nghỉ ở nhà cùng họ hàng."
+                      },
+                      {
+                        "en": "travel during the holiday",
+                        "vi": "đi du lịch trong kỳ nghỉ",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Young families increasingly choose to travel during the holiday.",
+                        "example_vi": "Các gia đình trẻ ngày càng chọn đi du lịch trong kỳ nghỉ."
+                      },
+                      {
+                        "en": "tourist destinations",
+                        "vi": "các điểm đến du lịch",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Famous tourist destinations often become very busy during Tet.",
+                        "example_vi": "Các điểm đến du lịch nổi tiếng thường trở nên rất đông đúc vào dịp Tết."
+                      },
+                      {
+                        "en": "personal preferences",
+                        "vi": "sở thích cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Choosing to stay home or travel depends largely on personal preferences.",
+                        "example_vi": "Chọn ở nhà hay đi du lịch phụ thuộc phần lớn vào sở thích cá nhân."
+                      },
+                      {
+                        "en": "have different priorities",
+                        "vi": "có những ưu tiên khác nhau",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Families have different priorities when planning their Tet break.",
+                        "example_vi": "Các gia đình có những ưu tiên khác nhau khi lên kế hoạch cho kỳ nghỉ Tết."
+                      },
+                      {
+                        "en": "make the most of the holiday",
+                        "vi": "tận dụng tối đa kỳ nghỉ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Good planning helps people make the most of the holiday.",
+                        "example_vi": "Lên kế hoạch tốt giúp mọi người tận dụng tối đa kỳ nghỉ."
+                      },
+                      {
+                        "en": "a memorable holiday",
+                        "vi": "một kỳ nghỉ đáng nhớ",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Spending quality time with loved ones creates a memorable holiday.",
+                        "example_vi": "Dành khoảng thời gian ý nghĩa bên người thân tạo nên một kỳ nghỉ đáng nhớ."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>staying at home allows people to maintain traditional customs and celebrate Tet properly</em>.</strong> First, people can prepare traditional dishes for Tet together in the kitchen. In addition, they can decorate their houses with flowers to create a warm festive atmosphere. As a result, they can take part in meaningful traditional activities with their families.\n\n<strong>Another important reason is that <em>staying at home gives family members opportunities to reunite and strengthen family bonds</em>.</strong> Specifically, family members can have warm family meals together after a busy year. Moreover, they can visit their grandparents and relatives during Tet to send good wishes. Therefore, they can talk comfortably and share happy moments together at home.\n\n<strong>A further reason supporting my viewpoint is that <em>travelling during Tet can be expensive and stressful</em>.</strong> For instance, hotels and transport can be much more expensive during Tet than at other times of the year. Furthermore, famous tourist attractions are often very crowded with visitors. Consequently, people may have to wait a long time when using public transport and feel tired instead of relaxed.\n\nIn conclusion, I strongly disagree with the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that families treasure this special time together at home.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>ở nhà giúp mọi người duy trì phong tục truyền thống và đón Tết một cách trọn vẹn</em>.</strong> Trước hết, mọi người có thể cùng nhau chuẩn bị các món ăn truyền thống cho ngày Tết trong căn bếp. Ngoài ra, họ có thể trang trí nhà cửa bằng hoa để tạo nên không khí lễ hội ấm áp. Kết quả là họ có thể tham gia các hoạt động truyền thống đầy ý nghĩa cùng gia đình.\n\n<strong>Một lý do quan trọng khác là <em>ở nhà tạo cơ hội để các thành viên đoàn tụ và thắt chặt tình cảm gia đình</em>.</strong> Cụ thể, các thành viên trong gia đình có thể cùng nhau ăn những bữa cơm gia đình ấm cúng sau một năm bận rộn. Hơn nữa, họ có thể thăm ông bà và họ hàng trong dịp Tết để gửi những lời chúc tốt đẹp. Vì vậy, họ có thể trò chuyện thoải mái và chia sẻ những khoảnh khắc vui vẻ bên nhau tại nhà.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>đi du lịch trong dịp Tết có thể tốn kém và gây căng thẳng</em>.</strong> Chẳng hạn, khách sạn và phương tiện đi lại có thể đắt hơn nhiều trong dịp Tết so với những thời điểm khác trong năm. Bên cạnh đó, các địa điểm du lịch nổi tiếng thường rất đông đúc du khách. Do đó, mọi người có thể phải chờ đợi lâu khi sử dụng các phương tiện giao thông và cảm thấy mệt mỏi thay vì thư giãn.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, điều cần thiết là các gia đình cần trân trọng khoảng thời gian đặc biệt này bên nhau tại nhà.",
+              "sample_b2": "Nowadays, the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong> has sparked considerable debate across Asian societies. From my perspective, I strongly disagree with this viewpoint because remaining at home protects traditional values, fosters meaningful family reunions, and avoids the high costs and stress of peak-season travel. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>staying at home allows people to maintain traditional customs and celebrate Tet properly</em>.</strong> Staying at home gives people sufficient time to prepare for and practise important Tet customs without rushing. Parents and grandparents can also teach younger family members how to follow long-standing traditions, such as decorating the house and cooking traditional dishes. These activities contribute directly to preserving the country's cultural heritage and cultural identity. They also help younger generations better understand the true meaning and values of Tet.\n\n<strong>Secondly, <em>staying at home gives family members opportunities to reunite and strengthen family bonds</em>.</strong> Tet is a valuable opportunity for family members to reunite after a busy year of work and study. Warm family gatherings allow people to reconnect with their grandparents and distant relatives in a peaceful setting. Spending quality time together helps family members understand and support one another far better. Over the years, these activities help maintain close relationships between different generations.\n\n<strong>Finally, <em>travelling during Tet can be expensive and stressful</em>.</strong> Travel expenses, including hotel rooms and transport tickets, may increase significantly during the Tet holiday peak season. Popular destinations also attract large numbers of tourists during this short period. As a result, severe traffic congestion and long queues at restaurants or tourist sites can make the trip truly exhausting. These inconveniences may prevent people from fully enjoying their holiday and resting properly.\n\nIn conclusion, I strongly disagree with the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong>. Preserving cultural heritage, cherishing multi-generational family reunions, and avoiding peak-season stress all make celebrating at home far more rewarding. Therefore, people should prioritize staying home during Tet and save holiday trips for quieter times of the year.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong> đã làm dấy lên nhiều tranh luận đáng chú ý tại các xã hội châu Á. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với góc nhìn này vì ở nhà bảo vệ các giá trị truyền thống, nuôi dưỡng những buổi sum họp gia đình ý nghĩa và tránh được chi phí cao cũng như áp lực của du lịch mùa cao điểm. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>ở nhà giúp mọi người duy trì phong tục truyền thống và đón Tết một cách trọn vẹn</em>.</strong> Ở nhà giúp mọi người có đủ thời gian chuẩn bị và thực hiện các phong tục quan trọng trong dịp Tết mà không bị vội vàng. Cha mẹ và ông bà cũng có thể hướng dẫn những thành viên trẻ hơn trong gia đình thực hiện các truyền thống lâu đời như trang trí nhà cửa và nấu các món ăn truyền thống. Những hoạt động này góp phần trực tiếp bảo tồn di sản văn hóa và bản sắc văn hóa của đất nước. Chúng cũng giúp thế hệ trẻ hiểu rõ hơn về ý nghĩa và giá trị đích thực của ngày Tết.\n\n<strong>Thứ hai, <em>ở nhà tạo cơ hội để các thành viên đoàn tụ và thắt chặt tình cảm gia đình</em>.</strong> Tết là cơ hội quý giá để các thành viên trong gia đình đoàn tụ sau một năm làm việc và học tập bận rộn. Những buổi sum họp gia đình ấm áp giúp mọi người kết nối lại với ông bà và họ hàng xa trong không gian bình yên. Dành thời gian ý nghĩa bên nhau giúp các thành viên thấu hiểu và hỗ trợ lẫn nhau tốt hơn nhiều. Qua nhiều năm, những hoạt động này giúp duy trì mối quan hệ thân thiết giữa các thế hệ khác nhau.\n\n<strong>Cuối cùng, <em>đi du lịch trong dịp Tết có thể tốn kém và gây căng thẳng</em>.</strong> Chi phí du lịch, bao gồm phòng khách sạn và vé đi lại, có thể tăng đáng kể trong mùa cao điểm Tết. Những điểm đến nổi tiếng cũng thu hút lượng lớn du khách trong khoảng thời gian ngắn này. Hệ quả là tình trạng ùn tắc giao thông nghiêm trọng và xếp hàng dài tại nhà hàng hay điểm tham quan có thể khiến chuyến đi trở nên thực sự mệt mỏi. Những bất tiện này có thể ngăn mọi người tận hưởng trọn vẹn kỳ nghỉ và nghỉ ngơi đúng nghĩa.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong>. Bảo tồn di sản văn hóa, trân trọng sự đoàn tụ gia đình nhiều thế hệ và tránh căng thẳng mùa cao điểm đều khiến việc đón Tết tại nhà ý nghĩa hơn nhiều. Vì vậy, mọi người nên ưu tiên ở nhà dịp Tết và dành những chuyến du lịch vào những thời điểm yên tĩnh hơn trong năm.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Ở nhà sum vầy hay đi du lịch dịp Tết Nguyên đán?",
+                    "summary": "Phân tích hai xu hướng đón Tết hiện đại: đi du lịch để nghỉ ngơi, khám phá văn hóa mới và ở nhà giữ gìn phong tục truyền thống, sum họp gia đình nhiều thế hệ.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Tuổi Trẻ",
+                    "title": "Du lịch mùa Tết: Trải nghiệm mới mẻ và bài toán chi phí, quá tải",
+                    "summary": "Đánh giá cơ hội tạo kỷ niệm gia đình khi du lịch dịp Tết cùng những bất tiện phổ biến như giá phòng tăng cao, ùn tắc giao thông và đông đúc tại điểm tham quan.",
+                    "url": "https://tuoitre.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "BBC Travel",
+                    "title": "Lunar New Year Traditions and Changing Holiday Habits in Asia",
+                    "summary": "Examines how families balance traditional Lunar New Year customs and multi-generational reunions with the growing trend of holiday travel.",
+                    "url": "https://www.bbc.com/travel"
+                  },
+                  {
+                    "source": "National Geographic",
+                    "title": "How Tet and Lunar New Year Celebrations Bring Families Together",
+                    "summary": "Highlights the cultural meaning of Tet customs, traditional food, and family gatherings alongside modern ways of making the most of the holiday.",
+                    "url": "https://www.nationalgeographic.com/culture/"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: GIÚP THƯ GIÃN VÀ THOÁT KHỎI THÓI QUEN HẰNG NGÀY",
+                "point_vi": "Du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày.",
+                "point_en": "Travelling during Tet helps people relax and escape from their daily routines.",
+                "point_collocations": [
+                  {
+                    "en": "daily routines",
+                    "vi": "thói quen hằng ngày"
+                  },
+                  {
+                    "en": "take a break",
+                    "vi": "nghỉ ngơi"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể nghỉ ngơi sau một năm làm việc và học tập vất vả. Họ có thể đến những địa điểm đẹp và tận hưởng không khí trong lành. Du lịch giúp họ cảm thấy vui vẻ hơn và giảm căng thẳng.",
+                "evidence_en": "People can take a break after a busy year of work and study. They can visit beautiful places and enjoy fresh air. Travelling helps them feel happier and reduce stress.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "take a break",
+                      "vi": "nghỉ ngơi"
+                    },
+                    {
+                      "en": "work pressure",
+                      "vi": "áp lực công việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a change of environment",
+                      "vi": "sự thay đổi môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve one's mood",
+                      "vi": "cải thiện tâm trạng"
+                    },
+                    {
+                      "en": "recharge one's energy",
+                      "vi": "nạp lại năng lượng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: KHÁM PHÁ ĐỊA ĐIỂM MỚI VÀ TRẢI NGHIỆM VĂN HÓA KHÁC NHAU",
+                "point_vi": "Du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau.",
+                "point_en": "Travelling during Tet provides opportunities to explore new places and experience different cultures.",
+                "point_collocations": [
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá địa điểm mới"
+                  },
+                  {
+                    "en": "cultural awareness",
+                    "vi": "nhận thức văn hóa"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể tham quan những địa điểm du lịch nổi tiếng. Họ có thể thưởng thức các món ăn địa phương và tìm hiểu phong tục của những vùng miền khác nhau. Họ có thể có thêm những trải nghiệm mới và học hỏi nhiều điều thú vị.",
+                "evidence_en": "People can visit famous tourist attractions. They can try local food and learn about the customs of different regions. They can gain new experiences and learn interesting things.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "tourist attractions",
+                      "vi": "điểm tham quan du lịch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local food",
+                      "vi": "món ăn địa phương"
+                    },
+                    {
+                      "en": "regional customs",
+                      "vi": "phong tục vùng miền"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "gain new experiences",
+                      "vi": "có thêm trải nghiệm mới"
+                    },
+                    {
+                      "en": "broaden one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: GIÚP CÁC GIA ĐÌNH TẠO NÊN NHỮNG KỶ NIỆM ĐẶC BIỆT BÊN NHAU",
+                "point_vi": "Du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau.",
+                "point_en": "Travelling during Tet helps families create special memories together.",
+                "point_collocations": [
+                  {
+                    "en": "family trip",
+                    "vi": "chuyến đi gia đình"
+                  },
+                  {
+                    "en": "valuable memories",
+                    "vi": "những kỷ niệm đáng quý"
+                  }
+                ],
+                "evidence_vi": "Các thành viên trong gia đình có thể dành nhiều thời gian bên nhau hơn. Họ có thể tham quan những địa điểm thú vị và chụp ảnh cùng nhau. Những chuyến đi này giúp các thành viên trở nên gắn bó hơn.",
+                "evidence_en": "Family members can spend more time together. They can visit interesting places and take photos together. These trips help family members become closer.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "spend time together",
+                      "vi": "dành thời gian bên nhau"
+                    },
+                    {
+                      "en": "quality time",
+                      "vi": "khoảng thời gian ý nghĩa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "take photos together",
+                      "vi": "chụp ảnh cùng nhau"
+                    },
+                    {
+                      "en": "enjoyable activities",
+                      "vi": "các hoạt động thú vị"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "become closer",
+                      "vi": "trở nên gắn bó hơn"
+                    },
+                    {
+                      "en": "strengthen family relationships",
+                      "vi": "củng cố tình cảm gia đình"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: GIÚP THƯ GIÃN VÀ THOÁT KHỎI THÓI QUEN HẰNG NGÀY",
+                "point_vi": "Du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày.",
+                "point_en": "Travelling during Tet helps people relax and escape from their daily routines.",
+                "point_collocations": [
+                  {
+                    "en": "escape from a busy schedule",
+                    "vi": "thoát khỏi lịch trình bận rộn"
+                  },
+                  {
+                    "en": "refresh one's mind",
+                    "vi": "làm mới tinh thần"
+                  }
+                ],
+                "evidence_vi": "Du lịch giúp mọi người tạm thời thoát khỏi lịch trình bận rộn và áp lực công việc. Việc thay đổi môi trường có thể giúp họ làm mới tinh thần và cải thiện tâm trạng. Các hoạt động ngoài trời có thể cải thiện sức khỏe thể chất và tinh thần. Sau kỳ nghỉ, họ có thể quay lại công việc với nhiều năng lượng và động lực hơn.",
+                "evidence_en": "Travelling allows people to temporarily escape from their busy schedules and work pressure. A change of environment can help them refresh their minds and improve their mood. Outdoor activities can improve their physical and mental health. After the holiday, they can return to work with more energy and motivation.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "escape from a busy schedule",
+                      "vi": "thoát khỏi lịch trình bận rộn"
+                    },
+                    {
+                      "en": "work pressure",
+                      "vi": "áp lực công việc"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a change of environment",
+                      "vi": "sự thay đổi môi trường"
+                    },
+                    {
+                      "en": "refresh one's mind",
+                      "vi": "làm mới tinh thần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical and mental health",
+                      "vi": "sức khỏe thể chất và tinh thần"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recharge one's energy",
+                      "vi": "nạp lại năng lượng"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: KHÁM PHÁ ĐỊA ĐIỂM MỚI VÀ TRẢI NGHIỆM VĂN HÓA KHÁC NHAU",
+                "point_vi": "Du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau.",
+                "point_en": "Travelling during Tet provides opportunities to explore new places and experience different cultures.",
+                "point_collocations": [
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá địa điểm mới"
+                  },
+                  {
+                    "en": "broaden one's knowledge",
+                    "vi": "mở rộng kiến thức"
+                  }
+                ],
+                "evidence_vi": "Du lịch giúp mọi người khám phá vẻ đẹp và đặc điểm riêng của những vùng miền khác nhau. Họ có thể trải nghiệm các phong tục địa phương và hiểu thêm về lối sống của người dân ở những nơi khác. Những trải nghiệm này giúp mở rộng kiến thức và nâng cao nhận thức về văn hóa. Nhờ đó, họ có thể trở nên cởi mở hơn và hiểu biết hơn về thế giới xung quanh.",
+                "evidence_en": "Travelling allows people to discover the beauty and unique features of different regions. They can experience local customs and learn more about the lifestyles of people in other places. These experiences help broaden people's knowledge and increase their cultural awareness. As a result, they can become more open-minded and knowledgeable about the world around them.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "unique features",
+                      "vi": "đặc điểm riêng biệt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "regional customs",
+                      "vi": "phong tục vùng miền"
+                    },
+                    {
+                      "en": "local lifestyles",
+                      "vi": "lối sống địa phương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "broaden one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    },
+                    {
+                      "en": "cultural awareness",
+                      "vi": "nhận thức văn hóa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "open-minded",
+                      "vi": "cởi mở"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: GIÚP CÁC GIA ĐÌNH TẠO NÊN NHỮNG KỶ NIỆM ĐẶC BIỆT BÊN NHAU",
+                "point_vi": "Du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau.",
+                "point_en": "Travelling during Tet helps families create special memories together.",
+                "point_collocations": [
+                  {
+                    "en": "quality time",
+                    "vi": "khoảng thời gian ý nghĩa"
+                  },
+                  {
+                    "en": "strengthen family relationships",
+                    "vi": "củng cố tình cảm gia đình"
+                  }
+                ],
+                "evidence_vi": "Một chuyến đi gia đình tạo cơ hội để các thành viên tận hưởng khoảng thời gian ý nghĩa bên nhau ngoài môi trường thường ngày. Họ có thể cùng tham gia các hoạt động thú vị và chia sẻ những trải nghiệm đáng nhớ. Những khoảnh khắc chung này có thể củng cố mối quan hệ giữa các thành viên. Những kỷ niệm từ các chuyến đi có thể trở thành những điều đáng quý trong cuộc sống gia đình.",
+                "evidence_en": "A family trip gives members a chance to enjoy quality time together outside their daily environment. They can take part in enjoyable activities and share memorable experiences. These shared moments can strengthen relationships between family members. The memories from these trips can become valuable parts of family life.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "family trip",
+                      "vi": "chuyến đi gia đình"
+                    },
+                    {
+                      "en": "quality time",
+                      "vi": "khoảng thời gian ý nghĩa"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "enjoyable activities",
+                      "vi": "các hoạt động thú vị"
+                    },
+                    {
+                      "en": "memorable experiences",
+                      "vi": "những trải nghiệm đáng nhớ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "shared moments",
+                      "vi": "những khoảnh khắc chung"
+                    },
+                    {
+                      "en": "strengthen family relationships",
+                      "vi": "củng cố tình cảm gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "valuable memories",
+                      "vi": "những kỷ niệm đáng quý"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "take a break",
+              "vi": "nghỉ ngơi",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "daily routines",
+              "vi": "thói quen hằng ngày",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "work pressure",
+              "vi": "áp lực công việc",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "escape from a busy schedule",
+              "vi": "thoát khỏi lịch trình bận rộn",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "a change of environment",
+              "vi": "sự thay đổi môi trường",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "refresh one's mind",
+              "vi": "làm mới tinh thần",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "explore new places",
+              "vi": "khám phá địa điểm mới",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "tourist attractions",
+              "vi": "điểm tham quan du lịch",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "local food",
+              "vi": "món ăn địa phương",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "regional customs",
+              "vi": "phong tục vùng miền",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "unique features",
+              "vi": "đặc điểm riêng biệt",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "local lifestyles",
+              "vi": "lối sống địa phương",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "family trip",
+              "vi": "chuyến đi gia đình",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "spend time together",
+              "vi": "dành thời gian bên nhau",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "take photos together",
+              "vi": "chụp ảnh cùng nhau",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "become closer",
+              "vi": "trở nên gắn bó hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "quality time",
+              "vi": "khoảng thời gian ý nghĩa",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "enjoyable activities",
+              "vi": "các hoạt động thú vị",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "routine",
+                "ipa": "/ruːˈtiːn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thói quen hằng ngày",
+                "example_en": "A holiday trip helps workers escape from their daily routine.",
+                "example_vi": "Một chuyến du lịch nghỉ lễ giúp người đi làm thoát khỏi thói quen hằng ngày.",
+                "word_family": [
+                  {
+                    "word": "routinely",
+                    "pos": "adv"
+                  }
+                ]
+              },
+              {
+                "word": "temporarily",
+                "ipa": "/ˌtempəˈrerəli/",
+                "pos": "adv",
+                "level": "B2",
+                "vi": "tạm thời",
+                "example_en": "Travelling allows people to temporarily forget work pressure.",
+                "example_vi": "Du lịch cho phép mọi người tạm thời quên đi áp lực công việc.",
+                "word_family": [
+                  {
+                    "word": "temporary",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "refresh",
+                "ipa": "/rɪˈfreʃ/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "làm mới, giúp tỉnh táo lại",
+                "example_en": "Mountain air can quickly refresh your mind after a long year.",
+                "example_vi": "Không khí vùng núi có thể nhanh chóng làm mới tinh thần sau một năm dài.",
+                "word_family": [
+                  {
+                    "word": "refreshing",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "refreshed",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "mood",
+                "ipa": "/muːd/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "tâm trạng",
+                "example_en": "Visiting a peaceful beach improves people's mood right away.",
+                "example_vi": "Ghé thăm một bãi biển yên bình cải thiện tâm trạng của mọi người ngay lập tức.",
+                "word_family": [
+                  {
+                    "word": "moody",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "recharge",
+                "ipa": "/ˌriːˈtʃɑːrdʒ/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "nạp lại (năng lượng)",
+                "example_en": "Employees need a real break during Tet to recharge their energy.",
+                "example_vi": "Nhân viên cần một kỳ nghỉ thực sự trong dịp Tết để nạp lại năng lượng.",
+                "word_family": []
+              },
+              {
+                "word": "motivation",
+                "ipa": "/ˌməʊtɪˈveɪʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "động lực",
+                "example_en": "People return to work with higher motivation after a relaxing trip.",
+                "example_vi": "Mọi người quay lại làm việc với động lực cao hơn sau một chuyến đi thư giãn.",
+                "word_family": [
+                  {
+                    "word": "motivate",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "motivated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "attraction",
+                "ipa": "/əˈtrækʃn/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "điểm tham quan, sức hút",
+                "example_en": "Families enjoy visiting famous tourist attractions in central Vietnam.",
+                "example_vi": "Các gia đình thích tham quan những điểm du lịch nổi tiếng ở miền Trung Việt Nam.",
+                "word_family": [
+                  {
+                    "word": "attract",
+                    "pos": "v"
+                  },
+                  {
+                    "word": "attractive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "custom",
+                "ipa": "/ˈkʌstəm/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "phong tục, tập quán",
+                "example_en": "Travellers can learn about interesting local customs in each province.",
+                "example_vi": "Du khách có thể tìm hiểu những phong tục địa phương thú vị ở mỗi tỉnh thành.",
+                "word_family": [
+                  {
+                    "word": "customary",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "feature",
+                "ipa": "/ˈfiːtʃər/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "đặc điểm, nét đặc trưng",
+                "example_en": "Every region has its own unique cultural features during Tet.",
+                "example_vi": "Mỗi vùng miền có những đặc điểm văn hóa riêng biệt trong dịp Tết.",
+                "word_family": []
+              },
+              {
+                "word": "lifestyle",
+                "ipa": "/ˈlaɪfstaɪl/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "lối sống",
+                "example_en": "Visiting rural towns shows travellers a calmer local lifestyle.",
+                "example_vi": "Ghé thăm các thị trấn nông thôn cho du khách thấy một lối sống địa phương bình yên hơn.",
+                "word_family": []
+              },
+              {
+                "word": "broaden",
+                "ipa": "/ˈbrɔːdn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "mở rộng",
+                "example_en": "Travelling to new regions helps young people broaden their knowledge.",
+                "example_vi": "Đi du lịch đến những vùng đất mới giúp người trẻ mở rộng kiến thức.",
+                "word_family": [
+                  {
+                    "word": "broad",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "awareness",
+                "ipa": "/əˈweərnəs/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "nhận thức, sự hiểu biết",
+                "example_en": "Direct cultural trips increase children's cultural awareness naturally.",
+                "example_vi": "Những chuyến đi văn hóa trực tiếp nâng cao nhận thức văn hóa của trẻ một cách tự nhiên.",
+                "word_family": [
+                  {
+                    "word": "aware",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "open-minded",
+                "ipa": "/ˌəʊpən ˈmaɪndɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "cởi mở, phóng khoáng",
+                "example_en": "Meeting people from different regions makes travellers more open-minded.",
+                "example_vi": "Gặp gỡ người dân ở nhiều vùng khác nhau giúp du khách trở nên cởi mở hơn.",
+                "word_family": [
+                  {
+                    "word": "open-mindedness",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "memorable",
+                "ipa": "/ˈmemərəbl/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đáng nhớ",
+                "example_en": "A Tet trip to the mountains creates truly memorable experiences.",
+                "example_vi": "Một chuyến du lịch Tết lên vùng núi tạo nên những trải nghiệm thực sự đáng nhớ.",
+                "word_family": [
+                  {
+                    "word": "memory",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "memorize",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "strengthen",
+                "ipa": "/ˈstreŋθn/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "củng cố, thắt chặt",
+                "example_en": "Shared holiday activities strengthen relationships inside the family.",
+                "example_vi": "Các hoạt động nghỉ lễ chung giúp củng cố mối quan hệ trong gia đình.",
+                "word_family": [
+                  {
+                    "word": "strength",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "strong",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "valuable",
+                "ipa": "/ˈvæljuəbl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "đáng quý, có giá trị",
+                "example_en": "Photos from family holidays become valuable memories for years.",
+                "example_vi": "Những bức ảnh từ kỳ nghỉ gia đình trở thành những kỷ niệm đáng quý suốt nhiều năm.",
+                "word_family": [
+                  {
+                    "word": "value",
+                    "pos": "n"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_reason_1",
+                "badge": "LÝ DO ĐỒNG Ý 01",
+                "theme": "Thư giãn & thoát khỏi thói quen hằng ngày",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "take a break",
+                    "vi": "nghỉ ngơi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People can take a break after a busy year of work and study.",
+                    "example_vi": "Mọi người có thể nghỉ ngơi sau một năm làm việc và học tập vất vả."
+                  },
+                  {
+                    "en": "daily routines",
+                    "vi": "thói quen hằng ngày",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travelling during Tet helps people escape from their daily routines.",
+                    "example_vi": "Du lịch trong dịp Tết giúp mọi người thoát khỏi thói quen hằng ngày."
+                  },
+                  {
+                    "en": "work pressure",
+                    "vi": "áp lực công việc",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A short trip allows employees to forget heavy work pressure.",
+                    "example_vi": "Một chuyến đi ngắn cho phép nhân viên quên đi áp lực công việc nặng nề."
+                  },
+                  {
+                    "en": "escape from a busy schedule",
+                    "vi": "thoát khỏi lịch trình bận rộn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Holiday travel helps workers escape from a busy schedule temporarily.",
+                    "example_vi": "Du lịch dịp lễ giúp người đi làm tạm thời thoát khỏi lịch trình bận rộn."
+                  },
+                  {
+                    "en": "a change of environment",
+                    "vi": "sự thay đổi môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A change of environment brings fresh energy to tired office workers.",
+                    "example_vi": "Sự thay đổi môi trường mang lại nguồn năng lượng mới cho nhân viên văn phòng mệt mỏi."
+                  },
+                  {
+                    "en": "refresh one's mind",
+                    "vi": "làm mới tinh thần",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Spending time near nature can refresh one's mind effectively.",
+                    "example_vi": "Dành thời gian gần gũi thiên nhiên có thể làm mới tinh thần hiệu quả."
+                  },
+                  {
+                    "en": "improve one's mood",
+                    "vi": "cải thiện tâm trạng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Relaxing on a sunny beach can quickly improve one's mood.",
+                    "example_vi": "Thư giãn trên bãi biển đầy nắng có thể nhanh chóng cải thiện tâm trạng."
+                  },
+                  {
+                    "en": "physical and mental health",
+                    "vi": "sức khỏe thể chất và tinh thần",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Outdoor activities during trips benefit both physical and mental health.",
+                    "example_vi": "Các hoạt động ngoài trời trong chuyến đi có lợi cho cả sức khỏe thể chất và tinh thần."
+                  },
+                  {
+                    "en": "recharge one's energy",
+                    "vi": "nạp lại năng lượng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "A peaceful Tet vacation helps people recharge one's energy for the new year.",
+                    "example_vi": "Một kỳ nghỉ Tết yên bình giúp mọi người nạp lại năng lượng cho năm mới."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_2",
+                "badge": "LÝ DO ĐỒNG Ý 02",
+                "theme": "Khám phá địa điểm mới & trải nghiệm văn hóa",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "explore new places",
+                    "vi": "khám phá địa điểm mới",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Tet gives families enough free days to explore new places.",
+                    "example_vi": "Tết mang lại đủ ngày nghỉ để các gia đình khám phá địa điểm mới."
+                  },
+                  {
+                    "en": "tourist attractions",
+                    "vi": "điểm tham quan du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Travellers can visit famous tourist attractions across the country.",
+                    "example_vi": "Du khách có thể tham quan các điểm tham quan du lịch nổi tiếng khắp cả nước."
+                  },
+                  {
+                    "en": "local food",
+                    "vi": "món ăn địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tourists enjoy trying delicious local food in every city.",
+                    "example_vi": "Du khách thích thưởng thức món ăn địa phương ngon miệng ở mỗi thành phố."
+                  },
+                  {
+                    "en": "regional customs",
+                    "vi": "phong tục vùng miền",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Travelling during Tet lets people observe diverse regional customs.",
+                    "example_vi": "Du lịch dịp Tết cho phép mọi người quan sát phong tục vùng miền đa dạng."
+                  },
+                  {
+                    "en": "unique features",
+                    "vi": "đặc điểm riêng biệt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Each region shows unique features in its architecture and festivals.",
+                    "example_vi": "Mỗi vùng miền thể hiện những đặc điểm riêng biệt qua kiến trúc và lễ hội."
+                  },
+                  {
+                    "en": "local lifestyles",
+                    "vi": "lối sống địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Visiting small towns helps travellers understand local lifestyles better.",
+                    "example_vi": "Ghé thăm các thị trấn nhỏ giúp du khách hiểu rõ hơn về lối sống địa phương."
+                  },
+                  {
+                    "en": "broaden one's knowledge",
+                    "vi": "mở rộng kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Cultural travel is a great way to broaden one's knowledge about history.",
+                    "example_vi": "Du lịch văn hóa là cách tuyệt vời để mở rộng kiến thức về lịch sử."
+                  },
+                  {
+                    "en": "cultural awareness",
+                    "vi": "nhận thức văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Real travel experiences steadily raise people's cultural awareness.",
+                    "example_vi": "Những trải nghiệm du lịch thực tế nâng cao đều đặn nhận thức văn hóa của mọi người."
+                  },
+                  {
+                    "en": "open-minded",
+                    "vi": "cởi mở",
+                    "type": "Tính từ",
+                    "level": "B2",
+                    "example_en": "Experiencing different traditions helps people become more open-minded.",
+                    "example_vi": "Trải nghiệm các truyền thống khác nhau giúp mọi người trở nên cởi mở hơn."
+                  },
+                  {
+                    "en": "gain new experiences",
+                    "vi": "có thêm trải nghiệm mới",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Children can gain new experiences when travelling with their parents.",
+                    "example_vi": "Trẻ em có thể có thêm trải nghiệm mới khi đi du lịch cùng cha mẹ."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_3",
+                "badge": "LÝ DO ĐỒNG Ý 03",
+                "theme": "Tạo kỷ niệm gia đình đặc biệt bên nhau",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "family trip",
+                    "vi": "chuyến đi gia đình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A family trip during Tet brings excitement to both parents and children.",
+                    "example_vi": "Một chuyến đi gia đình vào dịp Tết mang lại niềm hào hứng cho cả cha mẹ và con cái."
+                  },
+                  {
+                    "en": "spend time together",
+                    "vi": "dành thời gian bên nhau",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Busy family members rarely have a full week to spend time together.",
+                    "example_vi": "Các thành viên bận rộn trong gia đình hiếm khi có trọn một tuần để dành thời gian bên nhau."
+                  },
+                  {
+                    "en": "take photos together",
+                    "vi": "chụp ảnh cùng nhau",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Families love to visit scenic spots and take photos together.",
+                    "example_vi": "Các gia đình rất thích tham quan thắng cảnh và chụp ảnh cùng nhau."
+                  },
+                  {
+                    "en": "become closer",
+                    "vi": "trở nên gắn bó hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Travelling together helps parents and children become closer.",
+                    "example_vi": "Đi du lịch cùng nhau giúp cha mẹ và con cái trở nên gắn bó hơn."
+                  },
+                  {
+                    "en": "quality time",
+                    "vi": "khoảng thời gian ý nghĩa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "A vacation gives loved ones uninterrupted quality time away from chores.",
+                    "example_vi": "Một kỳ nghỉ mang lại cho người thân khoảng thời gian ý nghĩa trọn vẹn tránh xa việc nhà."
+                  },
+                  {
+                    "en": "enjoyable activities",
+                    "vi": "các hoạt động thú vị",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Relatives can join enjoyable activities like sightseeing and hiking.",
+                    "example_vi": "Người thân có thể tham gia các hoạt động thú vị như ngắm cảnh và đi bộ đường dài."
+                  },
+                  {
+                    "en": "memorable experiences",
+                    "vi": "những trải nghiệm đáng nhớ",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Exploring a new city creates memorable experiences for the whole family.",
+                    "example_vi": "Khám phá một thành phố mới tạo nên những trải nghiệm đáng nhớ cho cả gia đình."
+                  },
+                  {
+                    "en": "shared moments",
+                    "vi": "những khoảnh khắc chung",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Happy shared moments during trips build lasting emotional closeness.",
+                    "example_vi": "Những khoảnh khắc chung vui vẻ trong chuyến đi xây dựng sự gắn kết tình cảm bền lâu."
+                  },
+                  {
+                    "en": "strengthen family relationships",
+                    "vi": "củng cố tình cảm gia đình",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Travelling together can significantly strengthen family relationships.",
+                    "example_vi": "Đi du lịch cùng nhau có thể củng cố đáng kể tình cảm gia đình."
+                  },
+                  {
+                    "en": "valuable memories",
+                    "vi": "những kỷ niệm đáng quý",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Family trips leave behind valuable memories for every generation.",
+                    "example_vi": "Các chuyến đi gia đình để lại những kỷ niệm đáng quý cho mọi thế hệ."
+                  }
+                ]
+              },
+              {
+                "id": "general_tet",
+                "badge": "TỪ VỰNG CHUNG",
+                "theme": "Từ vựng chung cho chủ đề Tet Holiday",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "Tet Holiday",
+                    "vi": "Tết Nguyên đán",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tet Holiday is the biggest traditional celebration in Vietnam.",
+                    "example_vi": "Tết Nguyên đán là lễ kỷ niệm truyền thống lớn nhất tại Việt Nam."
+                  },
+                  {
+                    "en": "Lunar New Year",
+                    "vi": "Tết Nguyên đán",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many families prepare special dishes for the Lunar New Year.",
+                    "example_vi": "Nhiều gia đình chuẩn bị các món ăn đặc biệt cho dịp Tết Nguyên đán."
+                  },
+                  {
+                    "en": "traditional celebration",
+                    "vi": "lễ kỷ niệm truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tet is a meaningful traditional celebration across many Asian countries.",
+                    "example_vi": "Tết là một lễ kỷ niệm truyền thống đầy ý nghĩa ở nhiều quốc gia châu Á."
+                  },
+                  {
+                    "en": "family reunion",
+                    "vi": "sự đoàn tụ gia đình",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Tet is an ideal time for a warm family reunion after a busy year.",
+                    "example_vi": "Tết là thời điểm lý tưởng cho một sự đoàn tụ gia đình ấm áp sau một năm bận rộn."
+                  },
+                  {
+                    "en": "cultural activities",
+                    "vi": "hoạt động văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Local festivals offer many interesting cultural activities during Tet.",
+                    "example_vi": "Các lễ hội địa phương mang đến nhiều hoạt động văn hóa thú vị trong dịp Tết."
+                  },
+                  {
+                    "en": "traditional values",
+                    "vi": "các giá trị truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Celebrating Tet at home helps children respect traditional values.",
+                    "example_vi": "Đón Tết tại nhà giúp trẻ em trân trọng các giá trị truyền thống."
+                  },
+                  {
+                    "en": "spend the holiday at home",
+                    "vi": "dành kỳ nghỉ ở nhà",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many older people prefer to spend the holiday at home with relatives.",
+                    "example_vi": "Nhiều người lớn tuổi thích dành kỳ nghỉ ở nhà cùng họ hàng."
+                  },
+                  {
+                    "en": "travel during the holiday",
+                    "vi": "đi du lịch trong kỳ nghỉ",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Young families increasingly choose to travel during the holiday.",
+                    "example_vi": "Các gia đình trẻ ngày càng chọn đi du lịch trong kỳ nghỉ."
+                  },
+                  {
+                    "en": "tourist destinations",
+                    "vi": "các điểm đến du lịch",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Famous tourist destinations often become very busy during Tet.",
+                    "example_vi": "Các điểm đến du lịch nổi tiếng thường trở nên rất đông đúc vào dịp Tết."
+                  },
+                  {
+                    "en": "personal preferences",
+                    "vi": "sở thích cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Choosing to stay home or travel depends largely on personal preferences.",
+                    "example_vi": "Chọn ở nhà hay đi du lịch phụ thuộc phần lớn vào sở thích cá nhân."
+                  },
+                  {
+                    "en": "have different priorities",
+                    "vi": "có những ưu tiên khác nhau",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Families have different priorities when planning their Tet break.",
+                    "example_vi": "Các gia đình có những ưu tiên khác nhau khi lên kế hoạch cho kỳ nghỉ Tết."
+                  },
+                  {
+                    "en": "make the most of the holiday",
+                    "vi": "tận dụng tối đa kỳ nghỉ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Good planning helps people make the most of the holiday.",
+                    "example_vi": "Lên kế hoạch tốt giúp mọi người tận dụng tối đa kỳ nghỉ."
+                  },
+                  {
+                    "en": "a memorable holiday",
+                    "vi": "một kỳ nghỉ đáng nhớ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Spending quality time with loved ones creates a memorable holiday.",
+                    "example_vi": "Dành khoảng thời gian ý nghĩa bên người thân tạo nên một kỳ nghỉ đáng nhớ."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>travelling during Tet helps people relax and escape from their daily routines</em>.</strong> First, people can take a real break after a busy year of work and study. In addition, they can visit beautiful places and enjoy fresh air away from noisy cities. As a result, travelling helps them feel much happier and reduce stress effectively.\n\n<strong>Another important reason is that <em>travelling during Tet provides opportunities to explore new places and experience different cultures</em>.</strong> Specifically, people can visit famous tourist attractions across the country or abroad. Moreover, they can try delicious local food and learn about the customs of different regions. Therefore, they can gain new experiences and learn many interesting things about the world.\n\n<strong>A further reason supporting my viewpoint is that <em>travelling during Tet helps families create special memories together</em>.</strong> For example, family members can spend more meaningful time together without worrying about daily housework. Furthermore, they can visit interesting places and take photos together during the trip. Consequently, these trips help family members become closer and enjoy a truly memorable holiday.\n\nIn conclusion, I strongly agree with the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that families plan carefully to make the most of their Tet vacation.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày</em>.</strong> Trước hết, mọi người có thể thực sự nghỉ ngơi sau một năm làm việc và học tập vất vả. Ngoài ra, họ có thể đến những địa điểm đẹp và tận hưởng không khí trong lành tránh xa thành phố ồn ào. Kết quả là du lịch giúp họ cảm thấy vui vẻ hơn nhiều và giảm căng thẳng hiệu quả.\n\n<strong>Một lý do quan trọng khác là <em>du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau</em>.</strong> Cụ thể, mọi người có thể tham quan những địa điểm du lịch nổi tiếng trong nước hoặc nước ngoài. Hơn nữa, họ có thể thưởng thức các món ăn địa phương ngon miệng và tìm hiểu phong tục của những vùng miền khác nhau. Vì vậy, họ có thể có thêm những trải nghiệm mới và học hỏi nhiều điều thú vị về thế giới.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau</em>.</strong> Chẳng hạn, các thành viên trong gia đình có thể dành nhiều thời gian ý nghĩa bên nhau hơn mà không phải lo lắng về việc nhà hằng ngày. Bên cạnh đó, họ có thể tham quan những địa điểm thú vị và chụp ảnh cùng nhau trong chuyến đi. Do đó, những chuyến đi này giúp các thành viên trở nên gắn bó hơn và tận hưởng một kỳ nghỉ thực sự đáng nhớ.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là các gia đình cần lên kế hoạch cẩn thận để tận dụng tối đa kỳ nghỉ Tết của mình.",
+          "sample_b2": "Nowadays, the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong> has attracted growing attention across modern society. From my perspective, I strongly agree with this viewpoint because travelling during the Lunar New Year brings genuine relaxation, cultural enrichment, and unforgettable family bonding. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>travelling during Tet helps people relax and escape from their daily routines</em>.</strong> Going on a holiday trip allows workers and students to temporarily escape from their busy schedules and heavy work pressure. A refreshing change of environment can help them refresh their minds and noticeably improve their mood. In addition, outdoor activities at beaches or mountain resorts can improve both their physical and mental health. After the holiday, they can return to work and study with far more energy and motivation.\n\n<strong>Secondly, <em>travelling during Tet provides opportunities to explore new places and experience different cultures</em>.</strong> Visiting new destinations allows people to discover the natural beauty and unique features of different regions. Travellers can experience regional customs directly and learn more about the local lifestyles of people in other places. These firsthand experiences help broaden people's knowledge and steadily increase their cultural awareness. As a result, they can become more open-minded and knowledgeable about the world around them.\n\n<strong>Finally, <em>travelling during Tet helps families create special memories together</em>.</strong> A well-planned family trip gives members a valuable chance to enjoy quality time together outside their daily environment and household chores. Parents and children can take part in enjoyable activities and share memorable experiences throughout the journey. These shared moments can strengthen relationships between family members naturally. Over time, the valuable memories from these trips become treasured parts of family life.\n\nIn conclusion, I strongly agree with the idea that <strong>people should travel during Tet Holiday instead of staying at home</strong>. Recharging one's energy, broadening cultural horizons, and building lasting family memories all make holiday travel deeply rewarding. Therefore, families with the means and desire to explore should make the most of the Tet break through meaningful trips.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong> đã thu hút ngày càng nhiều sự chú ý trong xã hội hiện đại. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì du lịch trong dịp Tết Nguyên đán mang lại sự thư giãn thực sự, làm phong phú vốn văn hóa và gắn kết gia đình khó quên. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>du lịch trong dịp Tết giúp mọi người thư giãn và thoát khỏi những thói quen hằng ngày</em>.</strong> Tham gia một chuyến du lịch nghỉ lễ cho phép người đi làm và học sinh tạm thời thoát khỏi lịch trình bận rộn và áp lực công việc nặng nề. Sự thay đổi môi trường mới mẻ có thể giúp họ làm mới tinh thần và cải thiện tâm trạng rõ rệt. Ngoài ra, các hoạt động ngoài trời tại bãi biển hay khu nghỉ dưỡng vùng núi có thể cải thiện cả sức khỏe thể chất lẫn tinh thần. Sau kỳ nghỉ, họ có thể quay lại công việc và học tập với nhiều năng lượng và động lực hơn nhiều.\n\n<strong>Thứ hai, <em>du lịch trong dịp Tết mang đến cơ hội khám phá những địa điểm mới và trải nghiệm các nền văn hóa khác nhau</em>.</strong> Ghé thăm những điểm đến mới giúp mọi người khám phá vẻ đẹp thiên nhiên và đặc điểm riêng biệt của các vùng miền khác nhau. Du khách có thể trực tiếp trải nghiệm các phong tục vùng miền và hiểu thêm về lối sống địa phương của người dân ở những nơi khác. Những trải nghiệm trực tiếp này giúp mở rộng kiến thức và nâng cao đều đặn nhận thức về văn hóa. Nhờ đó, họ có thể trở nên cởi mở hơn và hiểu biết hơn về thế giới xung quanh.\n\n<strong>Cuối cùng, <em>du lịch trong dịp Tết giúp các gia đình tạo nên những kỷ niệm đặc biệt bên nhau</em>.</strong> Một chuyến đi gia đình được lên kế hoạch chu đáo tạo cơ hội quý giá để các thành viên tận hưởng khoảng thời gian ý nghĩa bên nhau ngoài môi trường thường ngày và việc nhà. Cha mẹ và con cái có thể cùng tham gia các hoạt động thú vị và chia sẻ những trải nghiệm đáng nhớ suốt hành trình. Những khoảnh khắc chung này có thể củng cố mối quan hệ giữa các thành viên một cách tự nhiên. Theo thời gian, những kỷ niệm đáng quý từ các chuyến đi trở thành phần trân quý trong cuộc sống gia đình.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>mọi người nên đi du lịch trong dịp Tết thay vì ở nhà</strong>. Việc nạp lại năng lượng, mở rộng tầm nhìn văn hóa và xây dựng kỷ niệm gia đình bền vững đều khiến du lịch dịp lễ trở nên vô cùng xứng đáng. Vì vậy, những gia đình có điều kiện và mong muốn khám phá nên tận dụng tối đa kỳ nghỉ Tết qua những chuyến đi ý nghĩa.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Ở nhà sum vầy hay đi du lịch dịp Tết Nguyên đán?",
+                "summary": "Phân tích hai xu hướng đón Tết hiện đại: đi du lịch để nghỉ ngơi, khám phá văn hóa mới và ở nhà giữ gìn phong tục truyền thống, sum họp gia đình nhiều thế hệ.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Du lịch mùa Tết: Trải nghiệm mới mẻ và bài toán chi phí, quá tải",
+                "summary": "Đánh giá cơ hội tạo kỷ niệm gia đình khi du lịch dịp Tết cùng những bất tiện phổ biến như giá phòng tăng cao, ùn tắc giao thông và đông đúc tại điểm tham quan.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Travel",
+                "title": "Lunar New Year Traditions and Changing Holiday Habits in Asia",
+                "summary": "Examines how families balance traditional Lunar New Year customs and multi-generational reunions with the growing trend of holiday travel.",
+                "url": "https://www.bbc.com/travel"
+              },
+              {
+                "source": "National Geographic",
+                "title": "How Tet and Lunar New Year Celebrations Bring Families Together",
+                "summary": "Highlights the cultural meaning of Tet customs, traditional food, and family gatherings alongside modern ways of making the most of the holiday.",
+                "url": "https://www.nationalgeographic.com/culture/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 28,
