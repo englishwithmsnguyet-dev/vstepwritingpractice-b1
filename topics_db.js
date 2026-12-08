@@ -316965,12 +316965,3590 @@ const ESSAY_DATA = [
         "title_en": "Traditional foods are being replaced by fast foods from other countries.",
         "title_vi": "Món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác.",
         "paraphrases": [
-          "Traditional cuisine is gradually being replaced by fast food from other countries.",
-          "The rise of foreign fast food is contributing to the decline of traditional cuisine."
+          {
+            "en": "Traditional cuisine is gradually being replaced by fast food from other countries.",
+            "vi": "Ẩm thực truyền thống đang dần bị thay thế bởi thức ăn nhanh từ các quốc gia khác."
+          },
+          {
+            "en": "The rise of foreign fast food is contributing to the decline of traditional dishes.",
+            "vi": "Sự trỗi dậy của thức ăn nhanh nước ngoài đang góp phần làm suy giảm các món ăn truyền thống."
+          },
+          {
+            "en": "International fast-food chains are taking the place of local traditional meals.",
+            "vi": "Các chuỗi thức ăn nhanh quốc tế đang thay thế các bữa ăn truyền thống địa phương."
+          },
+          {
+            "en": "attracting young consumers through social media advertising, diverse menus, and online delivery",
+            "vi": "thu hút người tiêu dùng trẻ qua quảng cáo mạng xã hội, thực đơn đa dạng và giao đồ ăn trực tuyến"
+          },
+          {
+            "en": "saving meal preparation time for busy workers and students in densely populated cities",
+            "vi": "tiết kiệm thời gian chuẩn bị bữa ăn cho người đi làm và sinh viên bận rộn ở các thành phố đông dân"
+          },
+          {
+            "en": "preserving national identity, cultural heritage, and traditional recipes across generations",
+            "vi": "gìn giữ bản sắc dân tộc, di sản văn hóa và công thức truyền thống qua các thế hệ"
+          },
+          {
+            "en": "coexisting harmoniously in modern eating habits to serve different daily needs",
+            "vi": "cùng tồn tại hài hòa trong thói quen ăn uống hiện đại để đáp ứng những nhu cầu hằng ngày khác nhau"
+          }
         ],
         "context": "In recent years, fast food from other countries has become increasingly popular around the world. International fast-food chains and modern eating habits have influenced the way many people choose their meals. As a result, some people are concerned that traditional foods, which are often closely linked to local culture and national identity, are gradually being replaced by foreign fast foods.",
         "prompt": "Do you agree or disagree that traditional foods are being replaced by fast foods from other countries? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "context_vi": "Trong những năm gần đây, thức ăn nhanh từ các quốc gia khác ngày càng trở nên phổ biến trên toàn thế giới. Các chuỗi thức ăn nhanh quốc tế và thói quen ăn uống hiện đại đã ảnh hưởng đến cách nhiều người lựa chọn bữa ăn của mình. Do đó, một số người lo ngại rằng các món ăn truyền thống, vốn gắn liền với văn hóa địa phương và bản sắc dân tộc, đang dần bị thay thế bởi thức ăn nhanh nước ngoài.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng món ăn truyền thống đang bị thay thế bởi thức ăn nhanh từ các quốc gia khác? Đưa ra các lý do và ví dụ phù hợp để củng cố câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: NGƯỜI TRẺ NGÀY CÀNG THÍCH THỨC ĂN NHANH NƯỚC NGOÀI HƠN MÓN TRUYỀN THỐNG",
+                    "point_vi": "Người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống.",
+                    "point_en": "Young people increasingly prefer foreign fast food to traditional dishes.",
+                    "point_collocations": [
+                      {
+                        "en": "young people",
+                        "vi": "người trẻ"
+                      },
+                      {
+                        "en": "foreign fast food",
+                        "vi": "thức ăn nhanh nước ngoài"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều món ăn nhanh như hamburger, pizza và gà rán rất phổ biến với giới trẻ. Những món ăn này thường có hương vị hấp dẫn và cách trình bày bắt mắt. Vì vậy, một số người trẻ chọn thức ăn nhanh thay vì các món ăn truyền thống.",
+                    "evidence_en": "Many fast foods, such as hamburgers, pizza and fried chicken, are very popular among young people. These foods often have attractive flavours and appealing appearances. As a result, some young people choose fast food instead of traditional dishes.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "foreign fast food",
+                          "vi": "thức ăn nhanh nước ngoài"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "attractive flavours",
+                          "vi": "hương vị hấp dẫn"
+                        },
+                        {
+                          "en": "appealing appearance",
+                          "vi": "vẻ ngoài bắt mắt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional dishes",
+                          "vi": "các món ăn truyền thống"
+                        },
+                        {
+                          "en": "food choices",
+                          "vi": "lựa chọn thực phẩm"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: THỨC ĂN NHANH NƯỚC NGOÀI TIỆN LỢI HƠN CÁC MÓN ĂN TRUYỀN THỐNG",
+                    "point_vi": "Thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống.",
+                    "point_en": "Foreign fast food is more convenient than traditional food.",
+                    "point_collocations": [
+                      {
+                        "en": "convenient",
+                        "vi": "tiện lợi"
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể mua thức ăn nhanh tại các cửa hàng hoặc đặt hàng trực tuyến. Những món ăn này thường được phục vụ nhanh chóng. Chúng phù hợp với những người có lịch trình bận rộn và ít thời gian nấu ăn.",
+                    "evidence_en": "People can buy fast food at restaurants or order it online. These foods are often served quickly. They are suitable for people with busy schedules and little time to cook.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "order food online",
+                          "vi": "đặt thức ăn trực tuyến"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "serve food quickly",
+                          "vi": "phục vụ thức ăn nhanh chóng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "busy schedules",
+                          "vi": "lịch trình bận rộn"
+                        },
+                        {
+                          "en": "little time to cook",
+                          "vi": "ít thời gian nấu ăn"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: SỰ PHÁT TRIỂN CỦA CHUỖI THỨC ĂN NHANH LÀM GIẢM ĐỘ PHỔ BIẾN CỦA MÓN TRUYỀN THỐNG",
+                    "point_vi": "Sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống.",
+                    "point_en": "The growth of foreign fast-food chains reduces the popularity of traditional dishes.",
+                    "point_collocations": [
+                      {
+                        "en": "restaurant chains",
+                        "vi": "chuỗi nhà hàng"
+                      },
+                      {
+                        "en": "lose popularity",
+                        "vi": "mất đi sự phổ biến"
+                      }
+                    ],
+                    "evidence_vi": "Các thương hiệu thức ăn nhanh nước ngoài ngày càng xuất hiện ở nhiều thành phố. Nhiều người thường chọn những nhà hàng này khi đi ăn cùng bạn bè. Vì vậy, các quán ăn truyền thống có thể mất đi một số khách hàng.",
+                    "evidence_en": "Foreign fast-food brands are appearing in more cities. Many people often choose these restaurants when eating out with friends. As a result, traditional restaurants may lose some customers.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "foreign fast-food brands",
+                          "vi": "thương hiệu thức ăn nhanh nước ngoài"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "restaurant chains",
+                          "vi": "chuỗi nhà hàng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional restaurants",
+                          "vi": "nhà hàng truyền thống"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: NGƯỜI TRẺ NGÀY CÀNG THÍCH THỨC ĂN NHANH NƯỚC NGOÀI HƠN MÓN TRUYỀN THỐNG",
+                    "point_vi": "Người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống.",
+                    "point_en": "Young people increasingly prefer foreign fast food to traditional dishes.",
+                    "point_collocations": [
+                      {
+                        "en": "eating preferences",
+                        "vi": "sở thích ăn uống"
+                      },
+                      {
+                        "en": "reduce one's interest in",
+                        "vi": "làm giảm sự quan tâm đến"
+                      }
+                    ],
+                    "evidence_vi": "Các thương hiệu thức ăn nhanh quốc tế thường thu hút giới trẻ bằng thực đơn đa dạng và những sản phẩm mới. Quảng cáo trên mạng xã hội khiến những món ăn nước ngoài trở nên hấp dẫn và quen thuộc hơn với giới trẻ. Một số người trẻ xem việc thưởng thức thức ăn nhanh nước ngoài là một xu hướng hiện đại và thú vị. Sự thay đổi trong sở thích ăn uống có thể làm giảm mức độ quan tâm của họ đối với các món ăn truyền thống.",
+                    "evidence_en": "International fast-food brands often attract young people with diverse menus and new products. Advertising on social media makes foreign foods more attractive and familiar to young people. Some young people see eating foreign fast food as a modern and exciting trend. Changes in eating preferences may reduce their interest in traditional dishes.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "international fast-food brands",
+                          "vi": "các thương hiệu thức ăn nhanh quốc tế"
+                        },
+                        {
+                          "en": "diverse menus",
+                          "vi": "thực đơn đa dạng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "social media advertising",
+                          "vi": "quảng cáo trên mạng xã hội"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "modern trend",
+                          "vi": "xu hướng hiện đại"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "eating preferences",
+                          "vi": "sở thích ăn uống"
+                        },
+                        {
+                          "en": "reduce one's interest in",
+                          "vi": "làm giảm sự quan tâm đến"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: THỨC ĂN NHANH NƯỚC NGOÀI TIỆN LỢI HƠN CÁC MÓN ĂN TRUYỀN THỐNG",
+                    "point_vi": "Thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống.",
+                    "point_en": "Foreign fast food is more convenient than traditional food.",
+                    "point_collocations": [
+                      {
+                        "en": "international fast-food chains",
+                        "vi": "các chuỗi thức ăn nhanh quốc tế"
+                      },
+                      {
+                        "en": "meal preparation",
+                        "vi": "việc chuẩn bị bữa ăn"
+                      }
+                    ],
+                    "evidence_vi": "Các chuỗi thức ăn nhanh quốc tế thường có nhiều chi nhánh tại trung tâm thành phố và khu vực đông dân cư. Dịch vụ giao đồ ăn trực tuyến giúp khách hàng dễ dàng mua thức ăn mà không cần tự nấu nướng. Thức ăn nhanh giúp tiết kiệm thời gian chuẩn bị bữa ăn, đặc biệt đối với người đi làm và sinh viên. Sự tiện lợi này có thể khiến mọi người lựa chọn thức ăn nhanh thường xuyên hơn thay vì chuẩn bị các món ăn truyền thống tại nhà.",
+                    "evidence_en": "International fast-food chains often have many branches in city centres and densely populated areas. Online food delivery services allow customers to get meals easily without cooking for themselves. Fast food saves meal preparation time, especially for workers and students. This convenience may encourage people to choose fast food more frequently instead of preparing traditional meals at home.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "branches",
+                          "vi": "chi nhánh"
+                        },
+                        {
+                          "en": "densely populated areas",
+                          "vi": "khu vực đông dân cư"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "food delivery services",
+                          "vi": "dịch vụ giao đồ ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "meal preparation",
+                          "vi": "việc chuẩn bị bữa ăn"
+                        },
+                        {
+                          "en": "save time",
+                          "vi": "tiết kiệm thời gian"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "choose something frequently",
+                          "vi": "lựa chọn thứ gì đó thường xuyên"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: SỰ PHÁT TRIỂN CỦA CHUỖI THỨC ĂN NHANH LÀM GIẢM ĐỘ PHỔ BIẾN CỦA MÓN TRUYỀN THỐNG",
+                    "point_vi": "Sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống.",
+                    "point_en": "The growth of foreign fast-food chains reduces the popularity of traditional dishes.",
+                    "point_collocations": [
+                      {
+                        "en": "growing presence",
+                        "vi": "sự hiện diện ngày càng tăng"
+                      },
+                      {
+                        "en": "brand recognition",
+                        "vi": "mức độ nhận diện thương hiệu"
+                      }
+                    ],
+                    "evidence_vi": "Các thương hiệu quốc tế thường có nguồn vốn lớn để mở rộng hệ thống cửa hàng và quảng bá sản phẩm. Sự xuất hiện ngày càng nhiều của những chuỗi nhà hàng này làm tăng khả năng tiếp cận thức ăn nhanh của người tiêu dùng. Các nhà hàng truyền thống có thể gặp khó khăn khi cạnh tranh về quảng cáo, dịch vụ và mức độ nhận diện thương hiệu. Nếu người tiêu dùng ít lựa chọn món ăn địa phương hơn, một số món ăn truyền thống có thể dần mất đi sự phổ biến.",
+                    "evidence_en": "International brands often have large financial resources to expand their restaurant networks and promote their products. The growing presence of these restaurant chains increases consumers' access to fast food. Traditional restaurants may struggle to compete in terms of advertising, services and brand recognition. If consumers choose local dishes less often, some traditional foods may gradually lose their popularity.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "financial resources",
+                          "vi": "nguồn lực tài chính"
+                        },
+                        {
+                          "en": "expand a business",
+                          "vi": "mở rộng hoạt động kinh doanh"
+                        },
+                        {
+                          "en": "promote products",
+                          "vi": "quảng bá sản phẩm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "growing presence",
+                          "vi": "sự hiện diện ngày càng tăng"
+                        },
+                        {
+                          "en": "consumer access",
+                          "vi": "khả năng tiếp cận của người tiêu dùng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "compete with",
+                          "vi": "cạnh tranh với"
+                        },
+                        {
+                          "en": "brand recognition",
+                          "vi": "mức độ nhận diện thương hiệu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "local dishes",
+                          "vi": "các món ăn địa phương"
+                        },
+                        {
+                          "en": "lose popularity",
+                          "vi": "mất đi sự phổ biến"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "young people",
+                  "vi": "người trẻ",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "foreign fast food",
+                  "vi": "thức ăn nhanh nước ngoài",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "traditional dishes",
+                  "vi": "các món ăn truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "attractive flavours",
+                  "vi": "hương vị hấp dẫn",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "appealing appearance",
+                  "vi": "vẻ ngoài bắt mắt",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "diverse menus",
+                  "vi": "thực đơn đa dạng",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "convenient",
+                  "vi": "tiện lợi",
+                  "type": "Tính từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "order food online",
+                  "vi": "đặt thức ăn trực tuyến",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "food delivery services",
+                  "vi": "dịch vụ giao đồ ăn",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "serve food quickly",
+                  "vi": "phục vụ thức ăn nhanh chóng",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "busy schedules",
+                  "vi": "lịch trình bận rộn",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "little time to cook",
+                  "vi": "ít thời gian nấu ăn",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "foreign fast-food brands",
+                  "vi": "thương hiệu thức ăn nhanh nước ngoài",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "restaurant chains",
+                  "vi": "chuỗi nhà hàng",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "traditional restaurants",
+                  "vi": "nhà hàng truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "expand a business",
+                  "vi": "mở rộng hoạt động kinh doanh",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "financial resources",
+                  "vi": "nguồn lực tài chính",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "promote products",
+                  "vi": "quảng bá sản phẩm",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "flavour",
+                    "ipa": "/ˈfleɪvər/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "hương vị",
+                    "example_en": "Fried chicken and pizza have rich flavours popular with teenagers.",
+                    "example_vi": "Gà rán và pizza có hương vị đậm đà được thanh thiếu niên ưa chuộng.",
+                    "word_family": [
+                      {
+                        "word": "flavourful",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "appealing",
+                    "ipa": "/əˈpiːlɪŋ/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "hấp dẫn, bắt mắt",
+                    "example_en": "Fast-food restaurants design colourful menus with appealing photos.",
+                    "example_vi": "Các nhà hàng thức ăn nhanh thiết kế thực đơn đầy màu sắc với hình ảnh bắt mắt.",
+                    "word_family": [
+                      {
+                        "word": "appeal",
+                        "pos": "n / v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "diverse",
+                    "ipa": "/daɪˈvɜːrs/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "đa dạng",
+                    "example_en": "Global brands attract customers with diverse menus and seasonal items.",
+                    "example_vi": "Các thương hiệu toàn cầu thu hút khách hàng bằng thực đơn đa dạng và món theo mùa.",
+                    "word_family": [
+                      {
+                        "word": "diversity",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "brand",
+                    "ipa": "/brænd/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "thương hiệu",
+                    "example_en": "International fast-food brands spend heavily on online promotions.",
+                    "example_vi": "Các thương hiệu thức ăn nhanh quốc tế chi mạnh cho quảng bá trực tuyến.",
+                    "word_family": [
+                      {
+                        "word": "branding",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "trend",
+                    "ipa": "/trend/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "xu hướng",
+                    "example_en": "Trying new foreign snacks has become a modern trend among students.",
+                    "example_vi": "Thử các món ăn vặt nước ngoài mới đã trở thành xu hướng hiện đại của sinh viên.",
+                    "word_family": [
+                      {
+                        "word": "trendy",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "preference",
+                    "ipa": "/ˈprefrəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sở thích, sự ưu tiên",
+                    "example_en": "Shifting eating preferences can reduce interest in local meals.",
+                    "example_vi": "Sở thích ăn uống thay đổi có thể làm giảm sự quan tâm đến các bữa ăn địa phương.",
+                    "word_family": [
+                      {
+                        "word": "prefer",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "branch",
+                    "ipa": "/brɑːntʃ/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "chi nhánh",
+                    "example_en": "A popular burger chain opened three new branches downtown.",
+                    "example_vi": "Một chuỗi burger nổi tiếng đã mở thêm ba chi nhánh mới ở trung tâm thành phố.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "populated",
+                    "ipa": "/ˈpɒpjuleɪtɪd/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "đông dân cư",
+                    "example_en": "Fast-food outlets target densely populated urban districts.",
+                    "example_vi": "Các cửa hàng thức ăn nhanh nhắm tới những quận đô thị đông dân cư.",
+                    "word_family": [
+                      {
+                        "word": "population",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "delivery",
+                    "ipa": "/dɪˈlɪvəri/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "dịch vụ giao hàng",
+                    "example_en": "Online food delivery lets busy workers get lunch in twenty minutes.",
+                    "example_vi": "Giao đồ ăn trực tuyến giúp người đi làm bận rộn có bữa trưa trong hai mươi phút.",
+                    "word_family": [
+                      {
+                        "word": "deliver",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "preparation",
+                    "ipa": "/ˌprepəˈreɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự chuẩn bị",
+                    "example_en": "Buying quick meals saves hours of daily meal preparation.",
+                    "example_vi": "Mua các bữa ăn nhanh giúp tiết kiệm nhiều giờ chuẩn bị bữa ăn hằng ngày.",
+                    "word_family": [
+                      {
+                        "word": "prepare",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "frequently",
+                    "ipa": "/ˈfriːkwəntli/",
+                    "pos": "adv",
+                    "level": "B1",
+                    "vi": "thường xuyên",
+                    "example_en": "Students choose fast food frequently during busy exam weeks.",
+                    "example_vi": "Sinh viên lựa chọn thức ăn nhanh thường xuyên trong các tuần thi bận rộn.",
+                    "word_family": [
+                      {
+                        "word": "frequent",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "frequency",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "expand",
+                    "ipa": "/ɪkˈspænd/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "mở rộng",
+                    "example_en": "Large companies have enough capital to expand across the country.",
+                    "example_vi": "Các công ty lớn có đủ nguồn vốn để mở rộng trên khắp cả nước.",
+                    "word_family": [
+                      {
+                        "word": "expansion",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "promote",
+                    "ipa": "/prəˈməʊt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "quảng bá, thúc đẩy",
+                    "example_en": "Global chains use social media to promote new combo meals.",
+                    "example_vi": "Các chuỗi toàn cầu dùng mạng xã hội để quảng bá các suất ăn mới.",
+                    "word_family": [
+                      {
+                        "word": "promotion",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "presence",
+                    "ipa": "/ˈprezns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự hiện diện",
+                    "example_en": "The growing presence of foreign chains changes city food streets.",
+                    "example_vi": "Sự hiện diện ngày càng tăng của các chuỗi nước ngoài làm thay đổi phố ẩm thực đô thị.",
+                    "word_family": [
+                      {
+                        "word": "present",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "compete",
+                    "ipa": "/kəmˈpiːt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "cạnh tranh",
+                    "example_en": "Small family eateries struggle to compete with multinational chains.",
+                    "example_vi": "Các quán ăn gia đình nhỏ gặp khó khăn khi cạnh tranh với các chuỗi đa quốc gia.",
+                    "word_family": [
+                      {
+                        "word": "competition",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "competitive",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "recognition",
+                    "ipa": "/ˌrekəɡˈnɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự nhận diện, công nhận",
+                    "example_en": "Strong brand recognition draws young customers into global cafes.",
+                    "example_vi": "Mức độ nhận diện thương hiệu cao thu hút khách hàng trẻ vào các cửa hàng toàn cầu.",
+                    "word_family": [
+                      {
+                        "word": "recognize",
+                        "pos": "v"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_reason_1",
+                    "badge": "LÝ DO ĐỒNG Ý 01",
+                    "theme": "Người trẻ ưa chuộng thức ăn nhanh nước ngoài hơn",
+                    "color": "blue",
+                    "cards": [
+                      {
+                        "en": "young people",
+                        "vi": "người trẻ",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Hamburgers and fried chicken are very popular among young people.",
+                        "example_vi": "Hamburger và gà rán rất phổ biến với người trẻ."
+                      },
+                      {
+                        "en": "foreign fast food",
+                        "vi": "thức ăn nhanh nước ngoài",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many teenagers enjoy eating foreign fast food at weekends.",
+                        "example_vi": "Nhiều thanh thiếu niên thích ăn thức ăn nhanh nước ngoài vào cuối tuần."
+                      },
+                      {
+                        "en": "traditional dishes",
+                        "vi": "các món ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Some young consumers eat traditional dishes less often than before.",
+                        "example_vi": "Một số người tiêu dùng trẻ ăn các món ăn truyền thống ít thường xuyên hơn trước."
+                      },
+                      {
+                        "en": "attractive flavours",
+                        "vi": "hương vị hấp dẫn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Foreign snacks often have attractive flavours tailored to youth tastes.",
+                        "example_vi": "Đồ ăn nhanh nước ngoài thường có hương vị hấp dẫn phù hợp khẩu vị giới trẻ."
+                      },
+                      {
+                        "en": "appealing appearance",
+                        "vi": "vẻ ngoài bắt mắt",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Fast-food packaging and presentation create an appealing appearance.",
+                        "example_vi": "Bao bì và cách trình bày thức ăn nhanh tạo nên vẻ ngoài bắt mắt."
+                      },
+                      {
+                        "en": "diverse menus",
+                        "vi": "thực đơn đa dạng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Global restaurants attract young buyers with diverse menus.",
+                        "example_vi": "Các nhà hàng toàn cầu thu hút người mua trẻ bằng thực đơn đa dạng."
+                      },
+                      {
+                        "en": "international fast-food brands",
+                        "vi": "các thương hiệu thức ăn nhanh quốc tế",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "International fast-food brands launch new dishes every season.",
+                        "example_vi": "Các thương hiệu thức ăn nhanh quốc tế tung ra món mới mỗi mùa."
+                      },
+                      {
+                        "en": "social media advertising",
+                        "vi": "quảng cáo trên mạng xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Social media advertising makes foreign meals feel familiar and exciting.",
+                        "example_vi": "Quảng cáo trên mạng xã hội khiến các món ăn nước ngoài trở nên quen thuộc và thú vị."
+                      },
+                      {
+                        "en": "modern trend",
+                        "vi": "xu hướng hiện đại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many students view foreign fast food as a modern trend.",
+                        "example_vi": "Nhiều sinh viên xem thức ăn nhanh nước ngoài là một xu hướng hiện đại."
+                      },
+                      {
+                        "en": "eating preferences",
+                        "vi": "sở thích ăn uống",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Changing eating preferences affect how often families cook local food.",
+                        "example_vi": "Sở thích ăn uống thay đổi ảnh hưởng đến tần suất các gia đình nấu món địa phương."
+                      },
+                      {
+                        "en": "reduce one's interest in",
+                        "vi": "làm giảm sự quan tâm đến",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "New foreign flavours may reduce young people's interest in traditional food.",
+                        "example_vi": "Hương vị nước ngoài mới có thể làm giảm sự quan tâm của người trẻ đến món truyền thống."
+                      },
+                      {
+                        "en": "food choices",
+                        "vi": "lựa chọn thực phẩm",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online advertisements strongly influence teenagers' daily food choices.",
+                        "example_vi": "Quảng cáo trực tuyến tác động mạnh đến lựa chọn thực phẩm hằng ngày của thanh thiếu niên."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_2",
+                    "badge": "LÝ DO ĐỒNG Ý 02",
+                    "theme": "Thức ăn nhanh nước ngoài tiện lợi hơn món truyền thống",
+                    "color": "purple",
+                    "cards": [
+                      {
+                        "en": "convenient",
+                        "vi": "tiện lợi",
+                        "type": "Tính từ",
+                        "level": "B1",
+                        "example_en": "Foreign fast food is far more convenient for busy city workers.",
+                        "example_vi": "Thức ăn nhanh nước ngoài tiện lợi hơn nhiều đối với người đi làm bận rộn ở thành phố."
+                      },
+                      {
+                        "en": "order food online",
+                        "vi": "đặt thức ăn trực tuyến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Customers can order food online with just a few phone taps.",
+                        "example_vi": "Khách hàng có thể đặt thức ăn trực tuyến chỉ với vài thao tác trên điện thoại."
+                      },
+                      {
+                        "en": "food delivery services",
+                        "vi": "dịch vụ giao đồ ăn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Fast food delivery services save people from going out in heavy traffic.",
+                        "example_vi": "Dịch vụ giao đồ ăn giúp mọi người không phải ra ngoài khi giao thông đông đúc."
+                      },
+                      {
+                        "en": "serve food quickly",
+                        "vi": "phục vụ thức ăn nhanh chóng",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "International outlets serve food quickly during short lunch breaks.",
+                        "example_vi": "Các cửa hàng quốc tế phục vụ thức ăn nhanh chóng trong giờ nghỉ trưa ngắn ngủi."
+                      },
+                      {
+                        "en": "busy schedules",
+                        "vi": "lịch trình bận rộn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Quick meals fit people with busy schedules and long commutes.",
+                        "example_vi": "Bữa ăn nhanh phù hợp với người có lịch trình bận rộn và thời gian đi lại dài."
+                      },
+                      {
+                        "en": "little time to cook",
+                        "vi": "ít thời gian nấu ăn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many office workers have little time to cook complex traditional dishes.",
+                        "example_vi": "Nhiều nhân viên văn phòng có ít thời gian nấu các món ăn truyền thống cầu kỳ."
+                      },
+                      {
+                        "en": "international fast-food chains",
+                        "vi": "các chuỗi thức ăn nhanh quốc tế",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "International fast-food chains operate across almost every big city.",
+                        "example_vi": "Các chuỗi thức ăn nhanh quốc tế hoạt động ở hầu hết mọi thành phố lớn."
+                      },
+                      {
+                        "en": "branches",
+                        "vi": "chi nhánh",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Popular chains open many branches near schools and office buildings.",
+                        "example_vi": "Các chuỗi nổi tiếng mở nhiều chi nhánh gần trường học và tòa nhà văn phòng."
+                      },
+                      {
+                        "en": "densely populated areas",
+                        "vi": "khu vực đông dân cư",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Fast-food outlets cluster in densely populated areas for easy access.",
+                        "example_vi": "Các cửa hàng thức ăn nhanh tập trung ở khu vực đông dân cư để dễ tiếp cận."
+                      },
+                      {
+                        "en": "meal preparation",
+                        "vi": "việc chuẩn bị bữa ăn",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Ordering fast food cuts down daily meal preparation time.",
+                        "example_vi": "Đặt thức ăn nhanh cắt giảm thời gian chuẩn bị bữa ăn hằng ngày."
+                      },
+                      {
+                        "en": "save time",
+                        "vi": "tiết kiệm thời gian",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Ready-made meals help university students save time before exams.",
+                        "example_vi": "Các bữa ăn làm sẵn giúp sinh viên đại học tiết kiệm thời gian trước kỳ thi."
+                      },
+                      {
+                        "en": "choose something frequently",
+                        "vi": "lựa chọn thứ gì đó thường xuyên",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Convenience encourages workers to choose fast food frequently.",
+                        "example_vi": "Sự tiện lợi khuyến khích người đi làm lựa chọn thức ăn nhanh thường xuyên."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_3",
+                    "badge": "LÝ DO ĐỒNG Ý 03",
+                    "theme": "Sự phát triển của chuỗi thức ăn nhanh làm giảm độ phổ biến món truyền thống",
+                    "color": "teal",
+                    "cards": [
+                      {
+                        "en": "foreign fast-food brands",
+                        "vi": "thương hiệu thức ăn nhanh nước ngoài",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Foreign fast-food brands are expanding quickly into smaller cities.",
+                        "example_vi": "Các thương hiệu thức ăn nhanh nước ngoài đang mở rộng nhanh chóng sang các thành phố nhỏ hơn."
+                      },
+                      {
+                        "en": "restaurant chains",
+                        "vi": "chuỗi nhà hàng",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Modern restaurant chains attract young crowds with bright interiors.",
+                        "example_vi": "Các chuỗi nhà hàng hiện đại thu hút đám đông giới trẻ nhờ không gian sáng sủa."
+                      },
+                      {
+                        "en": "traditional restaurants",
+                        "vi": "nhà hàng truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Some traditional restaurants lose customers to global burger shops.",
+                        "example_vi": "Một số nhà hàng truyền thống mất khách hàng vào tay các tiệm burger toàn cầu."
+                      },
+                      {
+                        "en": "expand a business",
+                        "vi": "mở rộng hoạt động kinh doanh",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Large investment allows global chains to expand a business rapidly.",
+                        "example_vi": "Nguồn vốn lớn cho phép các chuỗi toàn cầu mở rộng hoạt động kinh doanh nhanh chóng."
+                      },
+                      {
+                        "en": "financial resources",
+                        "vi": "nguồn lực tài chính",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Multinational brands possess huge financial resources for marketing.",
+                        "example_vi": "Các thương hiệu đa quốc gia sở hữu nguồn lực tài chính lớn cho tiếp thị."
+                      },
+                      {
+                        "en": "promote products",
+                        "vi": "quảng bá sản phẩm",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Chains hire famous influencers to promote products online.",
+                        "example_vi": "Các chuỗi thuê người có sức ảnh hưởng nổi tiếng để quảng bá sản phẩm trực tuyến."
+                      },
+                      {
+                        "en": "growing presence",
+                        "vi": "sự hiện diện ngày càng tăng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "The growing presence of global outlets increases daily fast-food sales.",
+                        "example_vi": "Sự hiện diện ngày càng tăng của cửa hàng toàn cầu làm tăng doanh số thức ăn nhanh hằng ngày."
+                      },
+                      {
+                        "en": "consumer access",
+                        "vi": "khả năng tiếp cận của người tiêu dùng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "More city branches boost consumer access to foreign fast food.",
+                        "example_vi": "Nhiều chi nhánh trong thành phố gia tăng khả năng tiếp cận thức ăn nhanh của người tiêu dùng."
+                      },
+                      {
+                        "en": "compete with",
+                        "vi": "cạnh tranh với",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Local family eateries find it hard to compete with international chains.",
+                        "example_vi": "Các quán ăn gia đình địa phương thấy khó cạnh tranh với các chuỗi quốc tế."
+                      },
+                      {
+                        "en": "brand recognition",
+                        "vi": "mức độ nhận diện thương hiệu",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "High brand recognition gives foreign franchises a major edge.",
+                        "example_vi": "Mức độ nhận diện thương hiệu cao mang lại lợi thế lớn cho các chuỗi nhượng quyền nước ngoài."
+                      },
+                      {
+                        "en": "local dishes",
+                        "vi": "các món ăn địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "If youth choose local dishes less often, small shops may close.",
+                        "example_vi": "Nếu giới trẻ chọn các món ăn địa phương ít hơn, các quán nhỏ có thể phải đóng cửa."
+                      },
+                      {
+                        "en": "lose popularity",
+                        "vi": "mất đi sự phổ biến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Time-consuming traditional snacks can gradually lose popularity.",
+                        "example_vi": "Các món ăn truyền thống tốn công chế biến có thể dần mất đi sự phổ biến."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_fastfood_traditional",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Traditional Food & Foreign Fast Food",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "traditional food",
+                        "vi": "thức ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional food remains central to family dinners across Asia.",
+                        "example_vi": "Thức ăn truyền thống vẫn là trung tâm của các bữa tối gia đình khắp châu Á."
+                      },
+                      {
+                        "en": "foreign fast food",
+                        "vi": "thức ăn nhanh nước ngoài",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Foreign fast food has spread rapidly in major cities.",
+                        "example_vi": "Thức ăn nhanh nước ngoài đã lan rộng nhanh chóng tại các thành phố lớn."
+                      },
+                      {
+                        "en": "international food chains",
+                        "vi": "các chuỗi thức ăn quốc tế",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "International food chains open new branches in shopping malls every year.",
+                        "example_vi": "Các chuỗi thức ăn quốc tế mở thêm chi nhánh mới trong trung tâm thương mại mỗi năm."
+                      },
+                      {
+                        "en": "fast-food restaurants",
+                        "vi": "nhà hàng thức ăn nhanh",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many students meet friends at fast-food restaurants after school.",
+                        "example_vi": "Nhiều học sinh gặp gỡ bạn bè tại các nhà hàng thức ăn nhanh sau giờ học."
+                      },
+                      {
+                        "en": "eating habits",
+                        "vi": "thói quen ăn uống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Busy urban life has changed young people's daily eating habits.",
+                        "example_vi": "Cuộc sống đô thị bận rộn đã thay đổi thói quen ăn uống hằng ngày của giới trẻ."
+                      },
+                      {
+                        "en": "food preferences",
+                        "vi": "sở thích ăn uống",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Social media trends often shape teenagers' food preferences.",
+                        "example_vi": "Xu hướng mạng xã hội thường định hình sở thích ăn uống của thanh thiếu niên."
+                      },
+                      {
+                        "en": "food culture",
+                        "vi": "văn hóa ẩm thực",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional dishes are an essential part of every nation's food culture.",
+                        "example_vi": "Các món ăn truyền thống là một phần thiết yếu trong văn hóa ẩm thực của mỗi quốc gia."
+                      },
+                      {
+                        "en": "local cuisine",
+                        "vi": "ẩm thực địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Tourists love tasting authentic local cuisine when visiting Vietnam.",
+                        "example_vi": "Du khách rất thích nếm thử ẩm thực địa phương chính gốc khi đến Việt Nam."
+                      },
+                      {
+                        "en": "national identity",
+                        "vi": "bản sắc dân tộc",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Famous national dishes strongly reflect a country's national identity.",
+                        "example_vi": "Những món ăn quốc gia nổi tiếng phản ánh mạnh mẽ bản sắc dân tộc của một đất nước."
+                      },
+                      {
+                        "en": "cultural heritage",
+                        "vi": "di sản văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Family recipes represent valuable cultural heritage across generations.",
+                        "example_vi": "Các công thức nấu ăn gia đình đại diện cho di sản văn hóa quý giá qua nhiều thế hệ."
+                      },
+                      {
+                        "en": "modern lifestyle",
+                        "vi": "lối sống hiện đại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A fast-paced modern lifestyle increases demand for quick meals.",
+                        "example_vi": "Lối sống hiện đại nhịp độ nhanh làm tăng nhu cầu đối với bữa ăn nhanh."
+                      },
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Many office workers choose burgers mainly for their convenience.",
+                        "example_vi": "Nhiều nhân viên văn phòng chọn burger chủ yếu vì sự tiện lợi của nó."
+                      },
+                      {
+                        "en": "food delivery services",
+                        "vi": "dịch vụ giao đồ ăn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Food delivery services bring hot meals to customers in minutes.",
+                        "example_vi": "Dịch vụ giao đồ ăn mang bữa ăn nóng hổi đến tận tay khách hàng trong vài phút."
+                      },
+                      {
+                        "en": "local ingredients",
+                        "vi": "nguyên liệu địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional soups rely on fresh herbs and local ingredients.",
+                        "example_vi": "Các món nước truyền thống dựa vào rau thơm tươi và nguyên liệu địa phương."
+                      },
+                      {
+                        "en": "nutritional value",
+                        "vi": "giá trị dinh dưỡng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Home-cooked dishes usually offer higher nutritional value than fried snacks.",
+                        "example_vi": "Các món ăn tự nấu thường mang lại giá trị dinh dưỡng cao hơn đồ ăn chiên rán."
+                      },
+                      {
+                        "en": "preserve traditional dishes",
+                        "vi": "gìn giữ các món ăn truyền thống",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Families play a vital role in efforts to preserve traditional dishes.",
+                        "example_vi": "Các gia đình đóng vai trò quan trọng trong nỗ lực gìn giữ các món ăn truyền thống."
+                      },
+                      {
+                        "en": "attract young consumers",
+                        "vi": "thu hút người tiêu dùng trẻ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Colorful advertisements help global chains attract young consumers easily.",
+                        "example_vi": "Quảng cáo bắt mắt giúp các chuỗi toàn cầu dễ dàng thu hút người tiêu dùng trẻ."
+                      },
+                      {
+                        "en": "become increasingly popular",
+                        "vi": "ngày càng trở nên phổ biến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Pizza and fried chicken have become increasingly popular among teenagers.",
+                        "example_vi": "Pizza và gà rán ngày càng trở nên phổ biến trong giới thanh thiếu niên."
+                      },
+                      {
+                        "en": "change eating habits",
+                        "vi": "thay đổi thói quen ăn uống",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Long working hours often force city residents to change eating habits.",
+                        "example_vi": "Giờ làm việc kéo dài thường buộc cư dân thành phố thay đổi thói quen ăn uống."
+                      },
+                      {
+                        "en": "replace traditional foods",
+                        "vi": "thay thế thức ăn truyền thống",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Many citizens worry that global fast food may replace traditional foods.",
+                        "example_vi": "Nhiều người dân lo lắng rằng thức ăn nhanh toàn cầu có thể thay thế thức ăn truyền thống."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>young people increasingly prefer foreign fast food to traditional dishes</em>.</strong> First, many fast foods, such as hamburgers, pizza and fried chicken, are very popular among young people today. In addition, these foods often have attractive flavours and appealing appearances. As a result, many young people choose foreign fast food instead of traditional dishes.\n\n<strong>Another important reason is that <em>foreign fast food is more convenient than traditional food</em>.</strong> Specifically, people can easily buy fast food at restaurants or order it online from home. Moreover, these foods are often served very quickly. Therefore, they are ideal for busy workers and students with busy schedules and little time to cook.\n\n<strong>A further reason supporting my viewpoint is that <em>the growth of foreign fast-food chains reduces the popularity of traditional dishes</em>.</strong> For instance, foreign fast-food brands are appearing in more cities every year. Furthermore, many people often choose these modern restaurants when eating out with friends. Consequently, small traditional restaurants may lose many customers over time.\n\nIn conclusion, I strongly agree with the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that societies find effective ways to preserve local cuisine alongside modern food trends.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống</em>.</strong> Trước hết, nhiều món ăn nhanh như hamburger, pizza và gà rán hiện rất phổ biến với giới trẻ. Ngoài ra, những món ăn này thường có hương vị hấp dẫn và cách trình bày bắt mắt. Kết quả là nhiều người trẻ chọn thức ăn nhanh nước ngoài thay vì các món ăn truyền thống.\n\n<strong>Một lý do quan trọng khác là <em>thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống</em>.</strong> Cụ thể, mọi người có thể dễ dàng mua thức ăn nhanh tại các cửa hàng hoặc đặt hàng trực tuyến tại nhà. Hơn nữa, những món ăn này thường được phục vụ rất nhanh chóng. Vì vậy, chúng rất phù hợp với người đi làm và học sinh sinh viên có lịch trình bận rộn và ít thời gian nấu ăn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống</em>.</strong> Chẳng hạn, các thương hiệu thức ăn nhanh nước ngoài ngày càng xuất hiện ở nhiều thành phố mỗi năm. Bên cạnh đó, nhiều người thường chọn những nhà hàng hiện đại này khi đi ăn cùng bạn bè. Do đó, các quán ăn truyền thống nhỏ có thể mất đi nhiều khách hàng theo thời gian.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là xã hội cần tìm cách hiệu quả để gìn giữ ẩm thực địa phương bên cạnh xu hướng ẩm thực hiện đại.",
+              "sample_b2": "Nowadays, the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong> has attracted growing public concern. From my perspective, I strongly agree with this viewpoint because changing youth preferences, unmatched convenience, and the rapid expansion of global chains are steadily reducing the popularity of local dishes. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>young people increasingly prefer foreign fast food to traditional dishes</em>.</strong> International fast-food brands often attract young consumers with diverse menus and exciting new products. Constant advertising on social media also makes foreign meals appear far more attractive and familiar to teenagers. Many young people even view eating foreign fast food as a modern and stylish lifestyle trend. Over time, these shifts in eating preferences significantly reduce their interest in traditional home-style dishes.\n\n<strong>Secondly, <em>foreign fast food is more convenient than traditional food</em>.</strong> International fast-food chains operate numerous branches in city centres and densely populated areas, making them easy to reach. Online food delivery services further allow customers to obtain hot meals effortlessly without cooking for themselves. Fast food saves considerable meal preparation time, especially for busy office workers and university students. Naturally, this convenience encourages people to choose fast food far more frequently instead of preparing traditional meals at home.\n\n<strong>Finally, <em>the growth of foreign fast-food chains reduces the popularity of traditional dishes</em>.</strong> International brands possess huge financial resources to expand their restaurant networks and promote products aggressively. The growing presence of these chains increases consumers' access to fast food across urban areas. In contrast, small traditional restaurants often struggle to compete in terms of advertising, modern services, and brand recognition. When consumers choose local dishes less often, many traditional foods gradually lose their popularity.\n\nIn conclusion, I strongly agree with the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong>. Youth tastes, busy urban convenience, and powerful multinational expansion all accelerate this shift. Therefore, communities should actively promote local cuisine to protect their valuable food culture.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong> đã thu hút sự quan tâm ngày càng lớn của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì sự thay đổi khẩu vị của giới trẻ, tính tiện lợi vượt trội và sự mở rộng nhanh chóng của các chuỗi toàn cầu đang từng bước làm giảm độ phổ biến của các món ăn địa phương. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống</em>.</strong> Các thương hiệu thức ăn nhanh quốc tế thường thu hút người tiêu dùng trẻ bằng thực đơn đa dạng và những sản phẩm mới hấp dẫn. Quảng cáo liên tục trên mạng xã hội cũng khiến các món ăn nước ngoài trở nên lôi cuốn và quen thuộc hơn với thanh thiếu niên. Nhiều người trẻ thậm chí xem việc thưởng thức thức ăn nhanh nước ngoài là một xu hướng lối sống hiện đại và thời thượng. Theo thời gian, sự thay đổi trong sở thích ăn uống này làm giảm đáng kể sự quan tâm của họ đối với các món ăn truyền thống.\n\n<strong>Thứ hai, <em>thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống</em>.</strong> Các chuỗi thức ăn nhanh quốc tế vận hành rất nhiều chi nhánh tại trung tâm thành phố và khu vực đông dân cư, giúp khách hàng dễ tiếp cận. Dịch vụ giao đồ ăn trực tuyến càng giúp khách hàng dễ dàng có bữa ăn nóng hổi mà không cần tự nấu nướng. Thức ăn nhanh tiết kiệm đáng kể thời gian chuẩn bị bữa ăn, đặc biệt đối với nhân viên văn phòng và sinh viên đại học bận rộn. Tự nhiên, sự tiện lợi này khuyến khích mọi người lựa chọn thức ăn nhanh thường xuyên hơn thay vì nấu các món truyền thống tại nhà.\n\n<strong>Cuối cùng, <em>sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống</em>.</strong> Các thương hiệu quốc tế sở hữu nguồn lực tài chính lớn để mở rộng hệ thống nhà hàng và quảng bá sản phẩm mạnh mẽ. Sự hiện diện ngày càng tăng của những chuỗi này làm tăng khả năng tiếp cận thức ăn nhanh của người tiêu dùng ở khu vực đô thị. Ngược lại, các nhà hàng truyền thống nhỏ thường gặp khó khăn khi cạnh tranh về quảng cáo, dịch vụ hiện đại và mức độ nhận diện thương hiệu. Khi người tiêu dùng ít lựa chọn món ăn địa phương hơn, nhiều món ăn truyền thống dần mất đi sự phổ biến.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong>. Thị hiếu giới trẻ, sự tiện lợi nơi đô thị bận rộn và sự bành trướng mạnh mẽ của các tập đoàn đa quốc gia đều thúc đẩy sự chuyển dịch này. Vì vậy, cộng đồng nên tích cực quảng bá ẩm thực địa phương để bảo vệ văn hóa ẩm thực quý giá của mình.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Thức ăn nhanh quốc tế và sức sống bền bỉ của ẩm thực truyền thống Việt Nam",
+                    "summary": "Phân tích sự mở rộng của các chuỗi thức ăn nhanh nước ngoài tại đô thị lớn, đồng thời lý giải vì sao món ăn truyền thống vẫn giữ vị trí quan trọng trong bữa cơm gia đình và lễ hội.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Tuổi Trẻ",
+                    "title": "Xu hướng ăn uống của giới trẻ: Giữa sự tiện lợi và giá trị văn hóa ẩm thực",
+                    "summary": "Đánh giá tác động của dịch vụ giao đồ ăn trực tuyến và quảng cáo mạng xã hội đối với thói quen chọn món của giới trẻ cùng khả năng song hành của hai dòng ẩm thực.",
+                    "url": "https://tuoitre.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "BBC Future",
+                    "title": "How Global Fast Food Chains Are Changing Local Eating Habits",
+                    "summary": "Explores why busy urban lifestyles and online delivery apps increase fast-food consumption while examining how local cuisines continue to thrive.",
+                    "url": "https://www.bbc.com/future"
+                  },
+                  {
+                    "source": "National Geographic",
+                    "title": "Traditional Food Culture, Local Ingredients, and National Identity",
+                    "summary": "Highlights how traditional recipes passed down across generations preserve cultural heritage and balanced nutrition in a globalized world.",
+                    "url": "https://www.nationalgeographic.com/culture/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: MÓN ĂN TRUYỀN THỐNG VẪN GIỮ VAI TRÒ QUAN TRỌNG TRONG VĂN HÓA VÀ BẢN SẮC",
+                    "point_vi": "Các món ăn truyền thống vẫn giữ vai trò quan trọng trong văn hóa và bản sắc dân tộc.",
+                    "point_en": "Traditional foods continue to play an important role in culture and national identity.",
+                    "point_collocations": [
+                      {
+                        "en": "traditional foods",
+                        "vi": "các món ăn truyền thống"
+                      },
+                      {
+                        "en": "national identity",
+                        "vi": "bản sắc dân tộc"
+                      }
+                    ],
+                    "evidence_vi": "Các món ăn truyền thống thường gắn liền với lịch sử và phong tục của mỗi quốc gia. Mọi người thường chuẩn bị những món ăn này trong các dịp lễ và sự kiện đặc biệt. Nhiều gia đình vẫn duy trì thói quen nấu và thưởng thức các món ăn truyền thống.",
+                    "evidence_en": "Traditional foods are often connected with the history and customs of each country. People often prepare these dishes during festivals and special occasions. Many families still have the habit of cooking and enjoying traditional dishes.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "history and customs",
+                          "vi": "lịch sử và phong tục"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "festivals",
+                          "vi": "lễ hội"
+                        },
+                        {
+                          "en": "special occasions",
+                          "vi": "những dịp đặc biệt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "preserve traditional foods",
+                          "vi": "gìn giữ các món ăn truyền thống"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: MÓN ĂN TRUYỀN THỐNG VẪN ĐƯỢC YÊU THÍCH VÌ HƯƠNG VỊ VÀ DINH DƯỠNG",
+                    "point_vi": "Các món ăn truyền thống vẫn được nhiều người yêu thích vì hương vị và giá trị dinh dưỡng.",
+                    "point_en": "Traditional foods remain popular because of their flavours and nutritional value.",
+                    "point_collocations": [
+                      {
+                        "en": "familiar flavours",
+                        "vi": "hương vị quen thuộc"
+                      },
+                      {
+                        "en": "nutritional value",
+                        "vi": "giá trị dinh dưỡng"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều người thích hương vị quen thuộc của các món ăn truyền thống. Các món ăn này thường được chế biến từ những nguyên liệu tươi và địa phương. Một số món ăn truyền thống cung cấp nhiều chất dinh dưỡng cần thiết cho cơ thể.",
+                    "evidence_en": "Many people enjoy the familiar flavours of traditional dishes. These dishes are often made from fresh and local ingredients. Some traditional dishes provide many essential nutrients for the body.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "familiar flavours",
+                          "vi": "hương vị quen thuộc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "fresh ingredients",
+                          "vi": "nguyên liệu tươi"
+                        },
+                        {
+                          "en": "local ingredients",
+                          "vi": "nguyên liệu địa phương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential nutrients",
+                          "vi": "chất dinh dưỡng thiết yếu"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: HAI LOẠI THỰC PHẨM PHỤC VỤ NHỮNG NHU CẦU KHÁC NHAU",
+                    "point_vi": "Thức ăn nhanh nước ngoài không thể thay thế hoàn toàn các món ăn truyền thống vì hai loại thực phẩm phục vụ những nhu cầu khác nhau.",
+                    "point_en": "Foreign fast food cannot completely replace traditional foods because the two types of food serve different needs.",
+                    "point_collocations": [
+                      {
+                        "en": "serve different needs",
+                        "vi": "đáp ứng những nhu cầu khác nhau"
+                      },
+                      {
+                        "en": "coexist",
+                        "vi": "cùng tồn tại"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người có thể ăn thức ăn nhanh khi bận rộn nhưng vẫn ăn món truyền thống tại nhà. Họ thường chọn món ăn truyền thống trong các dịp lễ và bữa cơm gia đình. Vì vậy, hai loại thực phẩm này có thể cùng tồn tại trong thói quen ăn uống.",
+                    "evidence_en": "People can eat fast food when they are busy but still enjoy traditional dishes at home. They often choose traditional dishes during festivals and family meals. Therefore, these two types of food can exist together in people's eating habits.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "busy days",
+                          "vi": "những ngày bận rộn"
+                        },
+                        {
+                          "en": "traditional meals",
+                          "vi": "những bữa ăn truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "special occasions",
+                          "vi": "những dịp đặc biệt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "eating habits",
+                          "vi": "thói quen ăn uống"
+                        },
+                        {
+                          "en": "coexist",
+                          "vi": "cùng tồn tại"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: MÓN ĂN TRUYỀN THỐNG VẪN GIỮ VAI TRÒ QUAN TRỌNG TRONG VĂN HÓA VÀ BẢN SẮC",
+                    "point_vi": "Các món ăn truyền thống vẫn giữ vai trò quan trọng trong văn hóa và bản sắc dân tộc.",
+                    "point_en": "Traditional foods continue to play an important role in culture and national identity.",
+                    "point_collocations": [
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa"
+                      },
+                      {
+                        "en": "pass down recipes",
+                        "vi": "truyền lại công thức nấu ăn"
+                      }
+                    ],
+                    "evidence_vi": "Các món ăn truyền thống phản ánh lịch sử, lối sống và bản sắc văn hóa của một quốc gia. Chúng thường xuất hiện trong các lễ hội, ngày lễ và những dịp sum họp gia đình. Nhiều công thức nấu ăn được truyền từ thế hệ này sang thế hệ khác. Vì vậy, người dân vẫn có động lực duy trì và gìn giữ những món ăn gắn liền với văn hóa dân tộc.",
+                    "evidence_en": "Traditional foods reflect a country's history, lifestyle and cultural identity. They often appear at festivals, public holidays and family gatherings. Many recipes are passed down from one generation to another. Therefore, people still have strong reasons to maintain and preserve foods connected with their national culture.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "cultural identity",
+                          "vi": "bản sắc văn hóa"
+                        },
+                        {
+                          "en": "national identity",
+                          "vi": "bản sắc dân tộc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "festivals",
+                          "vi": "lễ hội"
+                        },
+                        {
+                          "en": "family gatherings",
+                          "vi": "những buổi sum họp gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional recipes",
+                          "vi": "công thức nấu ăn truyền thống"
+                        },
+                        {
+                          "en": "pass down recipes",
+                          "vi": "truyền lại công thức nấu ăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "preserve traditional foods",
+                          "vi": "gìn giữ các món ăn truyền thống"
+                        },
+                        {
+                          "en": "national culture",
+                          "vi": "văn hóa dân tộc"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: MÓN ĂN TRUYỀN THỐNG VẪN ĐƯỢC YÊU THÍCH VÌ HƯƠNG VỊ VÀ DINH DƯỠNG",
+                    "point_vi": "Các món ăn truyền thống vẫn được nhiều người yêu thích vì hương vị và giá trị dinh dưỡng.",
+                    "point_en": "Traditional foods remain popular because of their flavours and nutritional value.",
+                    "point_collocations": [
+                      {
+                        "en": "distinctive flavours",
+                        "vi": "hương vị đặc trưng"
+                      },
+                      {
+                        "en": "a balanced combination",
+                        "vi": "sự kết hợp cân bằng"
+                      }
+                    ],
+                    "evidence_vi": "Các món ăn truyền thống thường có hương vị đặc trưng và cách chế biến riêng của từng vùng miền. Nhiều món ăn được chế biến từ rau củ, thịt, cá và các nguyên liệu tươi tại địa phương. Một số món ăn truyền thống có sự kết hợp cân bằng giữa các nhóm thực phẩm, từ đó cung cấp nhiều chất dinh dưỡng. Những đặc điểm này khiến người tiêu dùng tiếp tục lựa chọn món ăn truyền thống thay vì hoàn toàn chuyển sang thức ăn nhanh.",
+                    "evidence_en": "Traditional foods often have distinctive flavours and cooking methods from different regions. Many dishes are prepared with vegetables, meat, fish and fresh local ingredients. Some traditional dishes contain a balanced combination of food groups and therefore provide various nutrients. These features encourage consumers to continue choosing traditional dishes instead of switching completely to fast food.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "distinctive flavours",
+                          "vi": "hương vị đặc trưng"
+                        },
+                        {
+                          "en": "traditional cooking methods",
+                          "vi": "phương pháp nấu ăn truyền thống"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "vegetables, meat and fish",
+                          "vi": "rau củ, thịt và cá"
+                        },
+                        {
+                          "en": "fresh ingredients",
+                          "vi": "nguyên liệu tươi"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a balanced combination",
+                          "vi": "sự kết hợp cân bằng"
+                        },
+                        {
+                          "en": "food groups",
+                          "vi": "các nhóm thực phẩm"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "healthy eating habits",
+                          "vi": "thói quen ăn uống lành mạnh"
+                        },
+                        {
+                          "en": "consumer choices",
+                          "vi": "lựa chọn của người tiêu dùng"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: HAI LOẠI THỰC PHẨM PHỤC VỤ NHỮNG NHU CẦU KHÁC NHAU",
+                    "point_vi": "Thức ăn nhanh nước ngoài không thể thay thế hoàn toàn các món ăn truyền thống vì hai loại thực phẩm phục vụ những nhu cầu khác nhau.",
+                    "point_en": "Foreign fast food cannot completely replace traditional foods because the two types of food serve different needs.",
+                    "point_collocations": [
+                      {
+                        "en": "cultural value",
+                        "vi": "giá trị văn hóa"
+                      },
+                      {
+                        "en": "a sense of familiarity",
+                        "vi": "cảm giác thân thuộc"
+                      }
+                    ],
+                    "evidence_vi": "Thức ăn nhanh thường đáp ứng nhu cầu về sự tiện lợi, trong khi món ăn truyền thống mang lại giá trị văn hóa và cảm giác thân thuộc. Người tiêu dùng có thể lựa chọn thức ăn nhanh trong những ngày bận rộn và thưởng thức món ăn truyền thống vào những dịp đặc biệt. Các gia đình vẫn có thể duy trì những bữa cơm truyền thống ngay cả khi họ thường xuyên tiếp xúc với các thương hiệu thức ăn nhanh quốc tế. Do đó, sự phổ biến của thức ăn nhanh không nhất thiết đồng nghĩa với việc các món ăn truyền thống bị thay thế hoàn toàn.",
+                    "evidence_en": "Fast food often meets people's need for convenience, while traditional dishes provide cultural value and a sense of familiarity. Consumers can choose fast food on busy days and enjoy traditional dishes on special occasions. Families can still maintain traditional meals even when they are frequently exposed to international fast-food brands. Therefore, the popularity of fast food does not necessarily mean that traditional dishes are being completely replaced.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "convenience",
+                          "vi": "sự tiện lợi"
+                        },
+                        {
+                          "en": "cultural value",
+                          "vi": "giá trị văn hóa"
+                        },
+                        {
+                          "en": "a sense of familiarity",
+                          "vi": "cảm giác thân thuộc"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "busy days",
+                          "vi": "những ngày bận rộn"
+                        },
+                        {
+                          "en": "special occasions",
+                          "vi": "những dịp đặc biệt"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "traditional meals",
+                          "vi": "những bữa ăn truyền thống"
+                        },
+                        {
+                          "en": "be exposed to",
+                          "vi": "tiếp xúc với"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "replace completely",
+                          "vi": "thay thế hoàn toàn"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "traditional foods",
+                  "vi": "các món ăn truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "cultural identity",
+                  "vi": "bản sắc văn hóa",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "national identity",
+                  "vi": "bản sắc dân tộc",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "history and customs",
+                  "vi": "lịch sử và phong tục",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "festivals",
+                  "vi": "lễ hội",
+                  "type": "Danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "special occasions",
+                  "vi": "những dịp đặc biệt",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "familiar flavours",
+                  "vi": "hương vị quen thuộc",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "distinctive flavours",
+                  "vi": "hương vị đặc trưng",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "traditional cooking methods",
+                  "vi": "phương pháp nấu ăn truyền thống",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "fresh ingredients",
+                  "vi": "nguyên liệu tươi",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "local ingredients",
+                  "vi": "nguyên liệu địa phương",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "vegetables, meat and fish",
+                  "vi": "rau củ, thịt và cá",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "serve different needs",
+                  "vi": "đáp ứng những nhu cầu khác nhau",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "convenience",
+                  "vi": "sự tiện lợi",
+                  "type": "Danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "cultural value",
+                  "vi": "giá trị văn hóa",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "a sense of familiarity",
+                  "vi": "cảm giác thân thuộc",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "eating habits",
+                  "vi": "thói quen ăn uống",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "busy days",
+                  "vi": "những ngày bận rộn",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "reflect",
+                    "ipa": "/rɪˈflekt/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "phản ánh",
+                    "example_en": "Traditional meals reflect the rich history and values of a nation.",
+                    "example_vi": "Các bữa ăn truyền thống phản ánh lịch sử phong phú và giá trị của một quốc gia.",
+                    "word_family": [
+                      {
+                        "word": "reflection",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "recipe",
+                    "ipa": "/ˈresəpi/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "công thức nấu ăn",
+                    "example_en": "Grandmothers pass down classic family recipes to younger generations.",
+                    "example_vi": "Các bà truyền lại những công thức nấu ăn gia đình kinh điển cho thế hệ trẻ.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "occasion",
+                    "ipa": "/əˈkeɪʒn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "dịp, sự kiện",
+                    "example_en": "Families always cook special local dishes on important occasions.",
+                    "example_vi": "Các gia đình luôn nấu các món ăn địa phương đặc biệt vào những dịp quan trọng.",
+                    "word_family": [
+                      {
+                        "word": "occasional",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "preserve",
+                    "ipa": "/prɪˈzɜːrv/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "gìn giữ, bảo tồn",
+                    "example_en": "Cooking at home helps citizens preserve traditional dishes.",
+                    "example_vi": "Nấu ăn tại nhà giúp người dân gìn giữ các món ăn truyền thống.",
+                    "word_family": [
+                      {
+                        "word": "preservation",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "distinctive",
+                    "ipa": "/dɪˈstɪŋktɪv/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "đặc trưng, riêng biệt",
+                    "example_en": "Each Vietnamese province has distinctive flavours in its noodle soups.",
+                    "example_vi": "Mỗi tỉnh thành Việt Nam có hương vị đặc trưng riêng trong các món bún phở.",
+                    "word_family": [
+                      {
+                        "word": "distinct",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "ingredient",
+                    "ipa": "/ɪnˈɡriːdiənt/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "nguyên liệu",
+                    "example_en": "Fresh local ingredients give traditional soups a delicious taste.",
+                    "example_vi": "Nguyên liệu địa phương tươi ngon mang lại hương vị thơm ngon cho các món canh truyền thống.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "nutritional",
+                    "ipa": "/njuˈtrɪʃənl/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "thuộc về dinh dưỡng",
+                    "example_en": "Parents value traditional dinners for their high nutritional quality.",
+                    "example_vi": "Cha mẹ coi trọng bữa tối truyền thống vì giá trị dinh dưỡng cao của chúng.",
+                    "word_family": [
+                      {
+                        "word": "nutrition",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "nutrient",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "nutrient",
+                    "ipa": "/ˈnjuːtriənt/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "chất dinh dưỡng",
+                    "example_en": "Vegetables and fish provide essential nutrients for growing children.",
+                    "example_vi": "Rau củ và cá cung cấp các chất dinh dưỡng thiết yếu cho trẻ đang lớn.",
+                    "word_family": [
+                      {
+                        "word": "nutritious",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "balanced",
+                    "ipa": "/ˈbælənst/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "cân bằng",
+                    "example_en": "Traditional family meals offer a balanced combination of food groups.",
+                    "example_vi": "Bữa cơm gia đình truyền thống mang lại sự kết hợp cân bằng các nhóm thực phẩm.",
+                    "word_family": [
+                      {
+                        "word": "balance",
+                        "pos": "n / v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "combination",
+                    "ipa": "/ˌkɒmbɪˈneɪʃn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "sự kết hợp",
+                    "example_en": "Rice, soup, vegetables, and fish form a healthy daily combination.",
+                    "example_vi": "Cơm, canh, rau và cá tạo nên một sự kết hợp hằng ngày lành mạnh.",
+                    "word_family": [
+                      {
+                        "word": "combine",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "familiarity",
+                    "ipa": "/fəˌmɪliˈærəti/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự thân thuộc, quen thuộc",
+                    "example_en": "Home-cooked meals bring warmth and a deep sense of familiarity.",
+                    "example_vi": "Những bữa ăn tự nấu mang lại sự ấm áp và cảm giác thân thuộc sâu sắc.",
+                    "word_family": [
+                      {
+                        "word": "familiar",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "expose",
+                    "ipa": "/ɪkˈspəʊz/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "tiếp xúc, phơi bày",
+                    "example_en": "City families remain loyal to local meals even when exposed to foreign chains.",
+                    "example_vi": "Các gia đình thành phố vẫn gắn bó với món địa phương dù tiếp xúc với chuỗi nước ngoài.",
+                    "word_family": [
+                      {
+                        "word": "exposure",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "coexist",
+                    "ipa": "/ˌkəʊɪɡˈzɪst/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "cùng tồn tại",
+                    "example_en": "Fast food and traditional cuisine can easily coexist in modern cities.",
+                    "example_vi": "Thức ăn nhanh và ẩm thực truyền thống có thể dễ dàng cùng tồn tại ở các thành phố hiện đại.",
+                    "word_family": [
+                      {
+                        "word": "coexistence",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "maintain",
+                    "ipa": "/meɪnˈteɪn/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "duy trì",
+                    "example_en": "Many households maintain the habit of eating traditional dinners together.",
+                    "example_vi": "Nhiều hộ gia đình duy trì thói quen cùng ăn bữa tối truyền thống.",
+                    "word_family": [
+                      {
+                        "word": "maintenance",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "necessarily",
+                    "ipa": "/ˌnesəˈserəli/",
+                    "pos": "adv",
+                    "level": "B2",
+                    "vi": "nhất thiết",
+                    "example_en": "Popular burger shops do not necessarily erase local food traditions.",
+                    "example_vi": "Các cửa hàng burger nổi tiếng không nhất thiết xóa bỏ truyền thống ẩm thực địa phương.",
+                    "word_family": [
+                      {
+                        "word": "necessary",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "consumer",
+                    "ipa": "/kənˈsjuːmər/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "người tiêu dùng",
+                    "example_en": "Health-conscious consumers still prefer fresh local dishes.",
+                    "example_vi": "Những người tiêu dùng quan tâm sức khỏe vẫn ưu tiên các món địa phương tươi ngon.",
+                    "word_family": [
+                      {
+                        "word": "consume",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "consumption",
+                        "pos": "n"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_reason_1",
+                    "badge": "LÝ DO PHẢN ĐỐI 01",
+                    "theme": "Vai trò của món ăn truyền thống trong văn hóa & bản sắc",
+                    "color": "rose",
+                    "cards": [
+                      {
+                        "en": "traditional foods",
+                        "vi": "các món ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional foods carry deep meaning in every country.",
+                        "example_vi": "Các món ăn truyền thống mang ý nghĩa sâu sắc ở mỗi quốc gia."
+                      },
+                      {
+                        "en": "cultural identity",
+                        "vi": "bản sắc văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Local dishes are a proud symbol of national cultural identity.",
+                        "example_vi": "Món ăn địa phương là biểu tượng đáng tự hào của bản sắc văn hóa dân tộc."
+                      },
+                      {
+                        "en": "national identity",
+                        "vi": "bản sắc dân tộc",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Iconic dishes like pho strengthen Vietnam's national identity.",
+                        "example_vi": "Những món ăn biểu tượng như phở củng cố bản sắc dân tộc Việt Nam."
+                      },
+                      {
+                        "en": "history and customs",
+                        "vi": "lịch sử và phong tục",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional foods are closely connected with history and customs.",
+                        "example_vi": "Các món ăn truyền thống gắn liền mật thiết với lịch sử và phong tục."
+                      },
+                      {
+                        "en": "festivals",
+                        "vi": "lễ hội",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Special cakes and soups always appear during traditional festivals.",
+                        "example_vi": "Những loại bánh và món canh đặc biệt luôn xuất hiện trong các lễ hội truyền thống."
+                      },
+                      {
+                        "en": "special occasions",
+                        "vi": "những dịp đặc biệt",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "People cook traditional recipes on weddings and special occasions.",
+                        "example_vi": "Mọi người nấu các món theo công thức truyền thống vào đám cưới và những dịp đặc biệt."
+                      },
+                      {
+                        "en": "family gatherings",
+                        "vi": "những buổi sum họp gia đình",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Warm local meals bring relatives together at family gatherings.",
+                        "example_vi": "Những bữa ăn địa phương ấm cúng gắn kết họ hàng tại những buổi sum họp gia đình."
+                      },
+                      {
+                        "en": "traditional recipes",
+                        "vi": "công thức nấu ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Parents proudly teach traditional recipes to their children.",
+                        "example_vi": "Cha mẹ tự hào dạy các công thức nấu ăn truyền thống cho con cái."
+                      },
+                      {
+                        "en": "pass down recipes",
+                        "vi": "truyền lại công thức nấu ăn",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Families pass down recipes from grandparents to grandchildren.",
+                        "example_vi": "Các gia đình truyền lại công thức nấu ăn từ ông bà cho con cháu."
+                      },
+                      {
+                        "en": "preserve traditional foods",
+                        "vi": "gìn giữ các món ăn truyền thống",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Communities have strong reasons to preserve traditional foods.",
+                        "example_vi": "Các cộng đồng có nhiều lý do mạnh mẽ để gìn giữ các món ăn truyền thống."
+                      },
+                      {
+                        "en": "cultural heritage",
+                        "vi": "di sản văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Regional specialties form an irreplaceable part of cultural heritage.",
+                        "example_vi": "Đặc sản vùng miền tạo thành một phần không thể thay thế của di sản văn hóa."
+                      },
+                      {
+                        "en": "national culture",
+                        "vi": "văn hóa dân tộc",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional cuisine stays alive because it belongs to national culture.",
+                        "example_vi": "Ẩm thực truyền thống trường tồn vì nó thuộc về văn hóa dân tộc."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_2",
+                    "badge": "LÝ DO PHẢN ĐỐI 02",
+                    "theme": "Hương vị đặc trưng & giá trị dinh dưỡng của món truyền thống",
+                    "color": "orange",
+                    "cards": [
+                      {
+                        "en": "familiar flavours",
+                        "vi": "hương vị quen thuộc",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many adults love the comforting familiar flavours of home meals.",
+                        "example_vi": "Nhiều người trưởng thành yêu thích hương vị quen thuộc ấm áp của bữa cơm nhà."
+                      },
+                      {
+                        "en": "distinctive flavours",
+                        "vi": "hương vị đặc trưng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Local spices give traditional dishes unforgettable distinctive flavours.",
+                        "example_vi": "Gia vị địa phương mang lại cho các món truyền thống hương vị đặc trưng khó quên."
+                      },
+                      {
+                        "en": "traditional cooking methods",
+                        "vi": "phương pháp nấu ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Steaming and simmering are healthy traditional cooking methods.",
+                        "example_vi": "Hấp và hầm là những phương pháp nấu ăn truyền thống lành mạnh."
+                      },
+                      {
+                        "en": "fresh ingredients",
+                        "vi": "nguyên liệu tươi",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Local markets supply fresh ingredients for daily family meals.",
+                        "example_vi": "Các chợ địa phương cung cấp nguyên liệu tươi cho bữa cơm gia đình hằng ngày."
+                      },
+                      {
+                        "en": "local ingredients",
+                        "vi": "nguyên liệu địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Regional dishes highlight seasonal herbs and local ingredients.",
+                        "example_vi": "Món ăn vùng miền tôn vinh rau thơm theo mùa và nguyên liệu địa phương."
+                      },
+                      {
+                        "en": "vegetables, meat and fish",
+                        "vi": "rau củ, thịt và cá",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional meals combine vegetables, meat and fish in healthy portions.",
+                        "example_vi": "Bữa ăn truyền thống kết hợp rau củ, thịt và cá theo khẩu phần lành mạnh."
+                      },
+                      {
+                        "en": "nutritional value",
+                        "vi": "giá trị dinh dưỡng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Traditional home meals offer high nutritional value for every age.",
+                        "example_vi": "Bữa cơm truyền thống tại nhà mang lại giá trị dinh dưỡng cao cho mọi lứa tuổi."
+                      },
+                      {
+                        "en": "essential nutrients",
+                        "vi": "chất dinh dưỡng thiết yếu",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Fresh soups and salads provide essential nutrients for the body.",
+                        "example_vi": "Các món canh và rau tươi cung cấp chất dinh dưỡng thiết yếu cho cơ thể."
+                      },
+                      {
+                        "en": "a balanced combination",
+                        "vi": "sự kết hợp cân bằng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Vietnamese dinners offer a balanced combination of protein and greens.",
+                        "example_vi": "Bữa tối Việt Nam mang lại sự kết hợp cân bằng giữa chất đạm và rau xanh."
+                      },
+                      {
+                        "en": "food groups",
+                        "vi": "các nhóm thực phẩm",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A good traditional meal includes all major food groups.",
+                        "example_vi": "Một bữa ăn truyền thống tốt bao gồm đầy đủ các nhóm thực phẩm chính."
+                      },
+                      {
+                        "en": "healthy eating habits",
+                        "vi": "thói quen ăn uống lành mạnh",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Choosing home-cooked dishes supports healthy eating habits.",
+                        "example_vi": "Lựa chọn các món ăn tự nấu hỗ trợ thói quen ăn uống lành mạnh."
+                      },
+                      {
+                        "en": "consumer choices",
+                        "vi": "lựa chọn của người tiêu dùng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Health awareness keeps traditional dishes central in consumer choices.",
+                        "example_vi": "Ý thức về sức khỏe giữ cho các món truyền thống ở vị trí trung tâm trong lựa chọn của người tiêu dùng."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_3",
+                    "badge": "LÝ DO PHẢN ĐỐI 03",
+                    "theme": "Phục vụ nhu cầu khác nhau & cùng tồn tại",
+                    "color": "cyan",
+                    "cards": [
+                      {
+                        "en": "serve different needs",
+                        "vi": "đáp ứng những nhu cầu khác nhau",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Fast food and local dishes serve different needs in daily life.",
+                        "example_vi": "Thức ăn nhanh và món ăn địa phương đáp ứng những nhu cầu khác nhau trong đời sống hằng ngày."
+                      },
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "People buy burgers mainly for speed and convenience on workdays.",
+                        "example_vi": "Mọi người mua burger chủ yếu vì tốc độ và sự tiện lợi vào ngày làm việc."
+                      },
+                      {
+                        "en": "cultural value",
+                        "vi": "giá trị văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Traditional recipes provide lasting cultural value beyond basic nutrition.",
+                        "example_vi": "Công thức truyền thống mang lại giá trị văn hóa lâu bền vượt trên dinh dưỡng cơ bản."
+                      },
+                      {
+                        "en": "a sense of familiarity",
+                        "vi": "cảm giác thân thuộc",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Local dishes bring a sense of familiarity to people far from home.",
+                        "example_vi": "Món ăn địa phương mang lại cảm giác thân thuộc cho những người xa quê."
+                      },
+                      {
+                        "en": "eating habits",
+                        "vi": "thói quen ăn uống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Both modern snacks and local dinners fit into modern eating habits.",
+                        "example_vi": "Cả đồ ăn hiện đại và bữa tối địa phương đều phù hợp trong thói quen ăn uống hiện đại."
+                      },
+                      {
+                        "en": "busy days",
+                        "vi": "những ngày bận rộn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Workers may grab fast food on busy days and cook at weekends.",
+                        "example_vi": "Người đi làm có thể ăn nhanh vào những ngày bận rộn và nấu ăn vào cuối tuần."
+                      },
+                      {
+                        "en": "special occasions",
+                        "vi": "những dịp đặc biệt",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Families rarely serve fast food on festivals and special occasions.",
+                        "example_vi": "Các gia đình hiếm khi dùng thức ăn nhanh trong lễ hội và những dịp đặc biệt."
+                      },
+                      {
+                        "en": "traditional meals",
+                        "vi": "những bữa ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Most households still enjoy warm traditional meals every evening.",
+                        "example_vi": "Hầu hết các hộ gia đình vẫn thưởng thức những bữa ăn truyền thống ấm cúng mỗi tối."
+                      },
+                      {
+                        "en": "be exposed to",
+                        "vi": "tiếp xúc với",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Families keep local habits even when they are exposed to global chains.",
+                        "example_vi": "Các gia đình vẫn giữ thói quen địa phương ngay cả khi tiếp xúc với các chuỗi toàn cầu."
+                      },
+                      {
+                        "en": "international brands",
+                        "vi": "các thương hiệu quốc tế",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "International brands add variety without erasing local food traditions.",
+                        "example_vi": "Các thương hiệu quốc tế mang lại sự đa dạng mà không xóa sổ truyền thống ẩm thực địa phương."
+                      },
+                      {
+                        "en": "coexist",
+                        "vi": "cùng tồn tại",
+                        "type": "Động từ",
+                        "level": "B2",
+                        "example_en": "Foreign fast food and traditional dishes can coexist harmoniously.",
+                        "example_vi": "Thức ăn nhanh nước ngoài và món ăn truyền thống có thể cùng tồn tại hài hòa."
+                      },
+                      {
+                        "en": "replace completely",
+                        "vi": "thay thế hoàn toàn",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Imported snacks cannot replace completely a nation's beloved dishes.",
+                        "example_vi": "Đồ ăn nhanh nhập khẩu không thể thay thế hoàn toàn các món ăn được yêu mến của một dân tộc."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_fastfood_traditional",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Traditional Food & Foreign Fast Food",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "traditional food",
+                        "vi": "thức ăn truyền thống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional food remains central to family dinners across Asia.",
+                        "example_vi": "Thức ăn truyền thống vẫn là trung tâm của các bữa tối gia đình khắp châu Á."
+                      },
+                      {
+                        "en": "foreign fast food",
+                        "vi": "thức ăn nhanh nước ngoài",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Foreign fast food has spread rapidly in major cities.",
+                        "example_vi": "Thức ăn nhanh nước ngoài đã lan rộng nhanh chóng tại các thành phố lớn."
+                      },
+                      {
+                        "en": "international food chains",
+                        "vi": "các chuỗi thức ăn quốc tế",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "International food chains open new branches in shopping malls every year.",
+                        "example_vi": "Các chuỗi thức ăn quốc tế mở thêm chi nhánh mới trong trung tâm thương mại mỗi năm."
+                      },
+                      {
+                        "en": "fast-food restaurants",
+                        "vi": "nhà hàng thức ăn nhanh",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many students meet friends at fast-food restaurants after school.",
+                        "example_vi": "Nhiều học sinh gặp gỡ bạn bè tại các nhà hàng thức ăn nhanh sau giờ học."
+                      },
+                      {
+                        "en": "eating habits",
+                        "vi": "thói quen ăn uống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Busy urban life has changed young people's daily eating habits.",
+                        "example_vi": "Cuộc sống đô thị bận rộn đã thay đổi thói quen ăn uống hằng ngày của giới trẻ."
+                      },
+                      {
+                        "en": "food preferences",
+                        "vi": "sở thích ăn uống",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Social media trends often shape teenagers' food preferences.",
+                        "example_vi": "Xu hướng mạng xã hội thường định hình sở thích ăn uống của thanh thiếu niên."
+                      },
+                      {
+                        "en": "food culture",
+                        "vi": "văn hóa ẩm thực",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional dishes are an essential part of every nation's food culture.",
+                        "example_vi": "Các món ăn truyền thống là một phần thiết yếu trong văn hóa ẩm thực của mỗi quốc gia."
+                      },
+                      {
+                        "en": "local cuisine",
+                        "vi": "ẩm thực địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Tourists love tasting authentic local cuisine when visiting Vietnam.",
+                        "example_vi": "Du khách rất thích nếm thử ẩm thực địa phương chính gốc khi đến Việt Nam."
+                      },
+                      {
+                        "en": "national identity",
+                        "vi": "bản sắc dân tộc",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Famous national dishes strongly reflect a country's national identity.",
+                        "example_vi": "Những món ăn quốc gia nổi tiếng phản ánh mạnh mẽ bản sắc dân tộc của một đất nước."
+                      },
+                      {
+                        "en": "cultural heritage",
+                        "vi": "di sản văn hóa",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Family recipes represent valuable cultural heritage across generations.",
+                        "example_vi": "Các công thức nấu ăn gia đình đại diện cho di sản văn hóa quý giá qua nhiều thế hệ."
+                      },
+                      {
+                        "en": "modern lifestyle",
+                        "vi": "lối sống hiện đại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "A fast-paced modern lifestyle increases demand for quick meals.",
+                        "example_vi": "Lối sống hiện đại nhịp độ nhanh làm tăng nhu cầu đối với bữa ăn nhanh."
+                      },
+                      {
+                        "en": "convenience",
+                        "vi": "sự tiện lợi",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Many office workers choose burgers mainly for their convenience.",
+                        "example_vi": "Nhiều nhân viên văn phòng chọn burger chủ yếu vì sự tiện lợi của nó."
+                      },
+                      {
+                        "en": "food delivery services",
+                        "vi": "dịch vụ giao đồ ăn",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Food delivery services bring hot meals to customers in minutes.",
+                        "example_vi": "Dịch vụ giao đồ ăn mang bữa ăn nóng hổi đến tận tay khách hàng trong vài phút."
+                      },
+                      {
+                        "en": "local ingredients",
+                        "vi": "nguyên liệu địa phương",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Traditional soups rely on fresh herbs and local ingredients.",
+                        "example_vi": "Các món nước truyền thống dựa vào rau thơm tươi và nguyên liệu địa phương."
+                      },
+                      {
+                        "en": "nutritional value",
+                        "vi": "giá trị dinh dưỡng",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Home-cooked dishes usually offer higher nutritional value than fried snacks.",
+                        "example_vi": "Các món ăn tự nấu thường mang lại giá trị dinh dưỡng cao hơn đồ ăn chiên rán."
+                      },
+                      {
+                        "en": "preserve traditional dishes",
+                        "vi": "gìn giữ các món ăn truyền thống",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Families play a vital role in efforts to preserve traditional dishes.",
+                        "example_vi": "Các gia đình đóng vai trò quan trọng trong nỗ lực gìn giữ các món ăn truyền thống."
+                      },
+                      {
+                        "en": "attract young consumers",
+                        "vi": "thu hút người tiêu dùng trẻ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Colorful advertisements help global chains attract young consumers easily.",
+                        "example_vi": "Quảng cáo bắt mắt giúp các chuỗi toàn cầu dễ dàng thu hút người tiêu dùng trẻ."
+                      },
+                      {
+                        "en": "become increasingly popular",
+                        "vi": "ngày càng trở nên phổ biến",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Pizza and fried chicken have become increasingly popular among teenagers.",
+                        "example_vi": "Pizza và gà rán ngày càng trở nên phổ biến trong giới thanh thiếu niên."
+                      },
+                      {
+                        "en": "change eating habits",
+                        "vi": "thay đổi thói quen ăn uống",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Long working hours often force city residents to change eating habits.",
+                        "example_vi": "Giờ làm việc kéo dài thường buộc cư dân thành phố thay đổi thói quen ăn uống."
+                      },
+                      {
+                        "en": "replace traditional foods",
+                        "vi": "thay thế thức ăn truyền thống",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Many citizens worry that global fast food may replace traditional foods.",
+                        "example_vi": "Nhiều người dân lo lắng rằng thức ăn nhanh toàn cầu có thể thay thế thức ăn truyền thống."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>traditional foods continue to play an important role in culture and national identity</em>.</strong> First, traditional foods are closely connected with the history and customs of each country. In addition, people often prepare these dishes during festivals and special occasions. As a result, many families still maintain the habit of cooking and enjoying traditional dishes.\n\n<strong>Another important reason is that <em>traditional foods remain popular because of their flavours and nutritional value</em>.</strong> Specifically, many people love the familiar flavours of traditional dishes from their hometowns. Moreover, these dishes are often made from fresh and local ingredients. Therefore, many traditional dishes provide essential nutrients for the human body and support healthy eating habits.\n\n<strong>A further reason supporting my viewpoint is that <em>foreign fast food cannot completely replace traditional foods because the two types of food serve different needs</em>.</strong> For example, people can eat fast food when they are busy at work, yet still enjoy traditional dishes at home. Furthermore, families always choose traditional dishes during festivals and family meals. Consequently, these two types of food can easily coexist in modern eating habits.\n\nIn conclusion, I strongly disagree with the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is clear that traditional cuisine will always hold a special place in people's daily lives.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>các món ăn truyền thống vẫn giữ vai trò quan trọng trong văn hóa và bản sắc dân tộc</em>.</strong> Trước hết, các món ăn truyền thống gắn liền mật thiết với lịch sử và phong tục của mỗi quốc gia. Ngoài ra, mọi người thường chuẩn bị những món ăn này trong các dịp lễ hội và sự kiện đặc biệt. Kết quả là nhiều gia đình vẫn duy trì thói quen nấu và thưởng thức các món ăn truyền thống.\n\n<strong>Một lý do quan trọng khác là <em>các món ăn truyền thống vẫn được nhiều người yêu thích vì hương vị và giá trị dinh dưỡng</em>.</strong> Cụ thể, nhiều người yêu thích hương vị quen thuộc của các món ăn truyền thống quê hương. Hơn nữa, những món ăn này thường được chế biến từ nguyên liệu tươi và địa phương. Vì vậy, nhiều món ăn truyền thống cung cấp chất dinh dưỡng thiết yếu cho cơ thể và hỗ trợ thói quen ăn uống lành mạnh.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>thức ăn nhanh nước ngoài không thể thay thế hoàn toàn các món ăn truyền thống vì hai loại thực phẩm phục vụ những nhu cầu khác nhau</em>.</strong> Chẳng hạn, mọi người có thể ăn thức ăn nhanh khi bận rộn ở chỗ làm nhưng vẫn thưởng thức món truyền thống tại nhà. Bên cạnh đó, các gia đình luôn chọn món ăn truyền thống trong các dịp lễ và bữa cơm gia đình. Do đó, hai loại thực phẩm này có thể dễ dàng cùng tồn tại trong thói quen ăn uống hiện đại.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, rõ ràng là ẩm thực truyền thống sẽ luôn giữ một vị trí đặc biệt trong đời sống hằng ngày của con người.",
+              "sample_b2": "Nowadays, the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong> has generated considerable debate in a globalized world. From my perspective, I strongly disagree with this viewpoint because traditional cuisine remains deeply rooted in national identity, prized for its flavours and nutrition, and able to coexist alongside foreign fast food. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>traditional foods continue to play an important role in culture and national identity</em>.</strong> Local dishes reflect a country's unique history, lifestyle, and cultural identity across generations. They consistently appear at major festivals, public holidays, and warm family gatherings throughout the year. Moreover, many treasured traditional recipes are carefully passed down from one generation to another. Therefore, people still have strong emotional and cultural reasons to maintain and preserve foods linked with their national culture.\n\n<strong>Secondly, <em>traditional foods remain popular because of their flavours and nutritional value</em>.</strong> Traditional dishes often offer distinctive regional flavours and time-tested cooking methods. Many meals are prepared daily with fresh vegetables, meat, fish, and seasonal local ingredients. In addition, traditional dinners frequently contain a balanced combination of food groups and therefore provide various essential nutrients. These appealing qualities encourage health-conscious consumers to keep choosing traditional dishes rather than switching completely to fast food.\n\n<strong>Finally, <em>foreign fast food cannot completely replace traditional foods because the two types of food serve different needs</em>.</strong> Fast food primarily meets people's need for speed and convenience, whereas traditional dishes offer lasting cultural value and a comforting sense of familiarity. Consequently, consumers may choose fast food on busy workdays while still enjoying traditional meals on weekends and special occasions. Families also continue to maintain traditional home-cooked meals even when they are frequently exposed to international fast-food brands. Thus, the popularity of fast food does not necessarily mean that traditional dishes are disappearing.\n\nIn conclusion, I strongly disagree with the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong>. Deep cultural heritage, superior nutritional balance, and distinct everyday purposes ensure that local cuisine remains vital. Therefore, foreign fast food and traditional foods will continue to coexist harmoniously in modern food culture.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong> đã tạo ra nhiều tranh luận đáng chú ý trong một thế giới toàn cầu hóa. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với góc nhìn này vì ẩm thực truyền thống vẫn bám rễ sâu sắc trong bản sắc dân tộc, được trân trọng nhờ hương vị và dinh dưỡng, đồng thời có thể cùng tồn tại bên cạnh thức ăn nhanh nước ngoài. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>các món ăn truyền thống vẫn giữ vai trò quan trọng trong văn hóa và bản sắc dân tộc</em>.</strong> Món ăn địa phương phản ánh lịch sử, lối sống và bản sắc văn hóa độc đáo của một quốc gia qua nhiều thế hệ. Chúng luôn hiện diện trong các lễ hội lớn, ngày nghỉ lễ và những buổi sum họp gia đình ấm cúng quanh năm. Hơn nữa, nhiều công thức nấu ăn truyền thống quý giá được truyền lại cẩn thận từ thế hệ này sang thế hệ khác. Vì vậy, người dân vẫn có những lý do mạnh mẽ về cảm xúc và văn hóa để duy trì và gìn giữ các món ăn gắn liền với văn hóa dân tộc.\n\n<strong>Thứ hai, <em>các món ăn truyền thống vẫn được nhiều người yêu thích vì hương vị và giá trị dinh dưỡng</em>.</strong> Các món ăn truyền thống thường mang hương vị đặc trưng từng vùng miền và phương pháp nấu ăn được kiểm chứng qua thời gian. Nhiều bữa ăn được chế biến hằng ngày từ rau củ tươi, thịt, cá và nguyên liệu địa phương theo mùa. Ngoài ra, bữa tối truyền thống thường có sự kết hợp cân bằng giữa các nhóm thực phẩm nên cung cấp nhiều chất dinh dưỡng thiết yếu. Những đặc điểm hấp dẫn này khuyến khích người tiêu dùng quan tâm sức khỏe tiếp tục lựa chọn món truyền thống thay vì chuyển hẳn sang thức ăn nhanh.\n\n<strong>Cuối cùng, <em>thức ăn nhanh nước ngoài không thể thay thế hoàn toàn các món ăn truyền thống vì hai loại thực phẩm phục vụ những nhu cầu khác nhau</em>.</strong> Thức ăn nhanh chủ yếu đáp ứng nhu cầu về tốc độ và sự tiện lợi, trong khi món truyền thống mang lại giá trị văn hóa lâu dài và cảm giác thân thuộc ấm áp. Do đó, người tiêu dùng có thể chọn thức ăn nhanh vào những ngày làm việc bận rộn nhưng vẫn thưởng thức món truyền thống vào cuối tuần và các dịp đặc biệt. Các gia đình cũng tiếp tục duy trì bữa cơm truyền thống tự nấu ngay cả khi thường xuyên tiếp xúc với các thương hiệu thức ăn nhanh quốc tế. Vì vậy, sự phổ biến của thức ăn nhanh không nhất thiết đồng nghĩa với việc món ăn truyền thống đang biến mất.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong>. Di sản văn hóa sâu sắc, sự cân bằng dinh dưỡng vượt trội và mục đích sử dụng khác nhau bảo đảm rằng ẩm thực địa phương vẫn giữ vai trò thiết yếu. Vì vậy, thức ăn nhanh nước ngoài và món ăn truyền thống sẽ tiếp tục cùng tồn tại hài hòa trong văn hóa ẩm thực hiện đại.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Thức ăn nhanh quốc tế và sức sống bền bỉ của ẩm thực truyền thống Việt Nam",
+                    "summary": "Phân tích sự mở rộng của các chuỗi thức ăn nhanh nước ngoài tại đô thị lớn, đồng thời lý giải vì sao món ăn truyền thống vẫn giữ vị trí quan trọng trong bữa cơm gia đình và lễ hội.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Tuổi Trẻ",
+                    "title": "Xu hướng ăn uống của giới trẻ: Giữa sự tiện lợi và giá trị văn hóa ẩm thực",
+                    "summary": "Đánh giá tác động của dịch vụ giao đồ ăn trực tuyến và quảng cáo mạng xã hội đối với thói quen chọn món của giới trẻ cùng khả năng song hành của hai dòng ẩm thực.",
+                    "url": "https://tuoitre.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "BBC Future",
+                    "title": "How Global Fast Food Chains Are Changing Local Eating Habits",
+                    "summary": "Explores why busy urban lifestyles and online delivery apps increase fast-food consumption while examining how local cuisines continue to thrive.",
+                    "url": "https://www.bbc.com/future"
+                  },
+                  {
+                    "source": "National Geographic",
+                    "title": "Traditional Food Culture, Local Ingredients, and National Identity",
+                    "summary": "Highlights how traditional recipes passed down across generations preserve cultural heritage and balanced nutrition in a globalized world.",
+                    "url": "https://www.nationalgeographic.com/culture/"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: NGƯỜI TRẺ NGÀY CÀNG THÍCH THỨC ĂN NHANH NƯỚC NGOÀI HƠN MÓN TRUYỀN THỐNG",
+                "point_vi": "Người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống.",
+                "point_en": "Young people increasingly prefer foreign fast food to traditional dishes.",
+                "point_collocations": [
+                  {
+                    "en": "young people",
+                    "vi": "người trẻ"
+                  },
+                  {
+                    "en": "foreign fast food",
+                    "vi": "thức ăn nhanh nước ngoài"
+                  }
+                ],
+                "evidence_vi": "Nhiều món ăn nhanh như hamburger, pizza và gà rán rất phổ biến với giới trẻ. Những món ăn này thường có hương vị hấp dẫn và cách trình bày bắt mắt. Vì vậy, một số người trẻ chọn thức ăn nhanh thay vì các món ăn truyền thống.",
+                "evidence_en": "Many fast foods, such as hamburgers, pizza and fried chicken, are very popular among young people. These foods often have attractive flavours and appealing appearances. As a result, some young people choose fast food instead of traditional dishes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign fast food",
+                      "vi": "thức ăn nhanh nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "attractive flavours",
+                      "vi": "hương vị hấp dẫn"
+                    },
+                    {
+                      "en": "appealing appearance",
+                      "vi": "vẻ ngoài bắt mắt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional dishes",
+                      "vi": "các món ăn truyền thống"
+                    },
+                    {
+                      "en": "food choices",
+                      "vi": "lựa chọn thực phẩm"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: THỨC ĂN NHANH NƯỚC NGOÀI TIỆN LỢI HƠN CÁC MÓN ĂN TRUYỀN THỐNG",
+                "point_vi": "Thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống.",
+                "point_en": "Foreign fast food is more convenient than traditional food.",
+                "point_collocations": [
+                  {
+                    "en": "convenient",
+                    "vi": "tiện lợi"
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian"
+                  }
+                ],
+                "evidence_vi": "Mọi người có thể mua thức ăn nhanh tại các cửa hàng hoặc đặt hàng trực tuyến. Những món ăn này thường được phục vụ nhanh chóng. Chúng phù hợp với những người có lịch trình bận rộn và ít thời gian nấu ăn.",
+                "evidence_en": "People can buy fast food at restaurants or order it online. These foods are often served quickly. They are suitable for people with busy schedules and little time to cook.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "order food online",
+                      "vi": "đặt thức ăn trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "serve food quickly",
+                      "vi": "phục vụ thức ăn nhanh chóng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "busy schedules",
+                      "vi": "lịch trình bận rộn"
+                    },
+                    {
+                      "en": "little time to cook",
+                      "vi": "ít thời gian nấu ăn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: SỰ PHÁT TRIỂN CỦA CHUỖI THỨC ĂN NHANH LÀM GIẢM ĐỘ PHỔ BIẾN CỦA MÓN TRUYỀN THỐNG",
+                "point_vi": "Sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống.",
+                "point_en": "The growth of foreign fast-food chains reduces the popularity of traditional dishes.",
+                "point_collocations": [
+                  {
+                    "en": "restaurant chains",
+                    "vi": "chuỗi nhà hàng"
+                  },
+                  {
+                    "en": "lose popularity",
+                    "vi": "mất đi sự phổ biến"
+                  }
+                ],
+                "evidence_vi": "Các thương hiệu thức ăn nhanh nước ngoài ngày càng xuất hiện ở nhiều thành phố. Nhiều người thường chọn những nhà hàng này khi đi ăn cùng bạn bè. Vì vậy, các quán ăn truyền thống có thể mất đi một số khách hàng.",
+                "evidence_en": "Foreign fast-food brands are appearing in more cities. Many people often choose these restaurants when eating out with friends. As a result, traditional restaurants may lose some customers.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "foreign fast-food brands",
+                      "vi": "thương hiệu thức ăn nhanh nước ngoài"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "restaurant chains",
+                      "vi": "chuỗi nhà hàng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "traditional restaurants",
+                      "vi": "nhà hàng truyền thống"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: NGƯỜI TRẺ NGÀY CÀNG THÍCH THỨC ĂN NHANH NƯỚC NGOÀI HƠN MÓN TRUYỀN THỐNG",
+                "point_vi": "Người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống.",
+                "point_en": "Young people increasingly prefer foreign fast food to traditional dishes.",
+                "point_collocations": [
+                  {
+                    "en": "eating preferences",
+                    "vi": "sở thích ăn uống"
+                  },
+                  {
+                    "en": "reduce one's interest in",
+                    "vi": "làm giảm sự quan tâm đến"
+                  }
+                ],
+                "evidence_vi": "Các thương hiệu thức ăn nhanh quốc tế thường thu hút giới trẻ bằng thực đơn đa dạng và những sản phẩm mới. Quảng cáo trên mạng xã hội khiến những món ăn nước ngoài trở nên hấp dẫn và quen thuộc hơn với giới trẻ. Một số người trẻ xem việc thưởng thức thức ăn nhanh nước ngoài là một xu hướng hiện đại và thú vị. Sự thay đổi trong sở thích ăn uống có thể làm giảm mức độ quan tâm của họ đối với các món ăn truyền thống.",
+                "evidence_en": "International fast-food brands often attract young people with diverse menus and new products. Advertising on social media makes foreign foods more attractive and familiar to young people. Some young people see eating foreign fast food as a modern and exciting trend. Changes in eating preferences may reduce their interest in traditional dishes.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "international fast-food brands",
+                      "vi": "các thương hiệu thức ăn nhanh quốc tế"
+                    },
+                    {
+                      "en": "diverse menus",
+                      "vi": "thực đơn đa dạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "social media advertising",
+                      "vi": "quảng cáo trên mạng xã hội"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "modern trend",
+                      "vi": "xu hướng hiện đại"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "eating preferences",
+                      "vi": "sở thích ăn uống"
+                    },
+                    {
+                      "en": "reduce one's interest in",
+                      "vi": "làm giảm sự quan tâm đến"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: THỨC ĂN NHANH NƯỚC NGOÀI TIỆN LỢI HƠN CÁC MÓN ĂN TRUYỀN THỐNG",
+                "point_vi": "Thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống.",
+                "point_en": "Foreign fast food is more convenient than traditional food.",
+                "point_collocations": [
+                  {
+                    "en": "international fast-food chains",
+                    "vi": "các chuỗi thức ăn nhanh quốc tế"
+                  },
+                  {
+                    "en": "meal preparation",
+                    "vi": "việc chuẩn bị bữa ăn"
+                  }
+                ],
+                "evidence_vi": "Các chuỗi thức ăn nhanh quốc tế thường có nhiều chi nhánh tại trung tâm thành phố và khu vực đông dân cư. Dịch vụ giao đồ ăn trực tuyến giúp khách hàng dễ dàng mua thức ăn mà không cần tự nấu nướng. Thức ăn nhanh giúp tiết kiệm thời gian chuẩn bị bữa ăn, đặc biệt đối với người đi làm và sinh viên. Sự tiện lợi này có thể khiến mọi người lựa chọn thức ăn nhanh thường xuyên hơn thay vì chuẩn bị các món ăn truyền thống tại nhà.",
+                "evidence_en": "International fast-food chains often have many branches in city centres and densely populated areas. Online food delivery services allow customers to get meals easily without cooking for themselves. Fast food saves meal preparation time, especially for workers and students. This convenience may encourage people to choose fast food more frequently instead of preparing traditional meals at home.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "branches",
+                      "vi": "chi nhánh"
+                    },
+                    {
+                      "en": "densely populated areas",
+                      "vi": "khu vực đông dân cư"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "food delivery services",
+                      "vi": "dịch vụ giao đồ ăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "meal preparation",
+                      "vi": "việc chuẩn bị bữa ăn"
+                    },
+                    {
+                      "en": "save time",
+                      "vi": "tiết kiệm thời gian"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "choose something frequently",
+                      "vi": "lựa chọn thứ gì đó thường xuyên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: SỰ PHÁT TRIỂN CỦA CHUỖI THỨC ĂN NHANH LÀM GIẢM ĐỘ PHỔ BIẾN CỦA MÓN TRUYỀN THỐNG",
+                "point_vi": "Sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống.",
+                "point_en": "The growth of foreign fast-food chains reduces the popularity of traditional dishes.",
+                "point_collocations": [
+                  {
+                    "en": "growing presence",
+                    "vi": "sự hiện diện ngày càng tăng"
+                  },
+                  {
+                    "en": "brand recognition",
+                    "vi": "mức độ nhận diện thương hiệu"
+                  }
+                ],
+                "evidence_vi": "Các thương hiệu quốc tế thường có nguồn vốn lớn để mở rộng hệ thống cửa hàng và quảng bá sản phẩm. Sự xuất hiện ngày càng nhiều của những chuỗi nhà hàng này làm tăng khả năng tiếp cận thức ăn nhanh của người tiêu dùng. Các nhà hàng truyền thống có thể gặp khó khăn khi cạnh tranh về quảng cáo, dịch vụ và mức độ nhận diện thương hiệu. Nếu người tiêu dùng ít lựa chọn món ăn địa phương hơn, một số món ăn truyền thống có thể dần mất đi sự phổ biến.",
+                "evidence_en": "International brands often have large financial resources to expand their restaurant networks and promote their products. The growing presence of these restaurant chains increases consumers' access to fast food. Traditional restaurants may struggle to compete in terms of advertising, services and brand recognition. If consumers choose local dishes less often, some traditional foods may gradually lose their popularity.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "financial resources",
+                      "vi": "nguồn lực tài chính"
+                    },
+                    {
+                      "en": "expand a business",
+                      "vi": "mở rộng hoạt động kinh doanh"
+                    },
+                    {
+                      "en": "promote products",
+                      "vi": "quảng bá sản phẩm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "growing presence",
+                      "vi": "sự hiện diện ngày càng tăng"
+                    },
+                    {
+                      "en": "consumer access",
+                      "vi": "khả năng tiếp cận của người tiêu dùng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "compete with",
+                      "vi": "cạnh tranh với"
+                    },
+                    {
+                      "en": "brand recognition",
+                      "vi": "mức độ nhận diện thương hiệu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "local dishes",
+                      "vi": "các món ăn địa phương"
+                    },
+                    {
+                      "en": "lose popularity",
+                      "vi": "mất đi sự phổ biến"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "young people",
+              "vi": "người trẻ",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "foreign fast food",
+              "vi": "thức ăn nhanh nước ngoài",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional dishes",
+              "vi": "các món ăn truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "attractive flavours",
+              "vi": "hương vị hấp dẫn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "appealing appearance",
+              "vi": "vẻ ngoài bắt mắt",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "diverse menus",
+              "vi": "thực đơn đa dạng",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "convenient",
+              "vi": "tiện lợi",
+              "type": "Tính từ",
+              "level": "B1"
+            },
+            {
+              "en": "order food online",
+              "vi": "đặt thức ăn trực tuyến",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "food delivery services",
+              "vi": "dịch vụ giao đồ ăn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "serve food quickly",
+              "vi": "phục vụ thức ăn nhanh chóng",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "busy schedules",
+              "vi": "lịch trình bận rộn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "little time to cook",
+              "vi": "ít thời gian nấu ăn",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "foreign fast-food brands",
+              "vi": "thương hiệu thức ăn nhanh nước ngoài",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "restaurant chains",
+              "vi": "chuỗi nhà hàng",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "traditional restaurants",
+              "vi": "nhà hàng truyền thống",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "expand a business",
+              "vi": "mở rộng hoạt động kinh doanh",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "financial resources",
+              "vi": "nguồn lực tài chính",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "promote products",
+              "vi": "quảng bá sản phẩm",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "flavour",
+                "ipa": "/ˈfleɪvər/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "hương vị",
+                "example_en": "Fried chicken and pizza have rich flavours popular with teenagers.",
+                "example_vi": "Gà rán và pizza có hương vị đậm đà được thanh thiếu niên ưa chuộng.",
+                "word_family": [
+                  {
+                    "word": "flavourful",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "appealing",
+                "ipa": "/əˈpiːlɪŋ/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "hấp dẫn, bắt mắt",
+                "example_en": "Fast-food restaurants design colourful menus with appealing photos.",
+                "example_vi": "Các nhà hàng thức ăn nhanh thiết kế thực đơn đầy màu sắc với hình ảnh bắt mắt.",
+                "word_family": [
+                  {
+                    "word": "appeal",
+                    "pos": "n / v"
+                  }
+                ]
+              },
+              {
+                "word": "diverse",
+                "ipa": "/daɪˈvɜːrs/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đa dạng",
+                "example_en": "Global brands attract customers with diverse menus and seasonal items.",
+                "example_vi": "Các thương hiệu toàn cầu thu hút khách hàng bằng thực đơn đa dạng và món theo mùa.",
+                "word_family": [
+                  {
+                    "word": "diversity",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "brand",
+                "ipa": "/brænd/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thương hiệu",
+                "example_en": "International fast-food brands spend heavily on online promotions.",
+                "example_vi": "Các thương hiệu thức ăn nhanh quốc tế chi mạnh cho quảng bá trực tuyến.",
+                "word_family": [
+                  {
+                    "word": "branding",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "trend",
+                "ipa": "/trend/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "xu hướng",
+                "example_en": "Trying new foreign snacks has become a modern trend among students.",
+                "example_vi": "Thử các món ăn vặt nước ngoài mới đã trở thành xu hướng hiện đại của sinh viên.",
+                "word_family": [
+                  {
+                    "word": "trendy",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "preference",
+                "ipa": "/ˈprefrəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sở thích, sự ưu tiên",
+                "example_en": "Shifting eating preferences can reduce interest in local meals.",
+                "example_vi": "Sở thích ăn uống thay đổi có thể làm giảm sự quan tâm đến các bữa ăn địa phương.",
+                "word_family": [
+                  {
+                    "word": "prefer",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "branch",
+                "ipa": "/brɑːntʃ/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "chi nhánh",
+                "example_en": "A popular burger chain opened three new branches downtown.",
+                "example_vi": "Một chuỗi burger nổi tiếng đã mở thêm ba chi nhánh mới ở trung tâm thành phố.",
+                "word_family": []
+              },
+              {
+                "word": "populated",
+                "ipa": "/ˈpɒpjuleɪtɪd/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "đông dân cư",
+                "example_en": "Fast-food outlets target densely populated urban districts.",
+                "example_vi": "Các cửa hàng thức ăn nhanh nhắm tới những quận đô thị đông dân cư.",
+                "word_family": [
+                  {
+                    "word": "population",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "delivery",
+                "ipa": "/dɪˈlɪvəri/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "dịch vụ giao hàng",
+                "example_en": "Online food delivery lets busy workers get lunch in twenty minutes.",
+                "example_vi": "Giao đồ ăn trực tuyến giúp người đi làm bận rộn có bữa trưa trong hai mươi phút.",
+                "word_family": [
+                  {
+                    "word": "deliver",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "preparation",
+                "ipa": "/ˌprepəˈreɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự chuẩn bị",
+                "example_en": "Buying quick meals saves hours of daily meal preparation.",
+                "example_vi": "Mua các bữa ăn nhanh giúp tiết kiệm nhiều giờ chuẩn bị bữa ăn hằng ngày.",
+                "word_family": [
+                  {
+                    "word": "prepare",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "frequently",
+                "ipa": "/ˈfriːkwəntli/",
+                "pos": "adv",
+                "level": "B1",
+                "vi": "thường xuyên",
+                "example_en": "Students choose fast food frequently during busy exam weeks.",
+                "example_vi": "Sinh viên lựa chọn thức ăn nhanh thường xuyên trong các tuần thi bận rộn.",
+                "word_family": [
+                  {
+                    "word": "frequent",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "frequency",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "expand",
+                "ipa": "/ɪkˈspænd/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "mở rộng",
+                "example_en": "Large companies have enough capital to expand across the country.",
+                "example_vi": "Các công ty lớn có đủ nguồn vốn để mở rộng trên khắp cả nước.",
+                "word_family": [
+                  {
+                    "word": "expansion",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "promote",
+                "ipa": "/prəˈməʊt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "quảng bá, thúc đẩy",
+                "example_en": "Global chains use social media to promote new combo meals.",
+                "example_vi": "Các chuỗi toàn cầu dùng mạng xã hội để quảng bá các suất ăn mới.",
+                "word_family": [
+                  {
+                    "word": "promotion",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "presence",
+                "ipa": "/ˈprezns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự hiện diện",
+                "example_en": "The growing presence of foreign chains changes city food streets.",
+                "example_vi": "Sự hiện diện ngày càng tăng của các chuỗi nước ngoài làm thay đổi phố ẩm thực đô thị.",
+                "word_family": [
+                  {
+                    "word": "present",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "compete",
+                "ipa": "/kəmˈpiːt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "cạnh tranh",
+                "example_en": "Small family eateries struggle to compete with multinational chains.",
+                "example_vi": "Các quán ăn gia đình nhỏ gặp khó khăn khi cạnh tranh với các chuỗi đa quốc gia.",
+                "word_family": [
+                  {
+                    "word": "competition",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "competitive",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "recognition",
+                "ipa": "/ˌrekəɡˈnɪʃn/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự nhận diện, công nhận",
+                "example_en": "Strong brand recognition draws young customers into global cafes.",
+                "example_vi": "Mức độ nhận diện thương hiệu cao thu hút khách hàng trẻ vào các cửa hàng toàn cầu.",
+                "word_family": [
+                  {
+                    "word": "recognize",
+                    "pos": "v"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_reason_1",
+                "badge": "LÝ DO ĐỒNG Ý 01",
+                "theme": "Người trẻ ưa chuộng thức ăn nhanh nước ngoài hơn",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "young people",
+                    "vi": "người trẻ",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Hamburgers and fried chicken are very popular among young people.",
+                    "example_vi": "Hamburger và gà rán rất phổ biến với người trẻ."
+                  },
+                  {
+                    "en": "foreign fast food",
+                    "vi": "thức ăn nhanh nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many teenagers enjoy eating foreign fast food at weekends.",
+                    "example_vi": "Nhiều thanh thiếu niên thích ăn thức ăn nhanh nước ngoài vào cuối tuần."
+                  },
+                  {
+                    "en": "traditional dishes",
+                    "vi": "các món ăn truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some young consumers eat traditional dishes less often than before.",
+                    "example_vi": "Một số người tiêu dùng trẻ ăn các món ăn truyền thống ít thường xuyên hơn trước."
+                  },
+                  {
+                    "en": "attractive flavours",
+                    "vi": "hương vị hấp dẫn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Foreign snacks often have attractive flavours tailored to youth tastes.",
+                    "example_vi": "Đồ ăn nhanh nước ngoài thường có hương vị hấp dẫn phù hợp khẩu vị giới trẻ."
+                  },
+                  {
+                    "en": "appealing appearance",
+                    "vi": "vẻ ngoài bắt mắt",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fast-food packaging and presentation create an appealing appearance.",
+                    "example_vi": "Bao bì và cách trình bày thức ăn nhanh tạo nên vẻ ngoài bắt mắt."
+                  },
+                  {
+                    "en": "diverse menus",
+                    "vi": "thực đơn đa dạng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Global restaurants attract young buyers with diverse menus.",
+                    "example_vi": "Các nhà hàng toàn cầu thu hút người mua trẻ bằng thực đơn đa dạng."
+                  },
+                  {
+                    "en": "international fast-food brands",
+                    "vi": "các thương hiệu thức ăn nhanh quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "International fast-food brands launch new dishes every season.",
+                    "example_vi": "Các thương hiệu thức ăn nhanh quốc tế tung ra món mới mỗi mùa."
+                  },
+                  {
+                    "en": "social media advertising",
+                    "vi": "quảng cáo trên mạng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Social media advertising makes foreign meals feel familiar and exciting.",
+                    "example_vi": "Quảng cáo trên mạng xã hội khiến các món ăn nước ngoài trở nên quen thuộc và thú vị."
+                  },
+                  {
+                    "en": "modern trend",
+                    "vi": "xu hướng hiện đại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many students view foreign fast food as a modern trend.",
+                    "example_vi": "Nhiều sinh viên xem thức ăn nhanh nước ngoài là một xu hướng hiện đại."
+                  },
+                  {
+                    "en": "eating preferences",
+                    "vi": "sở thích ăn uống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Changing eating preferences affect how often families cook local food.",
+                    "example_vi": "Sở thích ăn uống thay đổi ảnh hưởng đến tần suất các gia đình nấu món địa phương."
+                  },
+                  {
+                    "en": "reduce one's interest in",
+                    "vi": "làm giảm sự quan tâm đến",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "New foreign flavours may reduce young people's interest in traditional food.",
+                    "example_vi": "Hương vị nước ngoài mới có thể làm giảm sự quan tâm của người trẻ đến món truyền thống."
+                  },
+                  {
+                    "en": "food choices",
+                    "vi": "lựa chọn thực phẩm",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online advertisements strongly influence teenagers' daily food choices.",
+                    "example_vi": "Quảng cáo trực tuyến tác động mạnh đến lựa chọn thực phẩm hằng ngày của thanh thiếu niên."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_2",
+                "badge": "LÝ DO ĐỒNG Ý 02",
+                "theme": "Thức ăn nhanh nước ngoài tiện lợi hơn món truyền thống",
+                "color": "purple",
+                "cards": [
+                  {
+                    "en": "convenient",
+                    "vi": "tiện lợi",
+                    "type": "Tính từ",
+                    "level": "B1",
+                    "example_en": "Foreign fast food is far more convenient for busy city workers.",
+                    "example_vi": "Thức ăn nhanh nước ngoài tiện lợi hơn nhiều đối với người đi làm bận rộn ở thành phố."
+                  },
+                  {
+                    "en": "order food online",
+                    "vi": "đặt thức ăn trực tuyến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Customers can order food online with just a few phone taps.",
+                    "example_vi": "Khách hàng có thể đặt thức ăn trực tuyến chỉ với vài thao tác trên điện thoại."
+                  },
+                  {
+                    "en": "food delivery services",
+                    "vi": "dịch vụ giao đồ ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Fast food delivery services save people from going out in heavy traffic.",
+                    "example_vi": "Dịch vụ giao đồ ăn giúp mọi người không phải ra ngoài khi giao thông đông đúc."
+                  },
+                  {
+                    "en": "serve food quickly",
+                    "vi": "phục vụ thức ăn nhanh chóng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "International outlets serve food quickly during short lunch breaks.",
+                    "example_vi": "Các cửa hàng quốc tế phục vụ thức ăn nhanh chóng trong giờ nghỉ trưa ngắn ngủi."
+                  },
+                  {
+                    "en": "busy schedules",
+                    "vi": "lịch trình bận rộn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Quick meals fit people with busy schedules and long commutes.",
+                    "example_vi": "Bữa ăn nhanh phù hợp với người có lịch trình bận rộn và thời gian đi lại dài."
+                  },
+                  {
+                    "en": "little time to cook",
+                    "vi": "ít thời gian nấu ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many office workers have little time to cook complex traditional dishes.",
+                    "example_vi": "Nhiều nhân viên văn phòng có ít thời gian nấu các món ăn truyền thống cầu kỳ."
+                  },
+                  {
+                    "en": "international fast-food chains",
+                    "vi": "các chuỗi thức ăn nhanh quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "International fast-food chains operate across almost every big city.",
+                    "example_vi": "Các chuỗi thức ăn nhanh quốc tế hoạt động ở hầu hết mọi thành phố lớn."
+                  },
+                  {
+                    "en": "branches",
+                    "vi": "chi nhánh",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Popular chains open many branches near schools and office buildings.",
+                    "example_vi": "Các chuỗi nổi tiếng mở nhiều chi nhánh gần trường học và tòa nhà văn phòng."
+                  },
+                  {
+                    "en": "densely populated areas",
+                    "vi": "khu vực đông dân cư",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Fast-food outlets cluster in densely populated areas for easy access.",
+                    "example_vi": "Các cửa hàng thức ăn nhanh tập trung ở khu vực đông dân cư để dễ tiếp cận."
+                  },
+                  {
+                    "en": "meal preparation",
+                    "vi": "việc chuẩn bị bữa ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Ordering fast food cuts down daily meal preparation time.",
+                    "example_vi": "Đặt thức ăn nhanh cắt giảm thời gian chuẩn bị bữa ăn hằng ngày."
+                  },
+                  {
+                    "en": "save time",
+                    "vi": "tiết kiệm thời gian",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Ready-made meals help university students save time before exams.",
+                    "example_vi": "Các bữa ăn làm sẵn giúp sinh viên đại học tiết kiệm thời gian trước kỳ thi."
+                  },
+                  {
+                    "en": "choose something frequently",
+                    "vi": "lựa chọn thứ gì đó thường xuyên",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Convenience encourages workers to choose fast food frequently.",
+                    "example_vi": "Sự tiện lợi khuyến khích người đi làm lựa chọn thức ăn nhanh thường xuyên."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_3",
+                "badge": "LÝ DO ĐỒNG Ý 03",
+                "theme": "Sự phát triển của chuỗi thức ăn nhanh làm giảm độ phổ biến món truyền thống",
+                "color": "teal",
+                "cards": [
+                  {
+                    "en": "foreign fast-food brands",
+                    "vi": "thương hiệu thức ăn nhanh nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Foreign fast-food brands are expanding quickly into smaller cities.",
+                    "example_vi": "Các thương hiệu thức ăn nhanh nước ngoài đang mở rộng nhanh chóng sang các thành phố nhỏ hơn."
+                  },
+                  {
+                    "en": "restaurant chains",
+                    "vi": "chuỗi nhà hàng",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Modern restaurant chains attract young crowds with bright interiors.",
+                    "example_vi": "Các chuỗi nhà hàng hiện đại thu hút đám đông giới trẻ nhờ không gian sáng sủa."
+                  },
+                  {
+                    "en": "traditional restaurants",
+                    "vi": "nhà hàng truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Some traditional restaurants lose customers to global burger shops.",
+                    "example_vi": "Một số nhà hàng truyền thống mất khách hàng vào tay các tiệm burger toàn cầu."
+                  },
+                  {
+                    "en": "expand a business",
+                    "vi": "mở rộng hoạt động kinh doanh",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Large investment allows global chains to expand a business rapidly.",
+                    "example_vi": "Nguồn vốn lớn cho phép các chuỗi toàn cầu mở rộng hoạt động kinh doanh nhanh chóng."
+                  },
+                  {
+                    "en": "financial resources",
+                    "vi": "nguồn lực tài chính",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Multinational brands possess huge financial resources for marketing.",
+                    "example_vi": "Các thương hiệu đa quốc gia sở hữu nguồn lực tài chính lớn cho tiếp thị."
+                  },
+                  {
+                    "en": "promote products",
+                    "vi": "quảng bá sản phẩm",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Chains hire famous influencers to promote products online.",
+                    "example_vi": "Các chuỗi thuê người có sức ảnh hưởng nổi tiếng để quảng bá sản phẩm trực tuyến."
+                  },
+                  {
+                    "en": "growing presence",
+                    "vi": "sự hiện diện ngày càng tăng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "The growing presence of global outlets increases daily fast-food sales.",
+                    "example_vi": "Sự hiện diện ngày càng tăng của cửa hàng toàn cầu làm tăng doanh số thức ăn nhanh hằng ngày."
+                  },
+                  {
+                    "en": "consumer access",
+                    "vi": "khả năng tiếp cận của người tiêu dùng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "More city branches boost consumer access to foreign fast food.",
+                    "example_vi": "Nhiều chi nhánh trong thành phố gia tăng khả năng tiếp cận thức ăn nhanh của người tiêu dùng."
+                  },
+                  {
+                    "en": "compete with",
+                    "vi": "cạnh tranh với",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Local family eateries find it hard to compete with international chains.",
+                    "example_vi": "Các quán ăn gia đình địa phương thấy khó cạnh tranh với các chuỗi quốc tế."
+                  },
+                  {
+                    "en": "brand recognition",
+                    "vi": "mức độ nhận diện thương hiệu",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "High brand recognition gives foreign franchises a major edge.",
+                    "example_vi": "Mức độ nhận diện thương hiệu cao mang lại lợi thế lớn cho các chuỗi nhượng quyền nước ngoài."
+                  },
+                  {
+                    "en": "local dishes",
+                    "vi": "các món ăn địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "If youth choose local dishes less often, small shops may close.",
+                    "example_vi": "Nếu giới trẻ chọn các món ăn địa phương ít hơn, các quán nhỏ có thể phải đóng cửa."
+                  },
+                  {
+                    "en": "lose popularity",
+                    "vi": "mất đi sự phổ biến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Time-consuming traditional snacks can gradually lose popularity.",
+                    "example_vi": "Các món ăn truyền thống tốn công chế biến có thể dần mất đi sự phổ biến."
+                  }
+                ]
+              },
+              {
+                "id": "general_fastfood_traditional",
+                "badge": "TỪ VỰNG CHUNG",
+                "theme": "Từ vựng chung cho chủ đề Traditional Food & Foreign Fast Food",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "traditional food",
+                    "vi": "thức ăn truyền thống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Traditional food remains central to family dinners across Asia.",
+                    "example_vi": "Thức ăn truyền thống vẫn là trung tâm của các bữa tối gia đình khắp châu Á."
+                  },
+                  {
+                    "en": "foreign fast food",
+                    "vi": "thức ăn nhanh nước ngoài",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Foreign fast food has spread rapidly in major cities.",
+                    "example_vi": "Thức ăn nhanh nước ngoài đã lan rộng nhanh chóng tại các thành phố lớn."
+                  },
+                  {
+                    "en": "international food chains",
+                    "vi": "các chuỗi thức ăn quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "International food chains open new branches in shopping malls every year.",
+                    "example_vi": "Các chuỗi thức ăn quốc tế mở thêm chi nhánh mới trong trung tâm thương mại mỗi năm."
+                  },
+                  {
+                    "en": "fast-food restaurants",
+                    "vi": "nhà hàng thức ăn nhanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many students meet friends at fast-food restaurants after school.",
+                    "example_vi": "Nhiều học sinh gặp gỡ bạn bè tại các nhà hàng thức ăn nhanh sau giờ học."
+                  },
+                  {
+                    "en": "eating habits",
+                    "vi": "thói quen ăn uống",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Busy urban life has changed young people's daily eating habits.",
+                    "example_vi": "Cuộc sống đô thị bận rộn đã thay đổi thói quen ăn uống hằng ngày của giới trẻ."
+                  },
+                  {
+                    "en": "food preferences",
+                    "vi": "sở thích ăn uống",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Social media trends often shape teenagers' food preferences.",
+                    "example_vi": "Xu hướng mạng xã hội thường định hình sở thích ăn uống của thanh thiếu niên."
+                  },
+                  {
+                    "en": "food culture",
+                    "vi": "văn hóa ẩm thực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Traditional dishes are an essential part of every nation's food culture.",
+                    "example_vi": "Các món ăn truyền thống là một phần thiết yếu trong văn hóa ẩm thực của mỗi quốc gia."
+                  },
+                  {
+                    "en": "local cuisine",
+                    "vi": "ẩm thực địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Tourists love tasting authentic local cuisine when visiting Vietnam.",
+                    "example_vi": "Du khách rất thích nếm thử ẩm thực địa phương chính gốc khi đến Việt Nam."
+                  },
+                  {
+                    "en": "national identity",
+                    "vi": "bản sắc dân tộc",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Famous national dishes strongly reflect a country's national identity.",
+                    "example_vi": "Những món ăn quốc gia nổi tiếng phản ánh mạnh mẽ bản sắc dân tộc của một đất nước."
+                  },
+                  {
+                    "en": "cultural heritage",
+                    "vi": "di sản văn hóa",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Family recipes represent valuable cultural heritage across generations.",
+                    "example_vi": "Các công thức nấu ăn gia đình đại diện cho di sản văn hóa quý giá qua nhiều thế hệ."
+                  },
+                  {
+                    "en": "modern lifestyle",
+                    "vi": "lối sống hiện đại",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "A fast-paced modern lifestyle increases demand for quick meals.",
+                    "example_vi": "Lối sống hiện đại nhịp độ nhanh làm tăng nhu cầu đối với bữa ăn nhanh."
+                  },
+                  {
+                    "en": "convenience",
+                    "vi": "sự tiện lợi",
+                    "type": "Danh từ",
+                    "level": "B1",
+                    "example_en": "Many office workers choose burgers mainly for their convenience.",
+                    "example_vi": "Nhiều nhân viên văn phòng chọn burger chủ yếu vì sự tiện lợi của nó."
+                  },
+                  {
+                    "en": "food delivery services",
+                    "vi": "dịch vụ giao đồ ăn",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Food delivery services bring hot meals to customers in minutes.",
+                    "example_vi": "Dịch vụ giao đồ ăn mang bữa ăn nóng hổi đến tận tay khách hàng trong vài phút."
+                  },
+                  {
+                    "en": "local ingredients",
+                    "vi": "nguyên liệu địa phương",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Traditional soups rely on fresh herbs and local ingredients.",
+                    "example_vi": "Các món nước truyền thống dựa vào rau thơm tươi và nguyên liệu địa phương."
+                  },
+                  {
+                    "en": "nutritional value",
+                    "vi": "giá trị dinh dưỡng",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Home-cooked dishes usually offer higher nutritional value than fried snacks.",
+                    "example_vi": "Các món ăn tự nấu thường mang lại giá trị dinh dưỡng cao hơn đồ ăn chiên rán."
+                  },
+                  {
+                    "en": "preserve traditional dishes",
+                    "vi": "gìn giữ các món ăn truyền thống",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Families play a vital role in efforts to preserve traditional dishes.",
+                    "example_vi": "Các gia đình đóng vai trò quan trọng trong nỗ lực gìn giữ các món ăn truyền thống."
+                  },
+                  {
+                    "en": "attract young consumers",
+                    "vi": "thu hút người tiêu dùng trẻ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Colorful advertisements help global chains attract young consumers easily.",
+                    "example_vi": "Quảng cáo bắt mắt giúp các chuỗi toàn cầu dễ dàng thu hút người tiêu dùng trẻ."
+                  },
+                  {
+                    "en": "become increasingly popular",
+                    "vi": "ngày càng trở nên phổ biến",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Pizza and fried chicken have become increasingly popular among teenagers.",
+                    "example_vi": "Pizza và gà rán ngày càng trở nên phổ biến trong giới thanh thiếu niên."
+                  },
+                  {
+                    "en": "change eating habits",
+                    "vi": "thay đổi thói quen ăn uống",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Long working hours often force city residents to change eating habits.",
+                    "example_vi": "Giờ làm việc kéo dài thường buộc cư dân thành phố thay đổi thói quen ăn uống."
+                  },
+                  {
+                    "en": "replace traditional foods",
+                    "vi": "thay thế thức ăn truyền thống",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Many citizens worry that global fast food may replace traditional foods.",
+                    "example_vi": "Nhiều người dân lo lắng rằng thức ăn nhanh toàn cầu có thể thay thế thức ăn truyền thống."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>young people increasingly prefer foreign fast food to traditional dishes</em>.</strong> First, many fast foods, such as hamburgers, pizza and fried chicken, are very popular among young people today. In addition, these foods often have attractive flavours and appealing appearances. As a result, many young people choose foreign fast food instead of traditional dishes.\n\n<strong>Another important reason is that <em>foreign fast food is more convenient than traditional food</em>.</strong> Specifically, people can easily buy fast food at restaurants or order it online from home. Moreover, these foods are often served very quickly. Therefore, they are ideal for busy workers and students with busy schedules and little time to cook.\n\n<strong>A further reason supporting my viewpoint is that <em>the growth of foreign fast-food chains reduces the popularity of traditional dishes</em>.</strong> For instance, foreign fast-food brands are appearing in more cities every year. Furthermore, many people often choose these modern restaurants when eating out with friends. Consequently, small traditional restaurants may lose many customers over time.\n\nIn conclusion, I strongly agree with the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that societies find effective ways to preserve local cuisine alongside modern food trends.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống</em>.</strong> Trước hết, nhiều món ăn nhanh như hamburger, pizza và gà rán hiện rất phổ biến với giới trẻ. Ngoài ra, những món ăn này thường có hương vị hấp dẫn và cách trình bày bắt mắt. Kết quả là nhiều người trẻ chọn thức ăn nhanh nước ngoài thay vì các món ăn truyền thống.\n\n<strong>Một lý do quan trọng khác là <em>thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống</em>.</strong> Cụ thể, mọi người có thể dễ dàng mua thức ăn nhanh tại các cửa hàng hoặc đặt hàng trực tuyến tại nhà. Hơn nữa, những món ăn này thường được phục vụ rất nhanh chóng. Vì vậy, chúng rất phù hợp với người đi làm và học sinh sinh viên có lịch trình bận rộn và ít thời gian nấu ăn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống</em>.</strong> Chẳng hạn, các thương hiệu thức ăn nhanh nước ngoài ngày càng xuất hiện ở nhiều thành phố mỗi năm. Bên cạnh đó, nhiều người thường chọn những nhà hàng hiện đại này khi đi ăn cùng bạn bè. Do đó, các quán ăn truyền thống nhỏ có thể mất đi nhiều khách hàng theo thời gian.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều cần thiết là xã hội cần tìm cách hiệu quả để gìn giữ ẩm thực địa phương bên cạnh xu hướng ẩm thực hiện đại.",
+          "sample_b2": "Nowadays, the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong> has attracted growing public concern. From my perspective, I strongly agree with this viewpoint because changing youth preferences, unmatched convenience, and the rapid expansion of global chains are steadily reducing the popularity of local dishes. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>young people increasingly prefer foreign fast food to traditional dishes</em>.</strong> International fast-food brands often attract young consumers with diverse menus and exciting new products. Constant advertising on social media also makes foreign meals appear far more attractive and familiar to teenagers. Many young people even view eating foreign fast food as a modern and stylish lifestyle trend. Over time, these shifts in eating preferences significantly reduce their interest in traditional home-style dishes.\n\n<strong>Secondly, <em>foreign fast food is more convenient than traditional food</em>.</strong> International fast-food chains operate numerous branches in city centres and densely populated areas, making them easy to reach. Online food delivery services further allow customers to obtain hot meals effortlessly without cooking for themselves. Fast food saves considerable meal preparation time, especially for busy office workers and university students. Naturally, this convenience encourages people to choose fast food far more frequently instead of preparing traditional meals at home.\n\n<strong>Finally, <em>the growth of foreign fast-food chains reduces the popularity of traditional dishes</em>.</strong> International brands possess huge financial resources to expand their restaurant networks and promote products aggressively. The growing presence of these chains increases consumers' access to fast food across urban areas. In contrast, small traditional restaurants often struggle to compete in terms of advertising, modern services, and brand recognition. When consumers choose local dishes less often, many traditional foods gradually lose their popularity.\n\nIn conclusion, I strongly agree with the idea that <strong>traditional foods are being replaced by fast foods from other countries</strong>. Youth tastes, busy urban convenience, and powerful multinational expansion all accelerate this shift. Therefore, communities should actively promote local cuisine to protect their valuable food culture.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong> đã thu hút sự quan tâm ngày càng lớn của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì sự thay đổi khẩu vị của giới trẻ, tính tiện lợi vượt trội và sự mở rộng nhanh chóng của các chuỗi toàn cầu đang từng bước làm giảm độ phổ biến của các món ăn địa phương. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>người trẻ ngày càng thích thức ăn nhanh nước ngoài hơn các món ăn truyền thống</em>.</strong> Các thương hiệu thức ăn nhanh quốc tế thường thu hút người tiêu dùng trẻ bằng thực đơn đa dạng và những sản phẩm mới hấp dẫn. Quảng cáo liên tục trên mạng xã hội cũng khiến các món ăn nước ngoài trở nên lôi cuốn và quen thuộc hơn với thanh thiếu niên. Nhiều người trẻ thậm chí xem việc thưởng thức thức ăn nhanh nước ngoài là một xu hướng lối sống hiện đại và thời thượng. Theo thời gian, sự thay đổi trong sở thích ăn uống này làm giảm đáng kể sự quan tâm của họ đối với các món ăn truyền thống.\n\n<strong>Thứ hai, <em>thức ăn nhanh nước ngoài tiện lợi hơn các món ăn truyền thống</em>.</strong> Các chuỗi thức ăn nhanh quốc tế vận hành rất nhiều chi nhánh tại trung tâm thành phố và khu vực đông dân cư, giúp khách hàng dễ tiếp cận. Dịch vụ giao đồ ăn trực tuyến càng giúp khách hàng dễ dàng có bữa ăn nóng hổi mà không cần tự nấu nướng. Thức ăn nhanh tiết kiệm đáng kể thời gian chuẩn bị bữa ăn, đặc biệt đối với nhân viên văn phòng và sinh viên đại học bận rộn. Tự nhiên, sự tiện lợi này khuyến khích mọi người lựa chọn thức ăn nhanh thường xuyên hơn thay vì nấu các món truyền thống tại nhà.\n\n<strong>Cuối cùng, <em>sự phát triển của các chuỗi thức ăn nhanh nước ngoài làm giảm mức độ phổ biến của các món ăn truyền thống</em>.</strong> Các thương hiệu quốc tế sở hữu nguồn lực tài chính lớn để mở rộng hệ thống nhà hàng và quảng bá sản phẩm mạnh mẽ. Sự hiện diện ngày càng tăng của những chuỗi này làm tăng khả năng tiếp cận thức ăn nhanh của người tiêu dùng ở khu vực đô thị. Ngược lại, các nhà hàng truyền thống nhỏ thường gặp khó khăn khi cạnh tranh về quảng cáo, dịch vụ hiện đại và mức độ nhận diện thương hiệu. Khi người tiêu dùng ít lựa chọn món ăn địa phương hơn, nhiều món ăn truyền thống dần mất đi sự phổ biến.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>món ăn truyền thống đang dần bị thay thế bởi thức ăn nhanh du nhập từ các quốc gia khác</strong>. Thị hiếu giới trẻ, sự tiện lợi nơi đô thị bận rộn và sự bành trướng mạnh mẽ của các tập đoàn đa quốc gia đều thúc đẩy sự chuyển dịch này. Vì vậy, cộng đồng nên tích cực quảng bá ẩm thực địa phương để bảo vệ văn hóa ẩm thực quý giá của mình.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Thức ăn nhanh quốc tế và sức sống bền bỉ của ẩm thực truyền thống Việt Nam",
+                "summary": "Phân tích sự mở rộng của các chuỗi thức ăn nhanh nước ngoài tại đô thị lớn, đồng thời lý giải vì sao món ăn truyền thống vẫn giữ vị trí quan trọng trong bữa cơm gia đình và lễ hội.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Xu hướng ăn uống của giới trẻ: Giữa sự tiện lợi và giá trị văn hóa ẩm thực",
+                "summary": "Đánh giá tác động của dịch vụ giao đồ ăn trực tuyến và quảng cáo mạng xã hội đối với thói quen chọn món của giới trẻ cùng khả năng song hành của hai dòng ẩm thực.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Future",
+                "title": "How Global Fast Food Chains Are Changing Local Eating Habits",
+                "summary": "Explores why busy urban lifestyles and online delivery apps increase fast-food consumption while examining how local cuisines continue to thrive.",
+                "url": "https://www.bbc.com/future"
+              },
+              {
+                "source": "National Geographic",
+                "title": "Traditional Food Culture, Local Ingredients, and National Identity",
+                "summary": "Highlights how traditional recipes passed down across generations preserve cultural heritage and balanced nutrition in a globalized world.",
+                "url": "https://www.nationalgeographic.com/culture/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 29,
