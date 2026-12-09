@@ -320363,13 +320363,3094 @@ const ESSAY_DATA = [
         "title_en": "Sharing personal success on social media inspires others rather than makes them feel inferior.",
         "title_vi": "Việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ tự ti.",
         "paraphrases": [
-          "Sharing personal achievements on social media motivates others instead of discouraging them.",
-          "Posting personal success online inspires people rather than causing feelings of inferiority.",
-          "Sharing/ Posting personal success on social media can motivate others instead of lowering their selfesteem/confidence."
+          {
+            "en": "Sharing personal achievements on social media motivates others instead of making them feel inferior.",
+            "vi": "Việc chia sẻ thành tích cá nhân trên mạng xã hội tạo động lực cho người khác thay vì khiến họ cảm thấy thua kém."
+          },
+          {
+            "en": "Posting personal success online inspires viewers rather than lowering their self-confidence.",
+            "vi": "Đăng tải thành công cá nhân trực tuyến truyền cảm hứng cho người xem hơn là làm giảm sự tự tin của họ."
+          },
+          {
+            "en": "Broadcasting career and academic milestones on digital platforms encourages peers to pursue their goals.",
+            "vi": "Chia sẻ các cột mốc sự nghiệp và học tập trên nền tảng số khuyến khích bạn bè theo đuổi mục tiêu."
+          },
+          {
+            "en": "sharing practical study methods, useful strategies, and lessons from past mistakes",
+            "vi": "chia sẻ phương pháp học tập thực tế, chiến lược hữu ích và bài học từ những sai lầm trước đây"
+          },
+          {
+            "en": "building a positive and supportive online community that celebrates progress",
+            "vi": "xây dựng cộng đồng trực tuyến tích cực và hỗ trợ lẫn nhau để ghi nhận sự tiến bộ"
+          },
+          {
+            "en": "triggering unhealthy social comparison, feelings of inadequacy, and lower self-esteem",
+            "vi": "kích hoạt sự so sánh xã hội thiếu lành mạnh, cảm giác kém cỏi và suy giảm lòng tự trọng"
+          },
+          {
+            "en": "creating unrealistic expectations, pressure to succeed, and ongoing stress among viewers",
+            "vi": "tạo ra những kỳ vọng không thực tế, áp lực phải thành công và căng thẳng kéo dài ở người xem"
+          }
         ],
         "context": "Social media has made it easier than ever for people to share important moments in their lives, including academic achievements, career progress, financial success, and personal milestones. While some people believe that sharing personal success on social media can motivate and inspire others to work harder toward their goals, others argue that it may lead to feelings of jealousy, pressure, or inadequacy among viewers.",
         "prompt": "Do you agree or disagree that sharing personal success on social media inspires others rather than makes them feel inferior? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": [
+          "[Opinion / Agree or Disagree]"
+        ],
+        "context_vi": "Mạng xã hội đã giúp mọi người dễ dàng hơn bao giờ hết trong việc chia sẻ những khoảnh khắc quan trọng của cuộc sống, bao gồm thành tích học tập, sự thăng tiến nghề nghiệp, thành công tài chính và các cột mốc cá nhân. Trong khi một số người tin rằng việc chia sẻ thành công cá nhân trên mạng xã hội có thể tạo động lực và truyền cảm hứng cho người khác nỗ lực hướng tới mục tiêu, những người khác lại lập luận rằng điều này có thể dẫn đến cảm giác ghen tị, áp lực hoặc tự ti ở người xem.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm cho rằng việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti? Hãy đưa ra các lý do và ví dụ phù hợp để củng cố cho câu trả lời của bạn. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: ĐỒNG Ý (AGREE)",
+            "tags": [
+              "[Opinion / Strongly Agree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: THÚC ĐẨY NGƯỜI KHÁC ĐẠT ĐƯỢC MỤC TIÊU",
+                    "point_vi": "Những câu chuyện thành công trên mạng xã hội có thể tạo động lực cho người khác theo đuổi mục tiêu của họ.",
+                    "point_en": "Success stories on social media can motivate others to pursue their goals.",
+                    "point_collocations": [
+                      {
+                        "en": "motivate others",
+                        "vi": "thúc đẩy người khác"
+                      },
+                      {
+                        "en": "pursue one's goals",
+                        "vi": "theo đuổi mục tiêu"
+                      }
+                    ],
+                    "evidence_vi": "Người xem có thể cảm thấy có thêm động lực khi thấy người khác đạt được thành công. Những thành tựu này có thể khuyến khích họ cố gắng hơn trong học tập và công việc. Họ có thể đặt ra những mục tiêu cụ thể và nỗ lực để đạt được chúng.",
+                    "evidence_en": "Viewers may feel more motivated when they see others achieve success. These achievements can encourage them to work harder in their studies and jobs. They can set specific goals and make efforts to achieve them.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "achieve success",
+                          "vi": "đạt được thành công"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "work harder",
+                          "vi": "cố gắng hơn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "set specific goals",
+                          "vi": "đặt ra mục tiêu cụ thể"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CHIA SẺ KINH NGHIỆM VÀ LỜI KHUYÊN HỮU ÍCH",
+                    "point_vi": "Việc chia sẻ thành công giúp mọi người học hỏi kinh nghiệm từ người khác.",
+                    "point_en": "Sharing success helps people learn from others' experiences.",
+                    "point_collocations": [
+                      {
+                        "en": "share experiences",
+                        "vi": "chia sẻ kinh nghiệm"
+                      },
+                      {
+                        "en": "learn from others",
+                        "vi": "học hỏi từ người khác"
+                      }
+                    ],
+                    "evidence_vi": "Người thành công có thể chia sẻ những phương pháp học tập hoặc làm việc hiệu quả. Người xem có thể học được những kỹ năng mới từ những chia sẻ này. Họ có thể áp dụng những kinh nghiệm phù hợp để cải thiện kết quả của bản thân.",
+                    "evidence_en": "Successful people can share effective study or working methods. Viewers can learn new skills from these posts. They can apply suitable experiences to improve their own results.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "effective methods",
+                          "vi": "phương pháp hiệu quả"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "learn from others",
+                          "vi": "học hỏi từ người khác"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "personal development",
+                          "vi": "phát triển bản thân"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: XÂY DỰNG CỘNG ĐỒNG TRỰC TUYẾN TÍCH CỰC VÀ HỖ TRỢ LẪN NHAU",
+                    "point_vi": "Việc chia sẻ thành công có thể tạo ra một môi trường trực tuyến tích cực.",
+                    "point_en": "Sharing success can create a positive online environment.",
+                    "point_collocations": [
+                      {
+                        "en": "positive online environment",
+                        "vi": "môi trường trực tuyến tích cực"
+                      },
+                      {
+                        "en": "supportive community",
+                        "vi": "cộng đồng hỗ trợ lẫn nhau"
+                      }
+                    ],
+                    "evidence_vi": "Bạn bè và người theo dõi có thể gửi lời chúc mừng khi ai đó đạt được thành tựu. Những lời động viên giúp người chia sẻ cảm thấy được quan tâm và ủng hộ. Mọi người có thể cùng nhau chia sẻ niềm vui và xây dựng những mối quan hệ tích cực.",
+                    "evidence_en": "Friends and followers can send congratulations when someone achieves something. Encouraging comments make people feel cared for and supported. People can share happiness and build positive relationships.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "send congratulations",
+                          "vi": "gửi lời chúc mừng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "encouraging comments",
+                          "vi": "những bình luận động viên"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "support each other",
+                          "vi": "hỗ trợ lẫn nhau"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: THÚC ĐẨY NGƯỜI KHÁC ĐẠT ĐƯỢC MỤC TIÊU",
+                    "point_vi": "Việc chia sẻ thành công cá nhân có thể thúc đẩy người khác nỗ lực để đạt được những mục tiêu của riêng mình.",
+                    "point_en": "Sharing personal success can encourage others to make greater efforts to achieve their own goals.",
+                    "point_collocations": [
+                      {
+                        "en": "make greater efforts",
+                        "vi": "nỗ lực nhiều hơn"
+                      },
+                      {
+                        "en": "inspire others",
+                        "vi": "truyền cảm hứng cho người khác"
+                      }
+                    ],
+                    "evidence_vi": "Những thành tựu thực tế có thể chứng minh rằng sự cố gắng và kiên trì có thể mang lại kết quả tích cực. Người xem có thể cảm thấy có thêm động lực để vượt qua khó khăn thay vì dễ dàng từ bỏ mục tiêu. Những câu chuyện thành công có thể khuyến khích mọi người đặt ra các mục tiêu cao hơn và chủ động cải thiện bản thân. Ví dụ, một sinh viên chia sẻ quá trình đạt học bổng có thể truyền cảm hứng cho những sinh viên khác cố gắng học tập tốt hơn.",
+                    "evidence_en": "Real achievements can show that hard work and persistence can lead to positive results. Viewers may feel more motivated to overcome difficulties instead of giving up on their goals easily. Success stories can encourage people to set higher goals and actively improve themselves. For example, a student who shares their journey to winning a scholarship may inspire others to study harder.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "hard work and persistence",
+                          "vi": "sự chăm chỉ và kiên trì"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "overcome difficulties",
+                          "vi": "vượt qua khó khăn"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "improve oneself",
+                          "vi": "cải thiện bản thân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inspire others",
+                          "vi": "truyền cảm hứng cho người khác"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: CHIA SẺ KINH NGHIỆM VÀ LỜI KHUYÊN HỮU ÍCH",
+                    "point_vi": "Những bài đăng về thành công cá nhân có thể cung cấp kinh nghiệm và kiến thức thực tế cho người xem.",
+                    "point_en": "Posts about personal success can provide viewers with practical experience and knowledge.",
+                    "point_collocations": [
+                      {
+                        "en": "practical experience",
+                        "vi": "kinh nghiệm thực tế"
+                      },
+                      {
+                        "en": "useful strategies",
+                        "vi": "chiến lược hữu ích"
+                      }
+                    ],
+                    "evidence_vi": "Người chia sẻ có thể giải thích những phương pháp và chiến lược đã giúp họ đạt được mục tiêu. Họ cũng có thể chia sẻ những sai lầm và khó khăn từng gặp phải, giúp người khác tránh mắc phải những lỗi tương tự. Người xem có thể học hỏi những kỹ năng và cách giải quyết vấn đề có ích cho việc học tập hoặc công việc. Nhờ đó, mạng xã hội không chỉ là nơi chia sẻ thành tựu mà còn trở thành nguồn thông tin hữu ích cho sự phát triển cá nhân.",
+                    "evidence_en": "People can explain the methods and strategies that helped them achieve their goals. They can also share their mistakes and difficulties, helping others avoid similar problems. Viewers can learn useful skills and problem-solving methods for their studies or work. As a result, social media can become not only a place to share achievements but also a useful source of information for personal development.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "useful strategies",
+                          "vi": "chiến lược hữu ích"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "avoid similar problems",
+                          "vi": "tránh những vấn đề tương tự"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "problem-solving methods",
+                          "vi": "phương pháp giải quyết vấn đề"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "personal development",
+                          "vi": "phát triển bản thân"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: XÂY DỰNG CỘNG ĐỒNG TRỰC TUYẾN TÍCH CỰC VÀ HỖ TRỢ LẪN NHAU",
+                    "point_vi": "Chia sẻ thành công cá nhân có thể góp phần xây dựng một cộng đồng trực tuyến tích cực và biết hỗ trợ lẫn nhau.",
+                    "point_en": "Sharing personal success can help build a positive and supportive online community.",
+                    "point_collocations": [
+                      {
+                        "en": "supportive community",
+                        "vi": "cộng đồng hỗ trợ lẫn nhau"
+                      },
+                      {
+                        "en": "encourage progress",
+                        "vi": "khuyến khích sự tiến bộ"
+                      }
+                    ],
+                    "evidence_vi": "Những bài đăng tích cực tạo cơ hội để bạn bè và người theo dõi gửi lời chúc mừng, động viên và ghi nhận thành quả của người khác. Những phản hồi tích cực có thể giúp người chia sẻ cảm thấy được trân trọng và có thêm động lực tiếp tục cố gắng. Những người có cùng mục tiêu có thể kết nối và hỗ trợ nhau trong quá trình học tập hoặc phát triển sự nghiệp. Điều này góp phần tạo ra một môi trường trực tuyến khuyến khích sự tiến bộ thay vì chỉ tập trung vào sự cạnh tranh.",
+                    "evidence_en": "Positive posts give friends and followers opportunities to congratulate, encourage and recognize other people's achievements. Positive feedback can make people feel appreciated and motivate them to keep making efforts. People with similar goals can connect and support each other during their studies or career development. This helps create an online environment that encourages progress instead of focusing only on competition.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "recognize achievements",
+                          "vi": "ghi nhận thành tựu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel appreciated",
+                          "vi": "cảm thấy được trân trọng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "connect with others",
+                          "vi": "kết nối với người khác"
+                        },
+                        {
+                          "en": "career development",
+                          "vi": "phát triển sự nghiệp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "encourage progress",
+                          "vi": "khuyến khích sự tiến bộ"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "motivate others",
+                  "vi": "thúc đẩy người khác",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "pursue one's goals",
+                  "vi": "theo đuổi mục tiêu",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "achieve success",
+                  "vi": "đạt được thành công",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "work harder",
+                  "vi": "cố gắng hơn",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "set specific goals",
+                  "vi": "đặt ra mục tiêu cụ thể",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "make greater efforts",
+                  "vi": "nỗ lực nhiều hơn",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "share experiences",
+                  "vi": "chia sẻ kinh nghiệm",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "learn from others",
+                  "vi": "học hỏi từ người khác",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "practical experience",
+                  "vi": "kinh nghiệm thực tế",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "effective methods",
+                  "vi": "phương pháp hiệu quả",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "useful strategies",
+                  "vi": "chiến lược hữu ích",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "make mistakes",
+                  "vi": "mắc lỗi",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "positive online environment",
+                  "vi": "môi trường trực tuyến tích cực",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "supportive community",
+                  "vi": "cộng đồng hỗ trợ lẫn nhau",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "send congratulations",
+                  "vi": "gửi lời chúc mừng",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "encouraging comments",
+                  "vi": "những bình luận động viên",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "feel appreciated",
+                  "vi": "cảm thấy được trân trọng",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "recognize achievements",
+                  "vi": "ghi nhận thành tựu",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "inspire",
+                    "ipa": "/ɪnˈspaɪər/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "truyền cảm hứng",
+                    "example_en": "Real success stories on social media often inspire young learners.",
+                    "example_vi": "Những câu chuyện thành công thực tế trên mạng xã hội thường truyền cảm hứng cho người học trẻ.",
+                    "word_family": [
+                      {
+                        "word": "inspiration",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "inspiring",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "motivate",
+                    "ipa": "/ˈməʊtɪveɪt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "tạo động lực, thúc đẩy",
+                    "example_en": "Seeing a classmate win a prize can motivate students to study harder.",
+                    "example_vi": "Thấy bạn cùng lớp giành giải thưởng có thể tạo động lực cho học sinh học chăm hơn.",
+                    "word_family": [
+                      {
+                        "word": "motivation",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "motivated",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "pursue",
+                    "ipa": "/pəˈsjuː/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "theo đuổi",
+                    "example_en": "Encouraging posts help young people pursue ambitious career goals.",
+                    "example_vi": "Những bài đăng khích lệ giúp người trẻ theo đuổi các mục tiêu nghề nghiệp đầy hoài bão.",
+                    "word_family": [
+                      {
+                        "word": "pursuit",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "achievement",
+                    "ipa": "/əˈtʃiːvmənt/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "thành tựu, thành tích",
+                    "example_en": "Winning a national scholarship is a proud academic achievement.",
+                    "example_vi": "Giành được học bổng quốc gia là một thành tựu học tập đáng tự hào.",
+                    "word_family": [
+                      {
+                        "word": "achieve",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "persistence",
+                    "ipa": "/pəˈsɪstəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "sự kiên trì, bền bỉ",
+                    "example_en": "Hard work and persistence lead to meaningful success over time.",
+                    "example_vi": "Sự chăm chỉ và kiên trì dẫn đến thành công ý nghĩa theo thời gian.",
+                    "word_family": [
+                      {
+                        "word": "persistent",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "persist",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "overcome",
+                    "ipa": "/ˌəʊvəˈkʌm/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "vượt qua",
+                    "example_en": "Positive examples help learners overcome study difficulties with confidence.",
+                    "example_vi": "Những tấm gương tích cực giúp người học tự tin vượt qua khó khăn trong học tập.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "scholarship",
+                    "ipa": "/ˈskɒləʃɪp/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "học bổng",
+                    "example_en": "Her post about winning a scholarship encouraged many university students.",
+                    "example_vi": "Bài đăng về việc giành học bổng của cô ấy đã khích lệ nhiều sinh viên đại học.",
+                    "word_family": [
+                      {
+                        "word": "scholar",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "strategy",
+                    "ipa": "/ˈstrætədʒi/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "chiến lược",
+                    "example_en": "Successful candidates often explain their exam preparation strategy online.",
+                    "example_vi": "Các thí sinh thành công thường giải thích chiến lược ôn thi của mình trên mạng.",
+                    "word_family": [
+                      {
+                        "word": "strategic",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "practical",
+                    "ipa": "/ˈpræktɪkl/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "thực tế, thiết thực",
+                    "example_en": "Experienced workers share practical advice on time management.",
+                    "example_vi": "Những người đi làm có kinh nghiệm chia sẻ lời khuyên thực tế về quản lý thời gian.",
+                    "word_family": [
+                      {
+                        "word": "practice",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "mistake",
+                    "ipa": "/mɪˈsteɪk/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "sai lầm, lỗi",
+                    "example_en": "Talking openly about past mistakes helps readers avoid similar problems.",
+                    "example_vi": "Chia sẻ cởi mở về những sai lầm trước đây giúp người đọc tránh các vấn đề tương tự.",
+                    "word_family": [
+                      {
+                        "word": "mistaken",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "apply",
+                    "ipa": "/əˈplaɪ/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "áp dụng, ứng dụng",
+                    "example_en": "Students can apply useful study tips to improve their test scores.",
+                    "example_vi": "Học sinh có thể áp dụng các mẹo học hữu ích để cải thiện điểm thi.",
+                    "word_family": [
+                      {
+                        "word": "application",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "congratulate",
+                    "ipa": "/kənˈɡrætʃuleɪt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "chúc mừng",
+                    "example_en": "Friends quickly comment to congratulate each other on personal milestones.",
+                    "example_vi": "Bạn bè nhanh chóng bình luận chúc mừng nhau nhân các cột mốc cá nhân.",
+                    "word_family": [
+                      {
+                        "word": "congratulation",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "supportive",
+                    "ipa": "/səˈpɔːtɪv/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "biết hỗ trợ, ủng hộ",
+                    "example_en": "A supportive online community encourages members to keep growing.",
+                    "example_vi": "Một cộng đồng trực tuyến biết hỗ trợ lẫn nhau khuyến khích các thành viên tiếp tục phát triển.",
+                    "word_family": [
+                      {
+                        "word": "support",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "supporter",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "appreciate",
+                    "ipa": "/əˈpriːʃieɪt/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "trân trọng, đánh giá cao",
+                    "example_en": "Warm comments make people feel appreciated for their hard work.",
+                    "example_vi": "Những bình luận ấm áp giúp mọi người cảm thấy nỗ lực của mình được trân trọng.",
+                    "word_family": [
+                      {
+                        "word": "appreciation",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "appreciated",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "recognize",
+                    "ipa": "/ˈrekəɡnaɪz/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "ghi nhận, công nhận",
+                    "example_en": "Social media lets communities recognize meaningful personal achievements.",
+                    "example_vi": "Mạng xã hội cho phép cộng đồng ghi nhận những thành tựu cá nhân ý nghĩa.",
+                    "word_family": [
+                      {
+                        "word": "recognition",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "progress",
+                    "ipa": "/ˈprəʊɡres/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "sự tiến bộ",
+                    "example_en": "Celebrating small milestones encourages steady progress in learning.",
+                    "example_vi": "Ăn mừng những cột mốc nhỏ khuyến khích sự tiến bộ đều đặn trong học tập.",
+                    "word_family": [
+                      {
+                        "word": "progressive",
+                        "pos": "adj"
+                      }
+                    ]
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "agree_reason_1",
+                    "badge": "LÝ DO ĐỒNG Ý 01",
+                    "theme": "Thúc đẩy người khác đạt được mục tiêu",
+                    "color": "emerald",
+                    "cards": [
+                      {
+                        "en": "motivate others",
+                        "vi": "thúc đẩy người khác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Honest success stories can motivate others to stay focused.",
+                        "example_vi": "Những câu chuyện thành công chân thực có thể thúc đẩy người khác giữ vững sự tập trung."
+                      },
+                      {
+                        "en": "pursue one's goals",
+                        "vi": "theo đuổi mục tiêu",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Seeing positive role models helps young people pursue their goals.",
+                        "example_vi": "Nhìn thấy những tấm gương tích cực giúp người trẻ theo đuổi mục tiêu của mình."
+                      },
+                      {
+                        "en": "achieve success",
+                        "vi": "đạt được thành công",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Viewers feel encouraged when they see ordinary people achieve success.",
+                        "example_vi": "Người xem cảm thấy được khích lệ khi thấy những người bình thường đạt được thành công."
+                      },
+                      {
+                        "en": "work harder",
+                        "vi": "cố gắng hơn",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Real achievements inspire students to work harder in their studies.",
+                        "example_vi": "Những thành tựu thực tế truyền cảm hứng cho sinh viên cố gắng hơn trong việc học."
+                      },
+                      {
+                        "en": "set specific goals",
+                        "vi": "đặt ra mục tiêu cụ thể",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Motivated learners often set specific goals for each semester.",
+                        "example_vi": "Người học có động lực thường đặt ra mục tiêu cụ thể cho từng học kỳ."
+                      },
+                      {
+                        "en": "make greater efforts",
+                        "vi": "nỗ lực nhiều hơn",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Sharing personal progress encourages peers to make greater efforts.",
+                        "example_vi": "Chia sẻ sự tiến bộ cá nhân khuyến khích bạn bè nỗ lực nhiều hơn."
+                      },
+                      {
+                        "en": "hard work and persistence",
+                        "vi": "sự chăm chỉ và kiên trì",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Many posts prove that hard work and persistence bring positive results.",
+                        "example_vi": "Nhiều bài đăng chứng minh rằng sự chăm chỉ và kiên trì mang lại kết quả tích cực."
+                      },
+                      {
+                        "en": "overcome difficulties",
+                        "vi": "vượt qua khó khăn",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Inspiring stories help viewers overcome difficulties instead of giving up.",
+                        "example_vi": "Những câu chuyện truyền cảm hứng giúp người xem vượt qua khó khăn thay vì bỏ cuộc."
+                      },
+                      {
+                        "en": "improve oneself",
+                        "vi": "cải thiện bản thân",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Positive content motivates users to actively improve themselves.",
+                        "example_vi": "Nội dung tích cực tạo động lực để người dùng chủ động cải thiện bản thân."
+                      },
+                      {
+                        "en": "inspire others",
+                        "vi": "truyền cảm hứng cho người khác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "A student sharing a scholarship journey can inspire others to study well.",
+                        "example_vi": "Một sinh viên chia sẻ hành trình đạt học bổng có thể truyền cảm hứng cho người khác học tốt."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_2",
+                    "badge": "LÝ DO ĐỒNG Ý 02",
+                    "theme": "Chia sẻ kinh nghiệm và lời khuyên hữu ích",
+                    "color": "blue",
+                    "cards": [
+                      {
+                        "en": "share experiences",
+                        "vi": "chia sẻ kinh nghiệm",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Successful graduates often share experiences with younger students online.",
+                        "example_vi": "Những sinh viên tốt nghiệp thành công thường chia sẻ kinh nghiệm với các bạn khóa dưới trên mạng."
+                      },
+                      {
+                        "en": "learn from others",
+                        "vi": "học hỏi từ người khác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Social media allows users to learn from others quickly and easily.",
+                        "example_vi": "Mạng xã hội cho phép người dùng học hỏi từ người khác một cách nhanh chóng và dễ dàng."
+                      },
+                      {
+                        "en": "practical experience",
+                        "vi": "kinh nghiệm thực tế",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Detailed posts provide readers with valuable practical experience.",
+                        "example_vi": "Những bài đăng chi tiết cung cấp cho người đọc kinh nghiệm thực tế quý giá."
+                      },
+                      {
+                        "en": "effective methods",
+                        "vi": "phương pháp hiệu quả",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Top learners frequently explain effective methods for learning English.",
+                        "example_vi": "Những người học giỏi thường xuyên chia sẻ phương pháp hiệu quả để học tiếng Anh."
+                      },
+                      {
+                        "en": "useful strategies",
+                        "vi": "chiến lược hữu ích",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Viewers can discover useful strategies for preparing job applications.",
+                        "example_vi": "Người xem có thể khám phá những chiến lược hữu ích để chuẩn bị hồ sơ xin việc."
+                      },
+                      {
+                        "en": "make mistakes",
+                        "vi": "mắc lỗi",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Everyone can make mistakes before reaching an important goal.",
+                        "example_vi": "Ai cũng có thể mắc lỗi trước khi đạt được một mục tiêu quan trọng."
+                      },
+                      {
+                        "en": "avoid similar problems",
+                        "vi": "tránh những vấn đề tương tự",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Honest reflections help followers avoid similar problems in the future.",
+                        "example_vi": "Những chia sẻ chân thành giúp người theo dõi tránh những vấn đề tương tự trong tương lai."
+                      },
+                      {
+                        "en": "problem-solving methods",
+                        "vi": "phương pháp giải quyết vấn đề",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Readers can learn practical problem-solving methods for study and work.",
+                        "example_vi": "Người đọc có thể học các phương pháp giải quyết vấn đề thiết thực cho học tập và công việc."
+                      },
+                      {
+                        "en": "personal development",
+                        "vi": "phát triển bản thân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Educational social media posts become a great resource for personal development.",
+                        "example_vi": "Các bài đăng mang tính giáo dục trên mạng xã hội trở thành nguồn tài nguyên tốt cho phát triển bản thân."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree_reason_3",
+                    "badge": "LÝ DO ĐỒNG Ý 03",
+                    "theme": "Xây dựng cộng đồng trực tuyến tích cực và hỗ trợ lẫn nhau",
+                    "color": "violet",
+                    "cards": [
+                      {
+                        "en": "positive online environment",
+                        "vi": "môi trường trực tuyến tích cực",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Sharing good news helps create a positive online environment.",
+                        "example_vi": "Chia sẻ tin vui giúp tạo nên một môi trường trực tuyến tích cực."
+                      },
+                      {
+                        "en": "supportive community",
+                        "vi": "cộng đồng hỗ trợ lẫn nhau",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Encouraging posts gradually build a supportive community on social media.",
+                        "example_vi": "Những bài đăng khích lệ dần xây dựng một cộng đồng hỗ trợ lẫn nhau trên mạng xã hội."
+                      },
+                      {
+                        "en": "send congratulations",
+                        "vi": "gửi lời chúc mừng",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Friends and relatives happily send congratulations when someone succeeds.",
+                        "example_vi": "Bạn bè và người thân vui vẻ gửi lời chúc mừng khi ai đó đạt thành công."
+                      },
+                      {
+                        "en": "encouraging comments",
+                        "vi": "những bình luận động viên",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Encouraging comments help people feel cared for and supported.",
+                        "example_vi": "Những bình luận động viên giúp mọi người cảm thấy được quan tâm và ủng hộ."
+                      },
+                      {
+                        "en": "feel appreciated",
+                        "vi": "cảm thấy được trân trọng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Kind feedback makes hard-working learners feel appreciated.",
+                        "example_vi": "Những phản hồi tử tế khiến những người học chăm chỉ cảm thấy được trân trọng."
+                      },
+                      {
+                        "en": "recognize achievements",
+                        "vi": "ghi nhận thành tựu",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Social networks allow followers to recognize achievements openly.",
+                        "example_vi": "Mạng xã hội cho phép người theo dõi ghi nhận thành tựu một cách cởi mở."
+                      },
+                      {
+                        "en": "connect with others",
+                        "vi": "kết nối với người khác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "People with shared ambitions can easily connect with others online.",
+                        "example_vi": "Những người có chung hoài bão có thể dễ dàng kết nối với người khác trên mạng."
+                      },
+                      {
+                        "en": "support each other",
+                        "vi": "hỗ trợ lẫn nhau",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Study groups on social media allow students to support each other.",
+                        "example_vi": "Các nhóm học tập trên mạng xã hội cho phép sinh viên hỗ trợ lẫn nhau."
+                      },
+                      {
+                        "en": "career development",
+                        "vi": "phát triển sự nghiệp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Online mentors often guide young graduates in their career development.",
+                        "example_vi": "Các cố vấn trực tuyến thường hướng dẫn sinh viên mới ra trường trong quá trình phát triển sự nghiệp."
+                      },
+                      {
+                        "en": "encourage progress",
+                        "vi": "khuyến khích sự tiến bộ",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "A healthy online space should encourage progress rather than unhealthy rivalry.",
+                        "example_vi": "Một không gian trực tuyến lành mạnh nên khuyến khích sự tiến bộ thay vì sự cạnh tranh thiếu lành mạnh."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_social_success",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Sharing Personal Success on Social Media",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "personal success",
+                        "vi": "thành công cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many young users share their personal success on social media platforms.",
+                        "example_vi": "Nhiều người dùng trẻ chia sẻ thành công cá nhân trên các nền tảng mạng xã hội."
+                      },
+                      {
+                        "en": "social media platforms",
+                        "vi": "các nền tảng mạng xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Social media platforms allow people to post updates about work and study.",
+                        "example_vi": "Các nền tảng mạng xã hội cho phép mọi người đăng cập nhật về công việc và học tập."
+                      },
+                      {
+                        "en": "personal milestones",
+                        "vi": "những cột mốc cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Graduating from university is one of the most shared personal milestones online.",
+                        "example_vi": "Tốt nghiệp đại học là một trong những cột mốc cá nhân được chia sẻ nhiều nhất trực tuyến."
+                      },
+                      {
+                        "en": "academic achievements",
+                        "vi": "thành tích học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students often post about their academic achievements and scholarships.",
+                        "example_vi": "Sinh viên thường đăng bài về thành tích học tập và học bổng của mình."
+                      },
+                      {
+                        "en": "career progress",
+                        "vi": "sự thăng tiến nghề nghiệp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Professionals frequently share updates about their career progress online.",
+                        "example_vi": "Người đi làm thường xuyên chia sẻ cập nhật về sự thăng tiến nghề nghiệp trực tuyến."
+                      },
+                      {
+                        "en": "success stories",
+                        "vi": "những câu chuyện thành công",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Reading real success stories can encourage learners to stay determined.",
+                        "example_vi": "Đọc những câu chuyện thành công thực tế có thể khuyến khích người học giữ vững quyết tâm."
+                      },
+                      {
+                        "en": "online viewers",
+                        "vi": "người xem trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online viewers react differently to posts about achievements.",
+                        "example_vi": "Người xem trực tuyến phản ứng khác nhau trước những bài đăng về thành tựu."
+                      },
+                      {
+                        "en": "positive impact",
+                        "vi": "tác động tích cực",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Honest posts about hard work can have a positive impact on young people.",
+                        "example_vi": "Những bài đăng chân thực về sự nỗ lực có thể mang lại tác động tích cực cho giới trẻ."
+                      },
+                      {
+                        "en": "negative emotions",
+                        "vi": "cảm xúc tiêu cực",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Constant comparison online can trigger negative emotions and anxiety.",
+                        "example_vi": "Việc so sánh liên tục trên mạng có thể khơi dậy cảm xúc tiêu cực và lo âu."
+                      },
+                      {
+                        "en": "self-esteem",
+                        "vi": "lòng tự trọng",
+                        "type": "Danh từ",
+                        "level": "B2",
+                        "example_en": "Healthy social media habits help users protect their self-esteem.",
+                        "example_vi": "Thói quen sử dụng mạng xã hội lành mạnh giúp người dùng bảo vệ lòng tự trọng."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>success stories on social media can motivate others to pursue their goals</em>.</strong> First, viewers may feel more motivated when they see others achieve success. In addition, these achievements can encourage them to work harder in their studies and jobs. As a result, they can set specific goals and make greater efforts to achieve them.\n\n<strong>Another important reason is that <em>sharing success helps people learn from others' experiences</em>.</strong> Specifically, successful people can share effective study or working methods on their personal pages. Moreover, viewers can learn new skills and practical advice from these helpful posts. Therefore, they can apply suitable experiences to improve their own results in daily life.\n\n<strong>A further reason supporting my viewpoint is that <em>sharing success can create a positive online environment</em>.</strong> For example, friends and followers can send warm congratulations when someone achieves an important milestone. Furthermore, encouraging comments make people feel cared for and supported by others. Consequently, users can share happiness together and build positive relationships online.\n\nIn conclusion, I strongly agree with the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, sharing real achievements in a sincere way should be encouraged to spread motivation and positivity.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>những câu chuyện thành công trên mạng xã hội có thể tạo động lực cho người khác theo đuổi mục tiêu của họ</em>.</strong> Trước hết, người xem có thể cảm thấy có thêm động lực khi thấy người khác đạt được thành công. Ngoài ra, những thành tựu này có thể khuyến khích họ cố gắng hơn trong học tập và công việc. Kết quả là họ có thể đặt ra những mục tiêu cụ thể và nỗ lực nhiều hơn để đạt được chúng.\n\n<strong>Một lý do quan trọng khác là <em>việc chia sẻ thành công giúp mọi người học hỏi kinh nghiệm từ người khác</em>.</strong> Cụ thể, người thành công có thể chia sẻ những phương pháp học tập hoặc làm việc hiệu quả trên trang cá nhân. Hơn nữa, người xem có thể học được những kỹ năng mới và lời khuyên thiết thực từ các bài đăng hữu ích này. Vì vậy, họ có thể áp dụng những kinh nghiệm phù hợp để cải thiện kết quả của bản thân trong cuộc sống hằng ngày.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>việc chia sẻ thành công có thể tạo ra một môi trường trực tuyến tích cực</em>.</strong> Chẳng hạn, bạn bè và người theo dõi có thể gửi lời chúc mừng ấm áp khi ai đó đạt được một cột mốc quan trọng. Bên cạnh đó, những bình luận động viên giúp người chia sẻ cảm thấy được quan tâm và ủng hộ. Do đó, người dùng có thể cùng nhau chia sẻ niềm vui và xây dựng những mối quan hệ tích cực trên mạng.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, việc chia sẻ thành tựu thực tế một cách chân thành nên được khuyến khích để lan tỏa động lực và sự tích cực.",
+              "sample_b2": "Nowadays, the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong> has attracted considerable public attention. From my perspective, I strongly agree with this viewpoint because online success stories motivate people to pursue ambitious goals, offer practical experience, and help build a supportive online community. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>sharing personal success can encourage others to make greater efforts to achieve their own goals</em>.</strong> Real achievements clearly show that hard work and persistence can lead to positive results over time. When viewers read about genuine progress, they often feel more motivated to overcome difficulties instead of giving up on their goals easily. Success stories also encourage people to set higher goals and actively improve themselves in study and work. For example, when a student shares their journey to winning a scholarship, other students may feel inspired to study harder and plan their own applications carefully.\n\n<strong>Secondly, <em>posts about personal success can provide viewers with practical experience and knowledge</em>.</strong> People can explain the effective methods and useful strategies behind their achievements in a clear way. They can also share their past mistakes and difficulties, helping others avoid similar problems along the way. By reading these detailed reflections, viewers can learn valuable skills and problem-solving methods for their studies or jobs. As a result, social media becomes not only a place to celebrate milestones but also a useful source of information for personal development.\n\n<strong>Finally, <em>sharing personal success can help build a positive and supportive online community</em>.</strong> Positive posts give friends and followers meaningful opportunities to congratulate, encourage, and recognize other people's achievements. Such positive feedback makes individuals feel appreciated and motivates them to keep making efforts in the future. Moreover, people with similar ambitions can connect and support each other during their studies or career development. This fosters a healthy online environment aimed at encouraging progress instead of focusing only on competition.\n\nIn conclusion, I strongly agree with the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong>. Strong motivation, practical guidance, and mutual encouragement all highlight the positive value of these posts. Therefore, people should continue sharing their achievements thoughtfully to uplift and inspire their online communities.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong> đã thu hút sự quan tâm đáng kể của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì những câu chuyện thành công trực tuyến tạo động lực để mọi người theo đuổi mục tiêu lớn, cung cấp kinh nghiệm thực tế và góp phần xây dựng một cộng đồng trực tuyến biết hỗ trợ lẫn nhau. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>việc chia sẻ thành công cá nhân có thể thúc đẩy người khác nỗ lực nhiều hơn để đạt được những mục tiêu của riêng mình</em>.</strong> Những thành tựu thực tế chứng minh rõ ràng rằng sự chăm chỉ và kiên trì có thể mang lại kết quả tích cực theo thời gian. Khi người xem đọc về những tiến bộ chân thực, họ thường cảm thấy có thêm động lực để vượt qua khó khăn thay vì dễ dàng từ bỏ mục tiêu. Những câu chuyện thành công cũng khuyến khích mọi người đặt ra các mục tiêu cao hơn và chủ động cải thiện bản thân trong học tập và công việc. Ví dụ, khi một sinh viên chia sẻ hành trình đạt học bổng, các sinh viên khác có thể được truyền cảm hứng để học chăm hơn và chuẩn bị hồ sơ cẩn thận.\n\n<strong>Thứ hai, <em>những bài đăng về thành công cá nhân có thể cung cấp kinh nghiệm và kiến thức thực tế cho người xem</em>.</strong> Người chia sẻ có thể giải thích rõ ràng những phương pháp hiệu quả và chiến lược hữu ích đằng sau thành tựu của mình. Họ cũng có thể kể lại những sai lầm và khó khăn từng gặp phải, giúp người khác tránh mắc phải những vấn đề tương tự trên chặng đường của họ. Nhờ đọc những chia sẻ chi tiết này, người xem có thể học hỏi các kỹ năng quý giá và phương pháp giải quyết vấn đề cho việc học hoặc công việc. Nhờ đó, mạng xã hội không chỉ là nơi ăn mừng cột mốc mà còn trở thành nguồn thông tin hữu ích cho sự phát triển cá nhân.\n\n<strong>Cuối cùng, <em>chia sẻ thành công cá nhân có thể góp phần xây dựng một cộng đồng trực tuyến tích cực và biết hỗ trợ lẫn nhau</em>.</strong> Những bài đăng tích cực tạo cơ hội ý nghĩa để bạn bè và người theo dõi gửi lời chúc mừng, động viên và ghi nhận thành quả của người khác. Những phản hồi tích cực như vậy giúp mỗi cá nhân cảm thấy được trân trọng và có thêm động lực tiếp tục cố gắng trong tương lai. Hơn nữa, những người có chung hoài bão có thể kết nối và hỗ trợ lẫn nhau trong quá trình học tập hoặc phát triển sự nghiệp. Điều này nuôi dưỡng một môi trường trực tuyến lành mạnh hướng tới khuyến khích sự tiến bộ thay vì chỉ tập trung vào sự cạnh tranh.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong>. Động lực mạnh mẽ, hướng dẫn thực tế và sự khích lệ lẫn nhau đều cho thấy giá trị tích cực của những bài đăng này. Vì vậy, mọi người nên tiếp tục chia sẻ thành tựu của mình một cách tinh tế để nâng đỡ và truyền cảm hứng cho cộng đồng trực tuyến.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Chia sẻ thành công trên mạng xã hội: Truyền cảm hứng hay tạo áp lực so sánh?",
+                    "summary": "Phân tích hai mặt của xu hướng chia sẻ thành tựu cá nhân trên Facebook, Instagram và LinkedIn đối với động lực học tập và tâm lý người trẻ.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Tuổi Trẻ",
+                    "title": "Tâm lý so sánh xã hội và cách sử dụng mạng xã hội lành mạnh của giới trẻ",
+                    "summary": "Các chuyên gia tâm lý chia sẻ cách tiếp nhận tích cực câu chuyện thành công trực tuyến đồng thời tránh áp lực đồng trang lứa và cảm giác tự ti.",
+                    "url": "https://tuoitre.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "BBC Future",
+                    "title": "How Social Media Comparisons Shape Motivation and Self-Esteem",
+                    "summary": "Examines why seeing achievements online can inspire personal growth in some users while triggering upward social comparison and stress in others.",
+                    "url": "https://www.bbc.com/future"
+                  },
+                  {
+                    "source": "Psychology Today",
+                    "title": "Inspiration Versus Inferiority in the Age of Online Success Stories",
+                    "summary": "Explores the difference between supportive online communities and unrealistic highlight reels on social networking platforms.",
+                    "url": "https://www.psychologytoday.com/"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "name": "HƯỚNG 02: PHẢN ĐỐI (DISAGREE)",
+            "tags": [
+              "[Opinion / Strongly Disagree]"
+            ],
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: TẠO RA SỰ SO SÁNH VÀ CẢM GIÁC THUA KÉM",
+                    "point_vi": "Những bài đăng về thành công cá nhân có thể khiến người xem cảm thấy thua kém người khác.",
+                    "point_en": "Posts about personal success can make viewers feel inferior to others.",
+                    "point_collocations": [
+                      {
+                        "en": "social comparison",
+                        "vi": "sự so sánh xã hội"
+                      },
+                      {
+                        "en": "feel inferior",
+                        "vi": "cảm thấy thua kém"
+                      }
+                    ],
+                    "evidence_vi": "Mọi người thường so sánh thành tích của bản thân với những gì người khác chia sẻ trên mạng xã hội. Họ có thể cảm thấy thất vọng khi nghĩ rằng bản thân không thành công bằng bạn bè. Điều này có thể làm giảm lòng tự tin và khiến họ nghi ngờ khả năng của bản thân.",
+                    "evidence_en": "People often compare their achievements with what others share on social media. They may feel disappointed when they think they are not as successful as their friends. This can reduce their self-confidence and make them doubt their abilities.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "compare achievements",
+                          "vi": "so sánh thành tích"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel disappointed",
+                          "vi": "cảm thấy thất vọng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "self-confidence",
+                          "vi": "sự tự tin"
+                        },
+                        {
+                          "en": "doubt one's abilities",
+                          "vi": "nghi ngờ khả năng của bản thân"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: TẠO RA NHỮNG KỲ VỌNG KHÔNG THỰC TẾ",
+                    "point_vi": "Những bài đăng về thành công có thể tạo ra những kỳ vọng không thực tế cho người xem.",
+                    "point_en": "Posts about success can create unrealistic expectations for viewers.",
+                    "point_collocations": [
+                      {
+                        "en": "unrealistic expectations",
+                        "vi": "kỳ vọng không thực tế"
+                      },
+                      {
+                        "en": "achieve success",
+                        "vi": "đạt được thành công"
+                      }
+                    ],
+                    "evidence_vi": "Người xem thường chỉ nhìn thấy những kết quả tốt đẹp mà không biết những khó khăn phía sau. Họ có thể nghĩ rằng thành công phải đến nhanh chóng và dễ dàng. Khi không đạt được kết quả như mong đợi, họ có thể cảm thấy thất vọng và mất động lực.",
+                    "evidence_en": "Viewers often see positive results without knowing the difficulties behind them. They may think that success should come quickly and easily. When they fail to achieve the expected results, they may feel disappointed and lose motivation.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "successful moments",
+                          "vi": "những khoảnh khắc thành công"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a false impression",
+                          "vi": "ấn tượng sai lệch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lose confidence",
+                          "vi": "mất tự tin"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: GÂY ÁP LỰC TÂM LÝ VÀ CĂNG THẲNG",
+                    "point_vi": "Việc nhìn thấy thành công của người khác có thể gây áp lực tâm lý cho người xem.",
+                    "point_en": "Seeing other people's success can create psychological pressure for viewers.",
+                    "point_collocations": [
+                      {
+                        "en": "psychological pressure",
+                        "vi": "áp lực tâm lý"
+                      },
+                      {
+                        "en": "pressure to succeed",
+                        "vi": "áp lực phải thành công"
+                      }
+                    ],
+                    "evidence_vi": "Một số người cảm thấy mình cũng phải đạt được những thành tựu tương tự. Họ có thể cố gắng quá sức để chứng minh rằng mình cũng thành công. Điều này có thể khiến họ căng thẳng và ít hài lòng với cuộc sống.",
+                    "evidence_en": "Some people feel that they also have to achieve similar things. They may push themselves too hard to prove that they are also successful. This can make them stressed and less satisfied with their lives.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "achieve similar accomplishments",
+                          "vi": "đạt được những thành tựu tương tự"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "push oneself too hard",
+                          "vi": "ép bản thân quá sức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "ongoing stress",
+                          "vi": "căng thẳng kéo dài"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 01: TẠO RA SỰ SO SÁNH VÀ CẢM GIÁC THUA KÉM",
+                    "point_vi": "Việc thường xuyên nhìn thấy thành công của người khác có thể khiến người xem hình thành thói quen so sánh xã hội và cảm thấy bản thân kém cỏi.",
+                    "point_en": "Frequently seeing other people's success can encourage social comparison and make viewers feel inadequate.",
+                    "point_collocations": [
+                      {
+                        "en": "social comparison",
+                        "vi": "sự so sánh xã hội"
+                      },
+                      {
+                        "en": "feel inadequate",
+                        "vi": "cảm thấy bản thân không đủ tốt"
+                      }
+                    ],
+                    "evidence_vi": "Người dùng có thể so sánh thành tích học tập, thu nhập hoặc sự nghiệp của mình với những hình ảnh thành công mà người khác đăng tải. Họ có thể cho rằng cuộc sống của người khác tốt đẹp hơn, trong khi bản thân chưa đạt được những mục tiêu tương tự. Những suy nghĩ này có thể làm giảm lòng tự trọng và khiến họ cảm thấy không hài lòng với cuộc sống hiện tại. Ví dụ, một sinh viên liên tục nhìn thấy bạn bè khoe học bổng hoặc công việc tốt có thể cảm thấy bản thân thất bại dù vẫn đang có những tiến bộ riêng.",
+                    "evidence_en": "Users may compare their academic achievements, income or careers with the successful images shared by others. They may believe that others have better lives while they have not achieved similar goals. These thoughts can lower their self-esteem and make them dissatisfied with their current lives. For example, a student who constantly sees friends posting about scholarships or good jobs may feel unsuccessful despite making personal progress.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "compare achievements",
+                          "vi": "so sánh thành tích"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "be dissatisfied with",
+                          "vi": "không hài lòng với"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "lower one's self-esteem",
+                          "vi": "làm giảm lòng tự trọng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "feel inferior",
+                          "vi": "cảm thấy thua kém"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 02: TẠO RA NHỮNG KỲ VỌNG KHÔNG THỰC TẾ",
+                    "point_vi": "Việc chỉ chia sẻ những thành tựu nổi bật có thể khiến người xem hình thành những kỳ vọng không thực tế về thành công.",
+                    "point_en": "Sharing only major achievements can lead viewers to develop unrealistic expectations about success.",
+                    "point_collocations": [
+                      {
+                        "en": "unrealistic expectations",
+                        "vi": "kỳ vọng không thực tế"
+                      },
+                      {
+                        "en": "a false impression",
+                        "vi": "ấn tượng sai lệch"
+                      }
+                    ],
+                    "evidence_vi": "Nhiều người thường đăng tải những khoảnh khắc thành công mà không đề cập đầy đủ đến quá trình dài và những thất bại trước đó. Điều này có thể khiến người xem hiểu lầm rằng người khác đạt được thành công trong thời gian ngắn mà không cần nhiều nỗ lực. Họ có thể đặt ra những mục tiêu quá cao so với khả năng hoặc hoàn cảnh hiện tại của mình. Khi thực tế không đáp ứng những kỳ vọng đó, họ có thể cảm thấy thất vọng và mất niềm tin vào bản thân.",
+                    "evidence_en": "Many people share successful moments without fully mentioning the long process and previous failures. This may give viewers the false impression that others achieve success quickly without much effort. They may set goals that are too high for their current abilities or circumstances. When reality does not meet these expectations, they may feel disappointed and lose confidence in themselves.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "successful moments",
+                          "vi": "những khoảnh khắc thành công"
+                        },
+                        {
+                          "en": "previous failures",
+                          "vi": "những thất bại trước đó"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "a false impression",
+                          "vi": "ấn tượng sai lệch"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "set high goals",
+                          "vi": "đặt mục tiêu cao"
+                        },
+                        {
+                          "en": "personal circumstances",
+                          "vi": "hoàn cảnh cá nhân"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "meet expectations",
+                          "vi": "đáp ứng kỳ vọng"
+                        },
+                        {
+                          "en": "lose confidence",
+                          "vi": "mất tự tin"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO PHẢN ĐỐI 03: GÂY ÁP LỰC TÂM LÝ VÀ CĂNG THẲNG",
+                    "point_vi": "Những bài đăng khoe thành tích có thể tạo ra áp lực phải thành công và ảnh hưởng tiêu cực đến sức khỏe tinh thần của người xem.",
+                    "point_en": "Posts showing personal achievements can create pressure to succeed and negatively affect viewers' mental health.",
+                    "point_collocations": [
+                      {
+                        "en": "pressure to succeed",
+                        "vi": "áp lực phải thành công"
+                      },
+                      {
+                        "en": "mental health",
+                        "vi": "sức khỏe tinh thần"
+                      }
+                    ],
+                    "evidence_vi": "Người xem có thể cảm thấy cần phải đạt được những thành tựu tương đương để không bị tụt lại phía sau bạn bè hoặc đồng nghiệp. Áp lực này có thể khiến họ làm việc hoặc học tập quá sức mà không quan tâm đầy đủ đến thời gian nghỉ ngơi. Họ có thể luôn lo lắng về việc mình chưa đạt được đủ thành công trong mắt người khác. Về lâu dài, tình trạng này có thể dẫn đến căng thẳng kéo dài và làm giảm chất lượng cuộc sống.",
+                    "evidence_en": "Viewers may feel the need to achieve similar accomplishments to avoid falling behind their friends or colleagues. This pressure may cause them to overwork or overstudy without paying enough attention to rest. They may constantly worry that they have not achieved enough success in the eyes of others. In the long term, this situation can lead to ongoing stress and reduce quality of life.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "achieve similar accomplishments",
+                          "vi": "đạt được những thành tựu tương tự"
+                        },
+                        {
+                          "en": "fall behind others",
+                          "vi": "tụt lại phía sau người khác"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "overwork",
+                          "vi": "làm việc quá sức"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "constantly worry about",
+                          "vi": "liên tục lo lắng về"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "ongoing stress",
+                          "vi": "căng thẳng kéo dài"
+                        },
+                        {
+                          "en": "quality of life",
+                          "vi": "chất lượng cuộc sống"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "social comparison",
+                  "vi": "sự so sánh xã hội",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "feel inferior",
+                  "vi": "cảm thấy thua kém",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "feel inadequate",
+                  "vi": "cảm thấy bản thân không đủ tốt",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "compare achievements",
+                  "vi": "so sánh thành tích",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "feel disappointed",
+                  "vi": "cảm thấy thất vọng",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "self-confidence",
+                  "vi": "sự tự tin",
+                  "type": "Danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "unrealistic expectations",
+                  "vi": "kỳ vọng không thực tế",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "successful moments",
+                  "vi": "những khoảnh khắc thành công",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "previous failures",
+                  "vi": "những thất bại trước đó",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "achieve success",
+                  "vi": "đạt được thành công",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "a false impression",
+                  "vi": "ấn tượng sai lệch",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "set high goals",
+                  "vi": "đặt mục tiêu cao",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "psychological pressure",
+                  "vi": "áp lực tâm lý",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "mental health",
+                  "vi": "sức khỏe tinh thần",
+                  "type": "Cụm danh từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "pressure to succeed",
+                  "vi": "áp lực phải thành công",
+                  "type": "Cụm danh từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "achieve similar accomplishments",
+                  "vi": "đạt được những thành tựu tương tự",
+                  "type": "Cụm động từ",
+                  "level": "B2"
+                },
+                {
+                  "en": "fall behind others",
+                  "vi": "tụt lại phía sau người khác",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                },
+                {
+                  "en": "push oneself too hard",
+                  "vi": "ép bản thân quá sức",
+                  "type": "Cụm động từ",
+                  "level": "B1"
+                }
+              ],
+              "vocab_step": {
+                "single_words": [
+                  {
+                    "word": "inferior",
+                    "ipa": "/ɪnˈfɪəriər/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "thua kém, thấp kém hơn",
+                    "example_en": "Seeing polished success posts every day can make viewers feel inferior.",
+                    "example_vi": "Nhìn thấy các bài đăng thành công bóng bẩy mỗi ngày có thể khiến người xem cảm thấy thua kém.",
+                    "word_family": [
+                      {
+                        "word": "inferiority",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "inadequate",
+                    "ipa": "/ɪnˈædɪkwət/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "không đủ tốt, kém cỏi",
+                    "example_en": "Constant social comparison often makes young users feel inadequate.",
+                    "example_vi": "Sự so sánh xã hội liên tục thường khiến người dùng trẻ cảm thấy bản thân không đủ tốt.",
+                    "word_family": [
+                      {
+                        "word": "inadequacy",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "comparison",
+                    "ipa": "/kəmˈpærɪsn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "sự so sánh",
+                    "example_en": "Unhealthy online comparison harms people's happiness and confidence.",
+                    "example_vi": "Sự so sánh thiếu lành mạnh trên mạng gây hại cho hạnh phúc và sự tự tin của con người.",
+                    "word_family": [
+                      {
+                        "word": "compare",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "disappointed",
+                    "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+                    "pos": "adj",
+                    "level": "B1",
+                    "vi": "thất vọng",
+                    "example_en": "Students may feel disappointed when they compare grades with top peers.",
+                    "example_vi": "Sinh viên có thể cảm thấy thất vọng khi so sánh điểm số với những bạn xuất sắc.",
+                    "word_family": [
+                      {
+                        "word": "disappointment",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "disappoint",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "doubt",
+                    "ipa": "/daʊt/",
+                    "pos": "v",
+                    "level": "B1",
+                    "vi": "nghi ngờ",
+                    "example_en": "Seeing boastful updates can make young workers doubt their abilities.",
+                    "example_vi": "Nhìn thấy các bài đăng khoe khoang có thể khiến người đi làm trẻ nghi ngờ khả năng của mình.",
+                    "word_family": [
+                      {
+                        "word": "doubtful",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "dissatisfied",
+                    "ipa": "/dɪsˈsætɪsfaɪd/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "không hài lòng",
+                    "example_en": "Scrolling through luxury lifestyles leaves many viewers dissatisfied with life.",
+                    "example_vi": "Lướt xem những lối sống xa hoa khiến nhiều người xem không hài lòng với cuộc sống.",
+                    "word_family": [
+                      {
+                        "word": "dissatisfaction",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "satisfied",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "unrealistic",
+                    "ipa": "/ˌʌnrɪəˈlɪstɪk/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "không thực tế",
+                    "example_en": "Selective online posts often create unrealistic expectations about success.",
+                    "example_vi": "Những bài đăng chọn lọc trên mạng thường tạo ra kỳ vọng không thực tế về thành công.",
+                    "word_family": [
+                      {
+                        "word": "realistic",
+                        "pos": "adj"
+                      },
+                      {
+                        "word": "reality",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "expectation",
+                    "ipa": "/ˌekspekˈteɪʃn/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "kỳ vọng, sự mong đợi",
+                    "example_en": "When reality does not match high expectations, people lose confidence.",
+                    "example_vi": "Khi thực tế không khớp với kỳ vọng cao, mọi người dễ mất tự tin.",
+                    "word_family": [
+                      {
+                        "word": "expect",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "expected",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "failure",
+                    "ipa": "/ˈfeɪljər/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "sự thất bại",
+                    "example_en": "Social media users rarely mention their previous failures behind a win.",
+                    "example_vi": "Người dùng mạng xã hội hiếm khi nhắc đến những thất bại trước đó đằng sau một chiến thắng.",
+                    "word_family": [
+                      {
+                        "word": "fail",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "impression",
+                    "ipa": "/ɪmˈpreʃn/",
+                    "pos": "n",
+                    "level": "B1",
+                    "vi": "ấn tượng",
+                    "example_en": "Highlight posts give viewers a false impression of effortless success.",
+                    "example_vi": "Các bài đăng khoe thành tích mang lại cho người xem ấn tượng sai lệch về thành công dễ dàng.",
+                    "word_family": [
+                      {
+                        "word": "impress",
+                        "pos": "v"
+                      },
+                      {
+                        "word": "impressive",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "circumstance",
+                    "ipa": "/ˈsɜːkəmstəns/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "hoàn cảnh, điều kiện",
+                    "example_en": "Every learner has different abilities and personal circumstances.",
+                    "example_vi": "Mỗi người học đều có năng lực và hoàn cảnh cá nhân khác nhau.",
+                    "word_family": []
+                  },
+                  {
+                    "word": "psychological",
+                    "ipa": "/ˌsaɪkəˈlɒdʒɪkl/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "thuộc về tâm lý",
+                    "example_en": "Frequent achievement posts can cause heavy psychological pressure.",
+                    "example_vi": "Những bài đăng thành tích dày đặc có thể gây ra áp lực tâm lý nặng nề.",
+                    "word_family": [
+                      {
+                        "word": "psychology",
+                        "pos": "n"
+                      },
+                      {
+                        "word": "psychologist",
+                        "pos": "n"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "accomplishment",
+                    "ipa": "/əˈkʌmplɪʃmənt/",
+                    "pos": "n",
+                    "level": "B2",
+                    "vi": "thành tựu, thành quả",
+                    "example_en": "Young adults feel stressed when trying to match every peer accomplishment.",
+                    "example_vi": "Người trẻ cảm thấy căng thẳng khi cố gắng đạt mọi thành tựu như bạn bè.",
+                    "word_family": [
+                      {
+                        "word": "accomplish",
+                        "pos": "v"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "overwork",
+                    "ipa": "/ˌəʊvəˈwɜːk/",
+                    "pos": "v",
+                    "level": "B2",
+                    "vi": "làm việc quá sức",
+                    "example_en": "Peer pressure can push ambitious employees to overwork without rest.",
+                    "example_vi": "Áp lực đồng trang lứa có thể đẩy nhân viên tham vọng làm việc quá sức mà không nghỉ ngơi.",
+                    "word_family": [
+                      {
+                        "word": "overworked",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "constantly",
+                    "ipa": "/ˈkɒnstəntli/",
+                    "pos": "adv",
+                    "level": "B2",
+                    "vi": "liên tục, không ngừng",
+                    "example_en": "Some students constantly worry about falling behind their classmates.",
+                    "example_vi": "Một số sinh viên liên tục lo lắng về việc bị tụt lại phía sau bạn cùng lớp.",
+                    "word_family": [
+                      {
+                        "word": "constant",
+                        "pos": "adj"
+                      }
+                    ]
+                  },
+                  {
+                    "word": "ongoing",
+                    "ipa": "/ˈɒnɡəʊɪŋ/",
+                    "pos": "adj",
+                    "level": "B2",
+                    "vi": "kéo dài, đang tiếp diễn",
+                    "example_en": "Ongoing stress from online comparison lowers overall quality of life.",
+                    "example_vi": "Căng thẳng kéo dài từ sự so sánh trực tuyến làm giảm chất lượng cuộc sống nói chung.",
+                    "word_family": []
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree_reason_1",
+                    "badge": "LÝ DO PHẢN ĐỐI 01",
+                    "theme": "Tạo ra sự so sánh và cảm giác thua kém",
+                    "color": "rose",
+                    "cards": [
+                      {
+                        "en": "social comparison",
+                        "vi": "sự so sánh xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Frequent success posts easily encourage unhealthy social comparison.",
+                        "example_vi": "Những bài đăng thành công thường xuyên dễ khuyến khích sự so sánh xã hội thiếu lành mạnh."
+                      },
+                      {
+                        "en": "feel inferior",
+                        "vi": "cảm thấy thua kém",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Some viewers feel inferior after scrolling through friends' achievements.",
+                        "example_vi": "Một số người xem cảm thấy thua kém sau khi lướt xem thành tích của bạn bè."
+                      },
+                      {
+                        "en": "feel inadequate",
+                        "vi": "cảm thấy bản thân không đủ tốt",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Comparing personal income with online images makes users feel inadequate.",
+                        "example_vi": "So sánh thu nhập cá nhân với hình ảnh trên mạng khiến người dùng cảm thấy bản thân không đủ tốt."
+                      },
+                      {
+                        "en": "compare achievements",
+                        "vi": "so sánh thành tích",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Young people often compare achievements with friends on social media.",
+                        "example_vi": "Người trẻ thường so sánh thành tích với bạn bè trên mạng xã hội."
+                      },
+                      {
+                        "en": "feel disappointed",
+                        "vi": "cảm thấy thất vọng",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Users may feel disappointed when their own progress seems slower.",
+                        "example_vi": "Người dùng có thể cảm thấy thất vọng khi sự tiến bộ của bản thân có vẻ chậm hơn."
+                      },
+                      {
+                        "en": "self-confidence",
+                        "vi": "sự tự tin",
+                        "type": "Danh từ",
+                        "level": "B1",
+                        "example_en": "Negative self-comparison can steadily reduce a student's self-confidence.",
+                        "example_vi": "Việc tự so sánh tiêu cực có thể làm giảm dần sự tự tin của một học sinh."
+                      },
+                      {
+                        "en": "doubt one's abilities",
+                        "vi": "nghi ngờ khả năng của bản thân",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Feeling behind peers can make people doubt their abilities.",
+                        "example_vi": "Cảm giác tụt lại phía sau bạn bè có thể khiến mọi người nghi ngờ khả năng của bản thân."
+                      },
+                      {
+                        "en": "lower one's self-esteem",
+                        "vi": "làm giảm lòng tự trọng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Constant upward comparison can lower people's self-esteem over time.",
+                        "example_vi": "Việc so sánh liên tục có thể làm giảm lòng tự trọng của con người theo thời gian."
+                      },
+                      {
+                        "en": "be dissatisfied with",
+                        "vi": "không hài lòng với",
+                        "type": "Cụm tính từ",
+                        "level": "B2",
+                        "example_en": "Many social media users become dissatisfied with their current lives.",
+                        "example_vi": "Nhiều người dùng mạng xã hội trở nên không hài lòng với cuộc sống hiện tại của họ."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_2",
+                    "badge": "LÝ DO PHẢN ĐỐI 02",
+                    "theme": "Tạo ra những kỳ vọng không thực tế",
+                    "color": "orange",
+                    "cards": [
+                      {
+                        "en": "unrealistic expectations",
+                        "vi": "kỳ vọng không thực tế",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Highlighting only major wins creates unrealistic expectations for viewers.",
+                        "example_vi": "Chỉ nhấn mạnh những chiến thắng lớn tạo ra kỳ vọng không thực tế cho người xem."
+                      },
+                      {
+                        "en": "successful moments",
+                        "vi": "những khoảnh khắc thành công",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Most profiles display only successful moments rather than daily struggles.",
+                        "example_vi": "Hầu hết trang cá nhân chỉ hiển thị những khoảnh khắc thành công thay vì những vất vả hằng ngày."
+                      },
+                      {
+                        "en": "previous failures",
+                        "vi": "những thất bại trước đó",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "People rarely talk openly about their previous failures on social media.",
+                        "example_vi": "Mọi người hiếm khi nói cởi mở về những thất bại trước đó trên mạng xã hội."
+                      },
+                      {
+                        "en": "achieve success",
+                        "vi": "đạt được thành công",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Viewers may believe others achieve success quickly without much effort.",
+                        "example_vi": "Người xem có thể tin rằng người khác đạt được thành công nhanh chóng mà không cần nhiều nỗ lực."
+                      },
+                      {
+                        "en": "a false impression",
+                        "vi": "ấn tượng sai lệch",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Curated timelines give young people a false impression of real life.",
+                        "example_vi": "Những trang cá nhân được chọn lọc mang lại cho người trẻ ấn tượng sai lệch về cuộc sống thực."
+                      },
+                      {
+                        "en": "set high goals",
+                        "vi": "đặt mục tiêu cao",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Some viewers set high goals without considering their own pace.",
+                        "example_vi": "Một số người xem đặt mục tiêu cao mà không cân nhắc nhịp độ riêng của mình."
+                      },
+                      {
+                        "en": "current abilities",
+                        "vi": "khả năng hiện tại",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Unrealistic plans often go beyond a person's current abilities.",
+                        "example_vi": "Những kế hoạch thiếu thực tế thường vượt quá khả năng hiện tại của một người."
+                      },
+                      {
+                        "en": "personal circumstances",
+                        "vi": "hoàn cảnh cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Online stories rarely reflect differences in personal circumstances.",
+                        "example_vi": "Những câu chuyện trực tuyến hiếm khi phản ánh sự khác biệt về hoàn cảnh cá nhân."
+                      },
+                      {
+                        "en": "meet expectations",
+                        "vi": "đáp ứng kỳ vọng",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "People feel discouraged when real results fail to meet expectations.",
+                        "example_vi": "Mọi người cảm thấy nản lòng khi kết quả thực tế không đáp ứng kỳ vọng."
+                      },
+                      {
+                        "en": "lose confidence",
+                        "vi": "mất tự tin",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Repeated disappointment can cause young learners to lose confidence.",
+                        "example_vi": "Sự thất vọng lặp đi lặp lại có thể khiến người học trẻ mất tự tin."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "disagree_reason_3",
+                    "badge": "LÝ DO PHẢN ĐỐI 03",
+                    "theme": "Gây áp lực tâm lý và căng thẳng",
+                    "color": "cyan",
+                    "cards": [
+                      {
+                        "en": "psychological pressure",
+                        "vi": "áp lực tâm lý",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Watching peers celebrate wins daily creates heavy psychological pressure.",
+                        "example_vi": "Chứng kiến bạn bè ăn mừng thành công hằng ngày tạo ra áp lực tâm lý nặng nề."
+                      },
+                      {
+                        "en": "mental health",
+                        "vi": "sức khỏe tinh thần",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Constant online pressure can negatively affect viewers' mental health.",
+                        "example_vi": "Áp lực trực tuyến liên tục có thể ảnh hưởng tiêu cực đến sức khỏe tinh thần của người xem."
+                      },
+                      {
+                        "en": "pressure to succeed",
+                        "vi": "áp lực phải thành công",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Social media increases the pressure to succeed at a very young age.",
+                        "example_vi": "Mạng xã hội làm gia tăng áp lực phải thành công ở độ tuổi rất trẻ."
+                      },
+                      {
+                        "en": "achieve similar accomplishments",
+                        "vi": "đạt được những thành tựu tương tự",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Many graduates feel forced to achieve similar accomplishments as friends.",
+                        "example_vi": "Nhiều sinh viên mới tốt nghiệp cảm thấy buộc phải đạt được những thành tựu tương tự bạn bè."
+                      },
+                      {
+                        "en": "fall behind others",
+                        "vi": "tụt lại phía sau người khác",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Young adults fear they will fall behind others in their careers.",
+                        "example_vi": "Người trẻ lo sợ mình sẽ tụt lại phía sau người khác trong sự nghiệp."
+                      },
+                      {
+                        "en": "push oneself too hard",
+                        "vi": "ép bản thân quá sức",
+                        "type": "Cụm động từ",
+                        "level": "B1",
+                        "example_en": "Some students push themselves too hard to prove their worth.",
+                        "example_vi": "Một số sinh viên ép bản thân quá sức để chứng minh giá trị của mình."
+                      },
+                      {
+                        "en": "overwork",
+                        "vi": "làm việc quá sức",
+                        "type": "Động từ",
+                        "level": "B2",
+                        "example_en": "Stressful competition makes many employees overwork and skip rest.",
+                        "example_vi": "Sự cạnh tranh căng thẳng khiến nhiều nhân viên làm việc quá sức và bỏ qua thời gian nghỉ ngơi."
+                      },
+                      {
+                        "en": "constantly worry about",
+                        "vi": "liên tục lo lắng về",
+                        "type": "Cụm động từ",
+                        "level": "B2",
+                        "example_en": "Anxious users constantly worry about not looking successful enough.",
+                        "example_vi": "Những người dùng lo âu liên tục lo lắng về việc trông chưa đủ thành công."
+                      },
+                      {
+                        "en": "ongoing stress",
+                        "vi": "căng thẳng kéo dài",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Unhealthy social media habits can lead to ongoing stress and burnout.",
+                        "example_vi": "Thói quen dùng mạng xã hội thiếu lành mạnh có thể dẫn đến căng thẳng kéo dài và kiệt sức."
+                      },
+                      {
+                        "en": "quality of life",
+                        "vi": "chất lượng cuộc sống",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Chronic anxiety reduces people's happiness and overall quality of life.",
+                        "example_vi": "Sự lo âu kéo dài làm giảm hạnh phúc và chất lượng cuộc sống nói chung của con người."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "general_social_success",
+                    "badge": "TỪ VỰNG CHUNG",
+                    "theme": "Từ vựng chung cho chủ đề Sharing Personal Success on Social Media",
+                    "color": "indigo",
+                    "cards": [
+                      {
+                        "en": "personal success",
+                        "vi": "thành công cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Many young users share their personal success on social media platforms.",
+                        "example_vi": "Nhiều người dùng trẻ chia sẻ thành công cá nhân trên các nền tảng mạng xã hội."
+                      },
+                      {
+                        "en": "social media platforms",
+                        "vi": "các nền tảng mạng xã hội",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Social media platforms allow people to post updates about work and study.",
+                        "example_vi": "Các nền tảng mạng xã hội cho phép mọi người đăng cập nhật về công việc và học tập."
+                      },
+                      {
+                        "en": "personal milestones",
+                        "vi": "những cột mốc cá nhân",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Graduating from university is one of the most shared personal milestones online.",
+                        "example_vi": "Tốt nghiệp đại học là một trong những cột mốc cá nhân được chia sẻ nhiều nhất trực tuyến."
+                      },
+                      {
+                        "en": "academic achievements",
+                        "vi": "thành tích học tập",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Students often post about their academic achievements and scholarships.",
+                        "example_vi": "Sinh viên thường đăng bài về thành tích học tập và học bổng của mình."
+                      },
+                      {
+                        "en": "career progress",
+                        "vi": "sự thăng tiến nghề nghiệp",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Professionals frequently share updates about their career progress online.",
+                        "example_vi": "Người đi làm thường xuyên chia sẻ cập nhật về sự thăng tiến nghề nghiệp trực tuyến."
+                      },
+                      {
+                        "en": "success stories",
+                        "vi": "những câu chuyện thành công",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Reading real success stories can encourage learners to stay determined.",
+                        "example_vi": "Đọc những câu chuyện thành công thực tế có thể khuyến khích người học giữ vững quyết tâm."
+                      },
+                      {
+                        "en": "online viewers",
+                        "vi": "người xem trực tuyến",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Online viewers react differently to posts about achievements.",
+                        "example_vi": "Người xem trực tuyến phản ứng khác nhau trước những bài đăng về thành tựu."
+                      },
+                      {
+                        "en": "positive impact",
+                        "vi": "tác động tích cực",
+                        "type": "Cụm danh từ",
+                        "level": "B1",
+                        "example_en": "Honest posts about hard work can have a positive impact on young people.",
+                        "example_vi": "Những bài đăng chân thực về sự nỗ lực có thể mang lại tác động tích cực cho giới trẻ."
+                      },
+                      {
+                        "en": "negative emotions",
+                        "vi": "cảm xúc tiêu cực",
+                        "type": "Cụm danh từ",
+                        "level": "B2",
+                        "example_en": "Constant comparison online can trigger negative emotions and anxiety.",
+                        "example_vi": "Việc so sánh liên tục trên mạng có thể khơi dậy cảm xúc tiêu cực và lo âu."
+                      },
+                      {
+                        "en": "self-esteem",
+                        "vi": "lòng tự trọng",
+                        "type": "Danh từ",
+                        "level": "B2",
+                        "example_en": "Healthy social media habits help users protect their self-esteem.",
+                        "example_vi": "Thói quen sử dụng mạng xã hội lành mạnh giúp người dùng bảo vệ lòng tự trọng."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that <em>posts about personal success can make viewers feel inferior to others</em>.</strong> First, people often compare their own achievements with what others share on social media. In addition, they may feel disappointed when they think they are not as successful as their friends. As a result, this can reduce their self-confidence and make them doubt their abilities.\n\n<strong>Another important reason is that <em>posts about success can create unrealistic expectations for viewers</em>.</strong> Specifically, viewers often see only positive results without knowing the hard difficulties behind them. Moreover, they may think that success should come quickly and easily in real life. Therefore, when they fail to achieve the expected results, they may feel deeply disappointed and lose motivation.\n\n<strong>A further reason supporting my viewpoint is that <em>seeing other people's success can create psychological pressure for viewers</em>.</strong> For example, some people feel that they also have to achieve similar things in study or work. Furthermore, they may push themselves too hard to prove that they are also successful. Consequently, this pressure can make them stressed and less satisfied with their daily lives.\n\nIn conclusion, I strongly disagree with the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, social media users should be careful about comparison and focus on their own steady progress.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với ý kiến này là <em>những bài đăng về thành công cá nhân có thể khiến người xem cảm thấy thua kém người khác</em>.</strong> Trước hết, mọi người thường so sánh thành tích của bản thân với những gì người khác chia sẻ trên mạng xã hội. Ngoài ra, họ có thể cảm thấy thất vọng khi nghĩ rằng bản thân không thành công bằng bạn bè. Kết quả là điều này có thể làm giảm lòng tự tin và khiến họ nghi ngờ khả năng của bản thân.\n\n<strong>Một lý do quan trọng khác là <em>những bài đăng về thành công có thể tạo ra những kỳ vọng không thực tế cho người xem</em>.</strong> Cụ thể, người xem thường chỉ nhìn thấy những kết quả tốt đẹp mà không biết những khó khăn vất vả phía sau. Hơn nữa, họ có thể nghĩ rằng thành công phải đến nhanh chóng và dễ dàng trong cuộc sống thực. Vì vậy, khi không đạt được kết quả như mong đợi, họ có thể cảm thấy rất thất vọng và mất động lực.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>việc nhìn thấy thành công của người khác có thể gây áp lực tâm lý cho người xem</em>.</strong> Chẳng hạn, một số người cảm thấy mình cũng phải đạt được những thành tựu tương tự trong học tập hoặc công việc. Bên cạnh đó, họ có thể cố gắng quá sức để chứng minh rằng mình cũng thành công. Do đó, áp lực này có thể khiến họ căng thẳng và ít hài lòng với cuộc sống hằng ngày.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong>. Những lý do trên giải thích rõ ràng vì sao tôi phản đối quan điểm này. Vì vậy, người dùng mạng xã hội nên cẩn trọng trước sự so sánh và tập trung vào sự tiến bộ vững vàng của chính mình.",
+              "sample_b2": "Nowadays, the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong> has sparked widespread debate. From my perspective, I strongly disagree with this viewpoint because constant exposure to online achievements tends to trigger social comparison, create unrealistic expectations, and cause serious psychological pressure. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>frequently seeing other people's success can encourage social comparison and make viewers feel inadequate</em>.</strong> Users often compare their academic achievements, income, or careers with the polished images shared by others online. Over time, they may believe that others enjoy far better lives while they have not reached similar milestones. Such negative thoughts can gradually lower their self-esteem and leave them dissatisfied with their current lives. For example, when a student constantly sees friends posting about scholarships or good jobs, they may feel unsuccessful despite making meaningful personal progress.\n\n<strong>Secondly, <em>sharing only major achievements can lead viewers to develop unrealistic expectations about success</em>.</strong> Many people post their most successful moments without fully mentioning the long process and previous failures behind them. This selective sharing gives viewers a false impression that others achieve success quickly without much effort. Consequently, young people may set overly high goals beyond their current abilities or personal circumstances. When reality fails to meet these expectations, they often feel discouraged and lose confidence in themselves.\n\n<strong>Finally, <em>posts showing personal achievements can create pressure to succeed and negatively affect viewers' mental health</em>.</strong> Viewers may feel compelled to achieve similar accomplishments to avoid falling behind their friends or colleagues. This intense pressure often causes them to overwork or overstudy without paying enough attention to rest and recovery. They may also constantly worry about not looking successful enough in the eyes of others. In the long term, this situation can lead to ongoing stress and noticeably reduce overall quality of life.\n\nIn conclusion, I strongly disagree with the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong>. Unhealthy comparison, unrealistic standards, and lasting mental strain clearly outweigh any brief motivation. Therefore, users should approach online achievement posts with balance and avoid measuring their self-worth against curated profiles.",
+              "translation_b2": "Ngày nay, quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong> đã làm dấy lên nhiều tranh luận rộng rãi. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với góc nhìn này vì việc tiếp xúc thường xuyên với các thành tựu trực tuyến dễ kích hoạt sự so sánh xã hội, tạo ra những kỳ vọng không thực tế và gây áp lực tâm lý nghiêm trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>việc thường xuyên nhìn thấy thành công của người khác có thể khiến người xem hình thành thói quen so sánh xã hội và cảm thấy bản thân kém cỏi</em>.</strong> Người dùng thường so sánh thành tích học tập, thu nhập hoặc sự nghiệp của mình với những hình ảnh bóng bẩy mà người khác đăng tải trên mạng. Theo thời gian, họ có thể tin rằng người khác có cuộc sống tốt đẹp hơn nhiều trong khi bản thân chưa đạt được những cột mốc tương tự. Những suy nghĩ tiêu cực như vậy có thể dần làm giảm lòng tự trọng và khiến họ không hài lòng với cuộc sống hiện tại. Ví dụ, khi một sinh viên liên tục nhìn thấy bạn bè đăng về học bổng hoặc công việc tốt, họ có thể cảm thấy bản thân thất bại dù vẫn đang đạt được những tiến bộ cá nhân ý nghĩa.\n\n<strong>Thứ hai, <em>việc chỉ chia sẻ những thành tựu nổi bật có thể khiến người xem hình thành những kỳ vọng không thực tế về thành công</em>.</strong> Nhiều người đăng tải những khoảnh khắc thành công nhất của mình mà không đề cập đầy đủ đến quá trình dài và những thất bại trước đó. Cách chia sẻ chọn lọc này mang lại cho người xem ấn tượng sai lệch rằng người khác đạt được thành công nhanh chóng mà không cần nhiều nỗ lực. Do đó, người trẻ có thể đặt ra những mục tiêu quá cao vượt quá khả năng hiện tại hoặc hoàn cảnh cá nhân. Khi thực tế không đáp ứng được những kỳ vọng đó, họ thường cảm thấy nản lòng và mất niềm tin vào bản thân.\n\n<strong>Cuối cùng, <em>những bài đăng khoe thành tích có thể tạo ra áp lực phải thành công và ảnh hưởng tiêu cực đến sức khỏe tinh thần của người xem</em>.</strong> Người xem có thể cảm thấy bị thúc ép phải đạt được những thành tựu tương đương để không bị tụt lại phía sau bạn bè hoặc đồng nghiệp. Áp lực lớn này thường khiến họ làm việc hoặc học tập quá sức mà không quan tâm đầy đủ đến việc nghỉ ngơi và hồi phục. Họ cũng có thể liên tục lo lắng về việc trông chưa đủ thành công trong mắt người khác. Về lâu dài, tình trạng này có thể dẫn đến căng thẳng kéo dài và làm giảm rõ rệt chất lượng cuộc sống nói chung.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong>. Sự so sánh thiếu lành mạnh, những tiêu chuẩn thiếu thực tế và căng thẳng tinh thần kéo dài rõ ràng lớn hơn động lực nhất thời. Vì vậy, người dùng nên tiếp nhận các bài đăng thành tích trực tuyến một cách cân bằng và tránh đo lường giá trị bản thân dựa trên những trang cá nhân đã qua chọn lọc.",
+              "reference_articles": {
+                "vi": [
+                  {
+                    "source": "VnExpress",
+                    "title": "Chia sẻ thành công trên mạng xã hội: Truyền cảm hứng hay tạo áp lực so sánh?",
+                    "summary": "Phân tích hai mặt của xu hướng chia sẻ thành tựu cá nhân trên Facebook, Instagram và LinkedIn đối với động lực học tập và tâm lý người trẻ.",
+                    "url": "https://vnexpress.net/"
+                  },
+                  {
+                    "source": "Tuổi Trẻ",
+                    "title": "Tâm lý so sánh xã hội và cách sử dụng mạng xã hội lành mạnh của giới trẻ",
+                    "summary": "Các chuyên gia tâm lý chia sẻ cách tiếp nhận tích cực câu chuyện thành công trực tuyến đồng thời tránh áp lực đồng trang lứa và cảm giác tự ti.",
+                    "url": "https://tuoitre.vn/"
+                  }
+                ],
+                "en": [
+                  {
+                    "source": "BBC Future",
+                    "title": "How Social Media Comparisons Shape Motivation and Self-Esteem",
+                    "summary": "Examines why seeing achievements online can inspire personal growth in some users while triggering upward social comparison and stress in others.",
+                    "url": "https://www.bbc.com/future"
+                  },
+                  {
+                    "source": "Psychology Today",
+                    "title": "Inspiration Versus Inferiority in the Age of Online Success Stories",
+                    "summary": "Explores the difference between supportive online communities and unrealistic highlight reels on social networking platforms.",
+                    "url": "https://www.psychologytoday.com/"
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: THÚC ĐẨY NGƯỜI KHÁC ĐẠT ĐƯỢC MỤC TIÊU",
+                "point_vi": "Những câu chuyện thành công trên mạng xã hội có thể tạo động lực cho người khác theo đuổi mục tiêu của họ.",
+                "point_en": "Success stories on social media can motivate others to pursue their goals.",
+                "point_collocations": [
+                  {
+                    "en": "motivate others",
+                    "vi": "thúc đẩy người khác"
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu"
+                  }
+                ],
+                "evidence_vi": "Người xem có thể cảm thấy có thêm động lực khi thấy người khác đạt được thành công. Những thành tựu này có thể khuyến khích họ cố gắng hơn trong học tập và công việc. Họ có thể đặt ra những mục tiêu cụ thể và nỗ lực để đạt được chúng.",
+                "evidence_en": "Viewers may feel more motivated when they see others achieve success. These achievements can encourage them to work harder in their studies and jobs. They can set specific goals and make efforts to achieve them.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "achieve success",
+                      "vi": "đạt được thành công"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "work harder",
+                      "vi": "cố gắng hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "set specific goals",
+                      "vi": "đặt ra mục tiêu cụ thể"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: CHIA SẺ KINH NGHIỆM VÀ LỜI KHUYÊN HỮU ÍCH",
+                "point_vi": "Việc chia sẻ thành công giúp mọi người học hỏi kinh nghiệm từ người khác.",
+                "point_en": "Sharing success helps people learn from others' experiences.",
+                "point_collocations": [
+                  {
+                    "en": "share experiences",
+                    "vi": "chia sẻ kinh nghiệm"
+                  },
+                  {
+                    "en": "learn from others",
+                    "vi": "học hỏi từ người khác"
+                  }
+                ],
+                "evidence_vi": "Người thành công có thể chia sẻ những phương pháp học tập hoặc làm việc hiệu quả. Người xem có thể học được những kỹ năng mới từ những chia sẻ này. Họ có thể áp dụng những kinh nghiệm phù hợp để cải thiện kết quả của bản thân.",
+                "evidence_en": "Successful people can share effective study or working methods. Viewers can learn new skills from these posts. They can apply suitable experiences to improve their own results.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "effective methods",
+                      "vi": "phương pháp hiệu quả"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "learn from others",
+                      "vi": "học hỏi từ người khác"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal development",
+                      "vi": "phát triển bản thân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: XÂY DỰNG CỘNG ĐỒNG TRỰC TUYẾN TÍCH CỰC VÀ HỖ TRỢ LẪN NHAU",
+                "point_vi": "Việc chia sẻ thành công có thể tạo ra một môi trường trực tuyến tích cực.",
+                "point_en": "Sharing success can create a positive online environment.",
+                "point_collocations": [
+                  {
+                    "en": "positive online environment",
+                    "vi": "môi trường trực tuyến tích cực"
+                  },
+                  {
+                    "en": "supportive community",
+                    "vi": "cộng đồng hỗ trợ lẫn nhau"
+                  }
+                ],
+                "evidence_vi": "Bạn bè và người theo dõi có thể gửi lời chúc mừng khi ai đó đạt được thành tựu. Những lời động viên giúp người chia sẻ cảm thấy được quan tâm và ủng hộ. Mọi người có thể cùng nhau chia sẻ niềm vui và xây dựng những mối quan hệ tích cực.",
+                "evidence_en": "Friends and followers can send congratulations when someone achieves something. Encouraging comments make people feel cared for and supported. People can share happiness and build positive relationships.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "send congratulations",
+                      "vi": "gửi lời chúc mừng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "encouraging comments",
+                      "vi": "những bình luận động viên"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "support each other",
+                      "vi": "hỗ trợ lẫn nhau"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO ĐỒNG Ý 01: THÚC ĐẨY NGƯỜI KHÁC ĐẠT ĐƯỢC MỤC TIÊU",
+                "point_vi": "Việc chia sẻ thành công cá nhân có thể thúc đẩy người khác nỗ lực để đạt được những mục tiêu của riêng mình.",
+                "point_en": "Sharing personal success can encourage others to make greater efforts to achieve their own goals.",
+                "point_collocations": [
+                  {
+                    "en": "make greater efforts",
+                    "vi": "nỗ lực nhiều hơn"
+                  },
+                  {
+                    "en": "inspire others",
+                    "vi": "truyền cảm hứng cho người khác"
+                  }
+                ],
+                "evidence_vi": "Những thành tựu thực tế có thể chứng minh rằng sự cố gắng và kiên trì có thể mang lại kết quả tích cực. Người xem có thể cảm thấy có thêm động lực để vượt qua khó khăn thay vì dễ dàng từ bỏ mục tiêu. Những câu chuyện thành công có thể khuyến khích mọi người đặt ra các mục tiêu cao hơn và chủ động cải thiện bản thân. Ví dụ, một sinh viên chia sẻ quá trình đạt học bổng có thể truyền cảm hứng cho những sinh viên khác cố gắng học tập tốt hơn.",
+                "evidence_en": "Real achievements can show that hard work and persistence can lead to positive results. Viewers may feel more motivated to overcome difficulties instead of giving up on their goals easily. Success stories can encourage people to set higher goals and actively improve themselves. For example, a student who shares their journey to winning a scholarship may inspire others to study harder.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "hard work and persistence",
+                      "vi": "sự chăm chỉ và kiên trì"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "overcome difficulties",
+                      "vi": "vượt qua khó khăn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "improve oneself",
+                      "vi": "cải thiện bản thân"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "inspire others",
+                      "vi": "truyền cảm hứng cho người khác"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 02: CHIA SẺ KINH NGHIỆM VÀ LỜI KHUYÊN HỮU ÍCH",
+                "point_vi": "Những bài đăng về thành công cá nhân có thể cung cấp kinh nghiệm và kiến thức thực tế cho người xem.",
+                "point_en": "Posts about personal success can provide viewers with practical experience and knowledge.",
+                "point_collocations": [
+                  {
+                    "en": "practical experience",
+                    "vi": "kinh nghiệm thực tế"
+                  },
+                  {
+                    "en": "useful strategies",
+                    "vi": "chiến lược hữu ích"
+                  }
+                ],
+                "evidence_vi": "Người chia sẻ có thể giải thích những phương pháp và chiến lược đã giúp họ đạt được mục tiêu. Họ cũng có thể chia sẻ những sai lầm và khó khăn từng gặp phải, giúp người khác tránh mắc phải những lỗi tương tự. Người xem có thể học hỏi những kỹ năng và cách giải quyết vấn đề có ích cho việc học tập hoặc công việc. Nhờ đó, mạng xã hội không chỉ là nơi chia sẻ thành tựu mà còn trở thành nguồn thông tin hữu ích cho sự phát triển cá nhân.",
+                "evidence_en": "People can explain the methods and strategies that helped them achieve their goals. They can also share their mistakes and difficulties, helping others avoid similar problems. Viewers can learn useful skills and problem-solving methods for their studies or work. As a result, social media can become not only a place to share achievements but also a useful source of information for personal development.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "useful strategies",
+                      "vi": "chiến lược hữu ích"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "avoid similar problems",
+                      "vi": "tránh những vấn đề tương tự"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "problem-solving methods",
+                      "vi": "phương pháp giải quyết vấn đề"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "personal development",
+                      "vi": "phát triển bản thân"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO ĐỒNG Ý 03: XÂY DỰNG CỘNG ĐỒNG TRỰC TUYẾN TÍCH CỰC VÀ HỖ TRỢ LẪN NHAU",
+                "point_vi": "Chia sẻ thành công cá nhân có thể góp phần xây dựng một cộng đồng trực tuyến tích cực và biết hỗ trợ lẫn nhau.",
+                "point_en": "Sharing personal success can help build a positive and supportive online community.",
+                "point_collocations": [
+                  {
+                    "en": "supportive community",
+                    "vi": "cộng đồng hỗ trợ lẫn nhau"
+                  },
+                  {
+                    "en": "encourage progress",
+                    "vi": "khuyến khích sự tiến bộ"
+                  }
+                ],
+                "evidence_vi": "Những bài đăng tích cực tạo cơ hội để bạn bè và người theo dõi gửi lời chúc mừng, động viên và ghi nhận thành quả của người khác. Những phản hồi tích cực có thể giúp người chia sẻ cảm thấy được trân trọng và có thêm động lực tiếp tục cố gắng. Những người có cùng mục tiêu có thể kết nối và hỗ trợ nhau trong quá trình học tập hoặc phát triển sự nghiệp. Điều này góp phần tạo ra một môi trường trực tuyến khuyến khích sự tiến bộ thay vì chỉ tập trung vào sự cạnh tranh.",
+                "evidence_en": "Positive posts give friends and followers opportunities to congratulate, encourage and recognize other people's achievements. Positive feedback can make people feel appreciated and motivate them to keep making efforts. People with similar goals can connect and support each other during their studies or career development. This helps create an online environment that encourages progress instead of focusing only on competition.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "recognize achievements",
+                      "vi": "ghi nhận thành tựu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "feel appreciated",
+                      "vi": "cảm thấy được trân trọng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "connect with others",
+                      "vi": "kết nối với người khác"
+                    },
+                    {
+                      "en": "career development",
+                      "vi": "phát triển sự nghiệp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "encourage progress",
+                      "vi": "khuyến khích sự tiến bộ"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "motivate others",
+              "vi": "thúc đẩy người khác",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "pursue one's goals",
+              "vi": "theo đuổi mục tiêu",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "achieve success",
+              "vi": "đạt được thành công",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "work harder",
+              "vi": "cố gắng hơn",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "set specific goals",
+              "vi": "đặt ra mục tiêu cụ thể",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "make greater efforts",
+              "vi": "nỗ lực nhiều hơn",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "share experiences",
+              "vi": "chia sẻ kinh nghiệm",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "learn from others",
+              "vi": "học hỏi từ người khác",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "practical experience",
+              "vi": "kinh nghiệm thực tế",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "effective methods",
+              "vi": "phương pháp hiệu quả",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "useful strategies",
+              "vi": "chiến lược hữu ích",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "make mistakes",
+              "vi": "mắc lỗi",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "positive online environment",
+              "vi": "môi trường trực tuyến tích cực",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "supportive community",
+              "vi": "cộng đồng hỗ trợ lẫn nhau",
+              "type": "Cụm danh từ",
+              "level": "B2"
+            },
+            {
+              "en": "send congratulations",
+              "vi": "gửi lời chúc mừng",
+              "type": "Cụm động từ",
+              "level": "B1"
+            },
+            {
+              "en": "encouraging comments",
+              "vi": "những bình luận động viên",
+              "type": "Cụm danh từ",
+              "level": "B1"
+            },
+            {
+              "en": "feel appreciated",
+              "vi": "cảm thấy được trân trọng",
+              "type": "Cụm động từ",
+              "level": "B2"
+            },
+            {
+              "en": "recognize achievements",
+              "vi": "ghi nhận thành tựu",
+              "type": "Cụm động từ",
+              "level": "B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "inspire",
+                "ipa": "/ɪnˈspaɪər/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "truyền cảm hứng",
+                "example_en": "Real success stories on social media often inspire young learners.",
+                "example_vi": "Những câu chuyện thành công thực tế trên mạng xã hội thường truyền cảm hứng cho người học trẻ.",
+                "word_family": [
+                  {
+                    "word": "inspiration",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "inspiring",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "motivate",
+                "ipa": "/ˈməʊtɪveɪt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "tạo động lực, thúc đẩy",
+                "example_en": "Seeing a classmate win a prize can motivate students to study harder.",
+                "example_vi": "Thấy bạn cùng lớp giành giải thưởng có thể tạo động lực cho học sinh học chăm hơn.",
+                "word_family": [
+                  {
+                    "word": "motivation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "motivated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "pursue",
+                "ipa": "/pəˈsjuː/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "theo đuổi",
+                "example_en": "Encouraging posts help young people pursue ambitious career goals.",
+                "example_vi": "Những bài đăng khích lệ giúp người trẻ theo đuổi các mục tiêu nghề nghiệp đầy hoài bão.",
+                "word_family": [
+                  {
+                    "word": "pursuit",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "achievement",
+                "ipa": "/əˈtʃiːvmənt/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "thành tựu, thành tích",
+                "example_en": "Winning a national scholarship is a proud academic achievement.",
+                "example_vi": "Giành được học bổng quốc gia là một thành tựu học tập đáng tự hào.",
+                "word_family": [
+                  {
+                    "word": "achieve",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "persistence",
+                "ipa": "/pəˈsɪstəns/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "sự kiên trì, bền bỉ",
+                "example_en": "Hard work and persistence lead to meaningful success over time.",
+                "example_vi": "Sự chăm chỉ và kiên trì dẫn đến thành công ý nghĩa theo thời gian.",
+                "word_family": [
+                  {
+                    "word": "persistent",
+                    "pos": "adj"
+                  },
+                  {
+                    "word": "persist",
+                    "pos": "v"
+                  }
+                ]
+              },
+              {
+                "word": "overcome",
+                "ipa": "/ˌəʊvəˈkʌm/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "vượt qua",
+                "example_en": "Positive examples help learners overcome study difficulties with confidence.",
+                "example_vi": "Những tấm gương tích cực giúp người học tự tin vượt qua khó khăn trong học tập.",
+                "word_family": []
+              },
+              {
+                "word": "scholarship",
+                "ipa": "/ˈskɒləʃɪp/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "học bổng",
+                "example_en": "Her post about winning a scholarship encouraged many university students.",
+                "example_vi": "Bài đăng về việc giành học bổng của cô ấy đã khích lệ nhiều sinh viên đại học.",
+                "word_family": [
+                  {
+                    "word": "scholar",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "strategy",
+                "ipa": "/ˈstrætədʒi/",
+                "pos": "n",
+                "level": "B2",
+                "vi": "chiến lược",
+                "example_en": "Successful candidates often explain their exam preparation strategy online.",
+                "example_vi": "Các thí sinh thành công thường giải thích chiến lược ôn thi của mình trên mạng.",
+                "word_family": [
+                  {
+                    "word": "strategic",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "practical",
+                "ipa": "/ˈpræktɪkl/",
+                "pos": "adj",
+                "level": "B1",
+                "vi": "thực tế, thiết thực",
+                "example_en": "Experienced workers share practical advice on time management.",
+                "example_vi": "Những người đi làm có kinh nghiệm chia sẻ lời khuyên thực tế về quản lý thời gian.",
+                "word_family": [
+                  {
+                    "word": "practice",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "mistake",
+                "ipa": "/mɪˈsteɪk/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sai lầm, lỗi",
+                "example_en": "Talking openly about past mistakes helps readers avoid similar problems.",
+                "example_vi": "Chia sẻ cởi mở về những sai lầm trước đây giúp người đọc tránh các vấn đề tương tự.",
+                "word_family": [
+                  {
+                    "word": "mistaken",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "apply",
+                "ipa": "/əˈplaɪ/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "áp dụng, ứng dụng",
+                "example_en": "Students can apply useful study tips to improve their test scores.",
+                "example_vi": "Học sinh có thể áp dụng các mẹo học hữu ích để cải thiện điểm thi.",
+                "word_family": [
+                  {
+                    "word": "application",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "congratulate",
+                "ipa": "/kənˈɡrætʃuleɪt/",
+                "pos": "v",
+                "level": "B1",
+                "vi": "chúc mừng",
+                "example_en": "Friends quickly comment to congratulate each other on personal milestones.",
+                "example_vi": "Bạn bè nhanh chóng bình luận chúc mừng nhau nhân các cột mốc cá nhân.",
+                "word_family": [
+                  {
+                    "word": "congratulation",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "supportive",
+                "ipa": "/səˈpɔːtɪv/",
+                "pos": "adj",
+                "level": "B2",
+                "vi": "biết hỗ trợ, ủng hộ",
+                "example_en": "A supportive online community encourages members to keep growing.",
+                "example_vi": "Một cộng đồng trực tuyến biết hỗ trợ lẫn nhau khuyến khích các thành viên tiếp tục phát triển.",
+                "word_family": [
+                  {
+                    "word": "support",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "supporter",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "appreciate",
+                "ipa": "/əˈpriːʃieɪt/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "trân trọng, đánh giá cao",
+                "example_en": "Warm comments make people feel appreciated for their hard work.",
+                "example_vi": "Những bình luận ấm áp giúp mọi người cảm thấy nỗ lực của mình được trân trọng.",
+                "word_family": [
+                  {
+                    "word": "appreciation",
+                    "pos": "n"
+                  },
+                  {
+                    "word": "appreciated",
+                    "pos": "adj"
+                  }
+                ]
+              },
+              {
+                "word": "recognize",
+                "ipa": "/ˈrekəɡnaɪz/",
+                "pos": "v",
+                "level": "B2",
+                "vi": "ghi nhận, công nhận",
+                "example_en": "Social media lets communities recognize meaningful personal achievements.",
+                "example_vi": "Mạng xã hội cho phép cộng đồng ghi nhận những thành tựu cá nhân ý nghĩa.",
+                "word_family": [
+                  {
+                    "word": "recognition",
+                    "pos": "n"
+                  }
+                ]
+              },
+              {
+                "word": "progress",
+                "ipa": "/ˈprəʊɡres/",
+                "pos": "n",
+                "level": "B1",
+                "vi": "sự tiến bộ",
+                "example_en": "Celebrating small milestones encourages steady progress in learning.",
+                "example_vi": "Ăn mừng những cột mốc nhỏ khuyến khích sự tiến bộ đều đặn trong học tập.",
+                "word_family": [
+                  {
+                    "word": "progressive",
+                    "pos": "adj"
+                  }
+                ]
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "agree_reason_1",
+                "badge": "LÝ DO ĐỒNG Ý 01",
+                "theme": "Thúc đẩy người khác đạt được mục tiêu",
+                "color": "emerald",
+                "cards": [
+                  {
+                    "en": "motivate others",
+                    "vi": "thúc đẩy người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Honest success stories can motivate others to stay focused.",
+                    "example_vi": "Những câu chuyện thành công chân thực có thể thúc đẩy người khác giữ vững sự tập trung."
+                  },
+                  {
+                    "en": "pursue one's goals",
+                    "vi": "theo đuổi mục tiêu",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Seeing positive role models helps young people pursue their goals.",
+                    "example_vi": "Nhìn thấy những tấm gương tích cực giúp người trẻ theo đuổi mục tiêu của mình."
+                  },
+                  {
+                    "en": "achieve success",
+                    "vi": "đạt được thành công",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Viewers feel encouraged when they see ordinary people achieve success.",
+                    "example_vi": "Người xem cảm thấy được khích lệ khi thấy những người bình thường đạt được thành công."
+                  },
+                  {
+                    "en": "work harder",
+                    "vi": "cố gắng hơn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Real achievements inspire students to work harder in their studies.",
+                    "example_vi": "Những thành tựu thực tế truyền cảm hứng cho sinh viên cố gắng hơn trong việc học."
+                  },
+                  {
+                    "en": "set specific goals",
+                    "vi": "đặt ra mục tiêu cụ thể",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Motivated learners often set specific goals for each semester.",
+                    "example_vi": "Người học có động lực thường đặt ra mục tiêu cụ thể cho từng học kỳ."
+                  },
+                  {
+                    "en": "make greater efforts",
+                    "vi": "nỗ lực nhiều hơn",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Sharing personal progress encourages peers to make greater efforts.",
+                    "example_vi": "Chia sẻ sự tiến bộ cá nhân khuyến khích bạn bè nỗ lực nhiều hơn."
+                  },
+                  {
+                    "en": "hard work and persistence",
+                    "vi": "sự chăm chỉ và kiên trì",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Many posts prove that hard work and persistence bring positive results.",
+                    "example_vi": "Nhiều bài đăng chứng minh rằng sự chăm chỉ và kiên trì mang lại kết quả tích cực."
+                  },
+                  {
+                    "en": "overcome difficulties",
+                    "vi": "vượt qua khó khăn",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Inspiring stories help viewers overcome difficulties instead of giving up.",
+                    "example_vi": "Những câu chuyện truyền cảm hứng giúp người xem vượt qua khó khăn thay vì bỏ cuộc."
+                  },
+                  {
+                    "en": "improve oneself",
+                    "vi": "cải thiện bản thân",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Positive content motivates users to actively improve themselves.",
+                    "example_vi": "Nội dung tích cực tạo động lực để người dùng chủ động cải thiện bản thân."
+                  },
+                  {
+                    "en": "inspire others",
+                    "vi": "truyền cảm hứng cho người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "A student sharing a scholarship journey can inspire others to study well.",
+                    "example_vi": "Một sinh viên chia sẻ hành trình đạt học bổng có thể truyền cảm hứng cho người khác học tốt."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_2",
+                "badge": "LÝ DO ĐỒNG Ý 02",
+                "theme": "Chia sẻ kinh nghiệm và lời khuyên hữu ích",
+                "color": "blue",
+                "cards": [
+                  {
+                    "en": "share experiences",
+                    "vi": "chia sẻ kinh nghiệm",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Successful graduates often share experiences with younger students online.",
+                    "example_vi": "Những sinh viên tốt nghiệp thành công thường chia sẻ kinh nghiệm với các bạn khóa dưới trên mạng."
+                  },
+                  {
+                    "en": "learn from others",
+                    "vi": "học hỏi từ người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Social media allows users to learn from others quickly and easily.",
+                    "example_vi": "Mạng xã hội cho phép người dùng học hỏi từ người khác một cách nhanh chóng và dễ dàng."
+                  },
+                  {
+                    "en": "practical experience",
+                    "vi": "kinh nghiệm thực tế",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Detailed posts provide readers with valuable practical experience.",
+                    "example_vi": "Những bài đăng chi tiết cung cấp cho người đọc kinh nghiệm thực tế quý giá."
+                  },
+                  {
+                    "en": "effective methods",
+                    "vi": "phương pháp hiệu quả",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Top learners frequently explain effective methods for learning English.",
+                    "example_vi": "Những người học giỏi thường xuyên chia sẻ phương pháp hiệu quả để học tiếng Anh."
+                  },
+                  {
+                    "en": "useful strategies",
+                    "vi": "chiến lược hữu ích",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Viewers can discover useful strategies for preparing job applications.",
+                    "example_vi": "Người xem có thể khám phá những chiến lược hữu ích để chuẩn bị hồ sơ xin việc."
+                  },
+                  {
+                    "en": "make mistakes",
+                    "vi": "mắc lỗi",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Everyone can make mistakes before reaching an important goal.",
+                    "example_vi": "Ai cũng có thể mắc lỗi trước khi đạt được một mục tiêu quan trọng."
+                  },
+                  {
+                    "en": "avoid similar problems",
+                    "vi": "tránh những vấn đề tương tự",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Honest reflections help followers avoid similar problems in the future.",
+                    "example_vi": "Những chia sẻ chân thành giúp người theo dõi tránh những vấn đề tương tự trong tương lai."
+                  },
+                  {
+                    "en": "problem-solving methods",
+                    "vi": "phương pháp giải quyết vấn đề",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Readers can learn practical problem-solving methods for study and work.",
+                    "example_vi": "Người đọc có thể học các phương pháp giải quyết vấn đề thiết thực cho học tập và công việc."
+                  },
+                  {
+                    "en": "personal development",
+                    "vi": "phát triển bản thân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Educational social media posts become a great resource for personal development.",
+                    "example_vi": "Các bài đăng mang tính giáo dục trên mạng xã hội trở thành nguồn tài nguyên tốt cho phát triển bản thân."
+                  }
+                ]
+              },
+              {
+                "id": "agree_reason_3",
+                "badge": "LÝ DO ĐỒNG Ý 03",
+                "theme": "Xây dựng cộng đồng trực tuyến tích cực và hỗ trợ lẫn nhau",
+                "color": "violet",
+                "cards": [
+                  {
+                    "en": "positive online environment",
+                    "vi": "môi trường trực tuyến tích cực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Sharing good news helps create a positive online environment.",
+                    "example_vi": "Chia sẻ tin vui giúp tạo nên một môi trường trực tuyến tích cực."
+                  },
+                  {
+                    "en": "supportive community",
+                    "vi": "cộng đồng hỗ trợ lẫn nhau",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Encouraging posts gradually build a supportive community on social media.",
+                    "example_vi": "Những bài đăng khích lệ dần xây dựng một cộng đồng hỗ trợ lẫn nhau trên mạng xã hội."
+                  },
+                  {
+                    "en": "send congratulations",
+                    "vi": "gửi lời chúc mừng",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Friends and relatives happily send congratulations when someone succeeds.",
+                    "example_vi": "Bạn bè và người thân vui vẻ gửi lời chúc mừng khi ai đó đạt thành công."
+                  },
+                  {
+                    "en": "encouraging comments",
+                    "vi": "những bình luận động viên",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Encouraging comments help people feel cared for and supported.",
+                    "example_vi": "Những bình luận động viên giúp mọi người cảm thấy được quan tâm và ủng hộ."
+                  },
+                  {
+                    "en": "feel appreciated",
+                    "vi": "cảm thấy được trân trọng",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Kind feedback makes hard-working learners feel appreciated.",
+                    "example_vi": "Những phản hồi tử tế khiến những người học chăm chỉ cảm thấy được trân trọng."
+                  },
+                  {
+                    "en": "recognize achievements",
+                    "vi": "ghi nhận thành tựu",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "Social networks allow followers to recognize achievements openly.",
+                    "example_vi": "Mạng xã hội cho phép người theo dõi ghi nhận thành tựu một cách cởi mở."
+                  },
+                  {
+                    "en": "connect with others",
+                    "vi": "kết nối với người khác",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "People with shared ambitions can easily connect with others online.",
+                    "example_vi": "Những người có chung hoài bão có thể dễ dàng kết nối với người khác trên mạng."
+                  },
+                  {
+                    "en": "support each other",
+                    "vi": "hỗ trợ lẫn nhau",
+                    "type": "Cụm động từ",
+                    "level": "B1",
+                    "example_en": "Study groups on social media allow students to support each other.",
+                    "example_vi": "Các nhóm học tập trên mạng xã hội cho phép sinh viên hỗ trợ lẫn nhau."
+                  },
+                  {
+                    "en": "career development",
+                    "vi": "phát triển sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Online mentors often guide young graduates in their career development.",
+                    "example_vi": "Các cố vấn trực tuyến thường hướng dẫn sinh viên mới ra trường trong quá trình phát triển sự nghiệp."
+                  },
+                  {
+                    "en": "encourage progress",
+                    "vi": "khuyến khích sự tiến bộ",
+                    "type": "Cụm động từ",
+                    "level": "B2",
+                    "example_en": "A healthy online space should encourage progress rather than unhealthy rivalry.",
+                    "example_vi": "Một không gian trực tuyến lành mạnh nên khuyến khích sự tiến bộ thay vì sự cạnh tranh thiếu lành mạnh."
+                  }
+                ]
+              },
+              {
+                "id": "general_social_success",
+                "badge": "TỪ VỰNG CHUNG",
+                "theme": "Từ vựng chung cho chủ đề Sharing Personal Success on Social Media",
+                "color": "indigo",
+                "cards": [
+                  {
+                    "en": "personal success",
+                    "vi": "thành công cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Many young users share their personal success on social media platforms.",
+                    "example_vi": "Nhiều người dùng trẻ chia sẻ thành công cá nhân trên các nền tảng mạng xã hội."
+                  },
+                  {
+                    "en": "social media platforms",
+                    "vi": "các nền tảng mạng xã hội",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Social media platforms allow people to post updates about work and study.",
+                    "example_vi": "Các nền tảng mạng xã hội cho phép mọi người đăng cập nhật về công việc và học tập."
+                  },
+                  {
+                    "en": "personal milestones",
+                    "vi": "những cột mốc cá nhân",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Graduating from university is one of the most shared personal milestones online.",
+                    "example_vi": "Tốt nghiệp đại học là một trong những cột mốc cá nhân được chia sẻ nhiều nhất trực tuyến."
+                  },
+                  {
+                    "en": "academic achievements",
+                    "vi": "thành tích học tập",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Students often post about their academic achievements and scholarships.",
+                    "example_vi": "Sinh viên thường đăng bài về thành tích học tập và học bổng của mình."
+                  },
+                  {
+                    "en": "career progress",
+                    "vi": "sự thăng tiến nghề nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Professionals frequently share updates about their career progress online.",
+                    "example_vi": "Người đi làm thường xuyên chia sẻ cập nhật về sự thăng tiến nghề nghiệp trực tuyến."
+                  },
+                  {
+                    "en": "success stories",
+                    "vi": "những câu chuyện thành công",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Reading real success stories can encourage learners to stay determined.",
+                    "example_vi": "Đọc những câu chuyện thành công thực tế có thể khuyến khích người học giữ vững quyết tâm."
+                  },
+                  {
+                    "en": "online viewers",
+                    "vi": "người xem trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Online viewers react differently to posts about achievements.",
+                    "example_vi": "Người xem trực tuyến phản ứng khác nhau trước những bài đăng về thành tựu."
+                  },
+                  {
+                    "en": "positive impact",
+                    "vi": "tác động tích cực",
+                    "type": "Cụm danh từ",
+                    "level": "B1",
+                    "example_en": "Honest posts about hard work can have a positive impact on young people.",
+                    "example_vi": "Những bài đăng chân thực về sự nỗ lực có thể mang lại tác động tích cực cho giới trẻ."
+                  },
+                  {
+                    "en": "negative emotions",
+                    "vi": "cảm xúc tiêu cực",
+                    "type": "Cụm danh từ",
+                    "level": "B2",
+                    "example_en": "Constant comparison online can trigger negative emotions and anxiety.",
+                    "example_vi": "Việc so sánh liên tục trên mạng có thể khơi dậy cảm xúc tiêu cực và lo âu."
+                  },
+                  {
+                    "en": "self-esteem",
+                    "vi": "lòng tự trọng",
+                    "type": "Danh từ",
+                    "level": "B2",
+                    "example_en": "Healthy social media habits help users protect their self-esteem.",
+                    "example_vi": "Thói quen sử dụng mạng xã hội lành mạnh giúp người dùng bảo vệ lòng tự trọng."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that <em>success stories on social media can motivate others to pursue their goals</em>.</strong> First, viewers may feel more motivated when they see others achieve success. In addition, these achievements can encourage them to work harder in their studies and jobs. As a result, they can set specific goals and make greater efforts to achieve them.\n\n<strong>Another important reason is that <em>sharing success helps people learn from others' experiences</em>.</strong> Specifically, successful people can share effective study or working methods on their personal pages. Moreover, viewers can learn new skills and practical advice from these helpful posts. Therefore, they can apply suitable experiences to improve their own results in daily life.\n\n<strong>A further reason supporting my viewpoint is that <em>sharing success can create a positive online environment</em>.</strong> For example, friends and followers can send warm congratulations when someone achieves an important milestone. Furthermore, encouraging comments make people feel cared for and supported by others. Consequently, users can share happiness together and build positive relationships online.\n\nIn conclusion, I strongly agree with the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, sharing real achievements in a sincere way should be encouraged to spread motivation and positivity.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với ý kiến này là <em>những câu chuyện thành công trên mạng xã hội có thể tạo động lực cho người khác theo đuổi mục tiêu của họ</em>.</strong> Trước hết, người xem có thể cảm thấy có thêm động lực khi thấy người khác đạt được thành công. Ngoài ra, những thành tựu này có thể khuyến khích họ cố gắng hơn trong học tập và công việc. Kết quả là họ có thể đặt ra những mục tiêu cụ thể và nỗ lực nhiều hơn để đạt được chúng.\n\n<strong>Một lý do quan trọng khác là <em>việc chia sẻ thành công giúp mọi người học hỏi kinh nghiệm từ người khác</em>.</strong> Cụ thể, người thành công có thể chia sẻ những phương pháp học tập hoặc làm việc hiệu quả trên trang cá nhân. Hơn nữa, người xem có thể học được những kỹ năng mới và lời khuyên thiết thực từ các bài đăng hữu ích này. Vì vậy, họ có thể áp dụng những kinh nghiệm phù hợp để cải thiện kết quả của bản thân trong cuộc sống hằng ngày.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là <em>việc chia sẻ thành công có thể tạo ra một môi trường trực tuyến tích cực</em>.</strong> Chẳng hạn, bạn bè và người theo dõi có thể gửi lời chúc mừng ấm áp khi ai đó đạt được một cột mốc quan trọng. Bên cạnh đó, những bình luận động viên giúp người chia sẻ cảm thấy được quan tâm và ủng hộ. Do đó, người dùng có thể cùng nhau chia sẻ niềm vui và xây dựng những mối quan hệ tích cực trên mạng.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, việc chia sẻ thành tựu thực tế một cách chân thành nên được khuyến khích để lan tỏa động lực và sự tích cực.",
+          "sample_b2": "Nowadays, the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong> has attracted considerable public attention. From my perspective, I strongly agree with this viewpoint because online success stories motivate people to pursue ambitious goals, offer practical experience, and help build a supportive online community. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>First and foremost, <em>sharing personal success can encourage others to make greater efforts to achieve their own goals</em>.</strong> Real achievements clearly show that hard work and persistence can lead to positive results over time. When viewers read about genuine progress, they often feel more motivated to overcome difficulties instead of giving up on their goals easily. Success stories also encourage people to set higher goals and actively improve themselves in study and work. For example, when a student shares their journey to winning a scholarship, other students may feel inspired to study harder and plan their own applications carefully.\n\n<strong>Secondly, <em>posts about personal success can provide viewers with practical experience and knowledge</em>.</strong> People can explain the effective methods and useful strategies behind their achievements in a clear way. They can also share their past mistakes and difficulties, helping others avoid similar problems along the way. By reading these detailed reflections, viewers can learn valuable skills and problem-solving methods for their studies or jobs. As a result, social media becomes not only a place to celebrate milestones but also a useful source of information for personal development.\n\n<strong>Finally, <em>sharing personal success can help build a positive and supportive online community</em>.</strong> Positive posts give friends and followers meaningful opportunities to congratulate, encourage, and recognize other people's achievements. Such positive feedback makes individuals feel appreciated and motivates them to keep making efforts in the future. Moreover, people with similar ambitions can connect and support each other during their studies or career development. This fosters a healthy online environment aimed at encouraging progress instead of focusing only on competition.\n\nIn conclusion, I strongly agree with the idea that <strong>sharing personal success on social media inspires others rather than makes them feel inferior</strong>. Strong motivation, practical guidance, and mutual encouragement all highlight the positive value of these posts. Therefore, people should continue sharing their achievements thoughtfully to uplift and inspire their online communities.",
+          "translation_b2": "Ngày nay, quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong> đã thu hút sự quan tâm đáng kể của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với góc nhìn này vì những câu chuyện thành công trực tuyến tạo động lực để mọi người theo đuổi mục tiêu lớn, cung cấp kinh nghiệm thực tế và góp phần xây dựng một cộng đồng trực tuyến biết hỗ trợ lẫn nhau. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Trước hết, <em>việc chia sẻ thành công cá nhân có thể thúc đẩy người khác nỗ lực nhiều hơn để đạt được những mục tiêu của riêng mình</em>.</strong> Những thành tựu thực tế chứng minh rõ ràng rằng sự chăm chỉ và kiên trì có thể mang lại kết quả tích cực theo thời gian. Khi người xem đọc về những tiến bộ chân thực, họ thường cảm thấy có thêm động lực để vượt qua khó khăn thay vì dễ dàng từ bỏ mục tiêu. Những câu chuyện thành công cũng khuyến khích mọi người đặt ra các mục tiêu cao hơn và chủ động cải thiện bản thân trong học tập và công việc. Ví dụ, khi một sinh viên chia sẻ hành trình đạt học bổng, các sinh viên khác có thể được truyền cảm hứng để học chăm hơn và chuẩn bị hồ sơ cẩn thận.\n\n<strong>Thứ hai, <em>những bài đăng về thành công cá nhân có thể cung cấp kinh nghiệm và kiến thức thực tế cho người xem</em>.</strong> Người chia sẻ có thể giải thích rõ ràng những phương pháp hiệu quả và chiến lược hữu ích đằng sau thành tựu của mình. Họ cũng có thể kể lại những sai lầm và khó khăn từng gặp phải, giúp người khác tránh mắc phải những vấn đề tương tự trên chặng đường của họ. Nhờ đọc những chia sẻ chi tiết này, người xem có thể học hỏi các kỹ năng quý giá và phương pháp giải quyết vấn đề cho việc học hoặc công việc. Nhờ đó, mạng xã hội không chỉ là nơi ăn mừng cột mốc mà còn trở thành nguồn thông tin hữu ích cho sự phát triển cá nhân.\n\n<strong>Cuối cùng, <em>chia sẻ thành công cá nhân có thể góp phần xây dựng một cộng đồng trực tuyến tích cực và biết hỗ trợ lẫn nhau</em>.</strong> Những bài đăng tích cực tạo cơ hội ý nghĩa để bạn bè và người theo dõi gửi lời chúc mừng, động viên và ghi nhận thành quả của người khác. Những phản hồi tích cực như vậy giúp mỗi cá nhân cảm thấy được trân trọng và có thêm động lực tiếp tục cố gắng trong tương lai. Hơn nữa, những người có chung hoài bão có thể kết nối và hỗ trợ lẫn nhau trong quá trình học tập hoặc phát triển sự nghiệp. Điều này nuôi dưỡng một môi trường trực tuyến lành mạnh hướng tới khuyến khích sự tiến bộ thay vì chỉ tập trung vào sự cạnh tranh.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm cho rằng <strong>việc chia sẻ thành công cá nhân trên mạng xã hội truyền cảm hứng cho người khác hơn là khiến họ cảm thấy tự ti</strong>. Động lực mạnh mẽ, hướng dẫn thực tế và sự khích lệ lẫn nhau đều cho thấy giá trị tích cực của những bài đăng này. Vì vậy, mọi người nên tiếp tục chia sẻ thành tựu của mình một cách tinh tế để nâng đỡ và truyền cảm hứng cho cộng đồng trực tuyến.",
+          "reference_articles": {
+            "vi": [
+              {
+                "source": "VnExpress",
+                "title": "Chia sẻ thành công trên mạng xã hội: Truyền cảm hứng hay tạo áp lực so sánh?",
+                "summary": "Phân tích hai mặt của xu hướng chia sẻ thành tựu cá nhân trên Facebook, Instagram và LinkedIn đối với động lực học tập và tâm lý người trẻ.",
+                "url": "https://vnexpress.net/"
+              },
+              {
+                "source": "Tuổi Trẻ",
+                "title": "Tâm lý so sánh xã hội và cách sử dụng mạng xã hội lành mạnh của giới trẻ",
+                "summary": "Các chuyên gia tâm lý chia sẻ cách tiếp nhận tích cực câu chuyện thành công trực tuyến đồng thời tránh áp lực đồng trang lứa và cảm giác tự ti.",
+                "url": "https://tuoitre.vn/"
+              }
+            ],
+            "en": [
+              {
+                "source": "BBC Future",
+                "title": "How Social Media Comparisons Shape Motivation and Self-Esteem",
+                "summary": "Examines why seeing achievements online can inspire personal growth in some users while triggering upward social comparison and stress in others.",
+                "url": "https://www.bbc.com/future"
+              },
+              {
+                "source": "Psychology Today",
+                "title": "Inspiration Versus Inferiority in the Age of Online Success Stories",
+                "summary": "Explores the difference between supportive online communities and unrealistic highlight reels on social networking platforms.",
+                "url": "https://www.psychologytoday.com/"
+              }
+            ]
+          }
+        }
       },
       {
         "id": 23,
