@@ -1733,6 +1733,7 @@ function renderStepVocab() {
     }
   });
 
+  const isLevelEmpty = !hasMatchingLevelSingle && !hasMatchingLevelCols;
   const effectiveSingleFilter = hasMatchingLevelSingle ? filterByLevel : () => true;
   const effectiveColsFilter = hasMatchingLevelCols ? filterByLevel : () => true;
 
