@@ -341831,12 +341831,954 @@ const ESSAY_DATA = [
         "title_en": "Governments should invest heavily in finding and encouraging solutions to combat climate change.",
         "title_vi": "Chính phủ nên đầu tư mạnh mẽ vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu.",
         "paraphrases": [
-          "Governments need to/ought to make substantial/strong investments in measures to address climate change.",
-          "Governments should allocate more resources to finding and supporting solutions to climate change."
+          {
+            "en": "Governments should invest heavily in renewable energy such as solar and wind power to combat climate change.",
+            "vi": "Chính phủ nên đầu tư mạnh vào năng lượng tái tạo như điện mặt trời và điện gió để chống biến đổi khí hậu."
+          },
+          {
+            "en": "reducing dependence on fossil fuels and cutting greenhouse gas emissions to limit global warming",
+            "vi": "giảm sự phụ thuộc vào nhiên liệu hóa thạch và cắt giảm khí thải nhà kính để hạn chế sự nóng lên toàn cầu"
+          },
+          {
+            "en": "funding universities and technological innovation to develop energy-efficient technology for industries",
+            "vi": "tài trợ các trường đại học và đổi mới công nghệ nhằm phát triển công nghệ tiết kiệm năng lượng cho các ngành công nghiệp"
+          },
+          {
+            "en": "preventing deforestation, promoting forest restoration, and protecting natural ecosystems and biodiversity",
+            "vi": "ngăn chặn nạn phá rừng, thúc đẩy phục hồi rừng và bảo vệ hệ sinh thái tự nhiên cùng đa dạng sinh học"
+          },
+          {
+            "en": "raising environmental awareness and encouraging communities to adopt green lifestyles and recycle household waste",
+            "vi": "nâng cao nhận thức về môi trường và khuyến khích cộng đồng áp dụng lối sống xanh, tái chế rác thải sinh hoạt"
+          },
+          {
+            "en": "developing early warning systems and flood-resistant infrastructure to cope with extreme weather events",
+            "vi": "phát triển hệ thống cảnh báo sớm và cơ sở hạ tầng chống ngập để ứng phó với các hiện tượng thời tiết cực đoan"
+          },
+          {
+            "en": "minimizing economic losses from rising sea levels and promoting long-term sustainable development",
+            "vi": "giảm thiểu thiệt hại kinh tế do mực nước biển dâng và thúc đẩy phát triển bền vững lâu dài"
+          }
         ],
         "context": "Climate change is widely recognized as one of the most serious challenges facing the world today. Rising temperatures, extreme weather events, sea-level rise, and environmental degradation have affected countries across the globe. To address these problems, some people argue that governments should invest heavily in finding and encouraging solutions to combat climate change through research, innovation, public policies, and environmental programs.",
         "prompt": "Do you agree or disagree that governments should invest heavily in finding and encouraging solutions to combat climate change? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Opinion / Strongly Agree]",
+        "context_vi": "Biến đổi khí hậu được công nhận rộng rãi là một trong những thách thức nghiêm trọng nhất mà thế giới đang đối mặt ngày nay. Nhiệt độ tăng cao, các hiện tượng thời tiết cực đoan, mực nước biển dâng và suy thoái môi trường đã ảnh hưởng đến nhiều quốc gia trên toàn cầu. Để giải quyết các vấn đề này, một số người cho rằng chính phủ nên đầu tư mạnh vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu thông qua nghiên cứu, đổi mới, chính sách công và các chương trình môi trường.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý rằng chính phủ nên đầu tư mạnh vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu? Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LÝ DO 01 (ĐỒNG Ý): PHÁT TRIỂN CÁC NGUỒN NĂNG LƯỢNG SẠCH (DEVELOPING CLEAN ENERGY SOURCES)",
+                "point_en": "Government investment can promote the development and use of clean energy sources.",
+                "point_vi": "Đầu tư của chính phủ có thể thúc đẩy việc phát triển và sử dụng các nguồn năng lượng sạch.",
+                "point_collocations": [
+                  {
+                    "en": "invest heavily in",
+                    "vi": "đầu tư mạnh vào"
+                  },
+                  {
+                    "en": "renewable energy",
+                    "vi": "năng lượng tái tạo"
+                  }
+                ],
+                "evidence_en": "Governments can invest in solar and wind power to reduce dependence on fossil fuels.\nThese energy sources can help reduce harmful emissions.\nAs a result, countries can develop more environmentally friendly energy systems.",
+                "evidence_vi": "Chính phủ có thể đầu tư vào năng lượng mặt trời và năng lượng gió để giảm sự phụ thuộc vào nhiên liệu hóa thạch.\nNhững nguồn năng lượng này có thể giúp giảm lượng khí thải gây ô nhiễm môi trường.\nNhờ đó, các quốc gia có thể xây dựng hệ thống năng lượng thân thiện với môi trường hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "solar and wind power",
+                      "vi": "năng lượng mặt trời và gió"
+                    },
+                    {
+                      "en": "fossil fuels",
+                      "vi": "nhiên liệu hóa thạch"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "carbon emissions",
+                      "vi": "khí thải carbon"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sustainable development",
+                      "vi": "phát triển bền vững"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 02 (ĐỒNG Ý): PHÁT TRIỂN CÔNG NGHỆ THÂN THIỆN VỚI MÔI TRƯỜNG (DEVELOPING ENVIRONMENTALLY FRIENDLY TECHNOLOGY)",
+                "point_en": "Government investment in research and technological innovation can create effective solutions to combat climate change.",
+                "point_vi": "Chính phủ đầu tư vào nghiên cứu và đổi mới công nghệ có thể tạo ra những giải pháp hiệu quả để chống biến đổi khí hậu.",
+                "point_collocations": [
+                  {
+                    "en": "technological innovation",
+                    "vi": "đổi mới công nghệ"
+                  },
+                  {
+                    "en": "combat climate change",
+                    "vi": "chống biến đổi khí hậu"
+                  }
+                ],
+                "evidence_en": "Scientists can develop new technologies to reduce emissions from factories and vehicles.\nThese technologies can help businesses reduce their negative environmental impact.\nAs a result, industrial production can become cleaner and more efficient.",
+                "evidence_vi": "Các nhà khoa học có thể nghiên cứu những công nghệ mới để giảm lượng khí thải từ nhà máy và phương tiện giao thông.\nNhững công nghệ này có thể giúp các doanh nghiệp giảm tác động tiêu cực đến môi trường.\nNhờ đó, hoạt động sản xuất có thể trở nên sạch hơn và hiệu quả hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "reduce carbon emissions",
+                      "vi": "giảm khí thải carbon"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "energy-efficient technology",
+                      "vi": "công nghệ tiết kiệm năng lượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sustainable development",
+                      "vi": "phát triển bền vững"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 03 (ĐỒNG Ý): BẢO VỆ RỪNG VÀ HỆ SINH THÁI TỰ NHIÊN (PROTECTING FORESTS AND NATURAL ECOSYSTEMS)",
+                "point_en": "Investment in environmental programmes helps protect forests and natural ecosystems.",
+                "point_vi": "Đầu tư vào các chương trình bảo vệ môi trường giúp bảo tồn rừng và các hệ sinh thái tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "protect natural ecosystems",
+                    "vi": "bảo vệ hệ sinh thái tự nhiên"
+                  }
+                ],
+                "evidence_en": "Governments can organize tree-planting programmes and forest restoration projects.\nTrees absorb carbon dioxide and help improve air quality.\nThis helps protect the natural habitats of humans and animals.",
+                "evidence_vi": "Chính phủ có thể tổ chức các chương trình trồng cây và phục hồi rừng.\nCây xanh hấp thụ carbon dioxide và giúp cải thiện chất lượng không khí.\nĐiều này góp phần bảo vệ môi trường sống của con người và động vật.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "forest restoration",
+                      "vi": "phục hồi rừng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "carbon dioxide",
+                      "vi": "khí carbon dioxide"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain biodiversity",
+                      "vi": "duy trì đa dạng sinh học"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 04 (ĐỒNG Ý): NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VÀ KHUYẾN KHÍCH LỐI SỐNG XANH (RAISING PUBLIC AWARENESS AND ENCOURAGING GREEN LIFESTYLES)",
+                "point_en": "Government investment in environmental education programmes can encourage people to adopt more environmentally friendly habits.",
+                "point_vi": "Chính phủ đầu tư vào các chương trình giáo dục môi trường có thể khuyến khích người dân thay đổi thói quen theo hướng thân thiện với môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "environmental awareness",
+                    "vi": "nhận thức về môi trường"
+                  },
+                  {
+                    "en": "green lifestyle",
+                    "vi": "lối sống xanh"
+                  }
+                ],
+                "evidence_en": "Governments can organize public campaigns to help people understand climate change better.\nPeople can learn to save electricity, reduce plastic waste and recycle products.\nThese habits help reduce human negative impacts on the environment.",
+                "evidence_vi": "Chính phủ có thể tổ chức các chiến dịch truyền thông để giúp người dân hiểu rõ hơn về biến đổi khí hậu.\nNgười dân có thể học cách tiết kiệm điện, giảm rác thải nhựa và tái chế đồ dùng.\nNhững thói quen này giúp giảm tác động tiêu cực của con người đến môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "climate change",
+                      "vi": "biến đổi khí hậu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recycle household waste",
+                      "vi": "tái chế rác thải sinh hoạt"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "environmental degradation",
+                      "vi": "suy thoái môi trường"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 05 (ĐỒNG Ý): CHUẨN BỊ VÀ GIẢM THIỂU TÁC ĐỘNG CỦA THIÊN TAI DO BIẾN ĐỔI KHÍ HẬU (PREPARING FOR AND REDUCING THE IMPACT OF CLIMATE-RELATED DISASTERS)",
+                "point_en": "Government investment helps countries prepare for and reduce the damage caused by extreme weather events.",
+                "point_vi": "Đầu tư của chính phủ giúp các quốc gia chuẩn bị tốt hơn và giảm thiểu thiệt hại do các hiện tượng thời tiết cực đoan gây ra.",
+                "point_collocations": [
+                  {
+                    "en": "extreme weather events",
+                    "vi": "các hiện tượng thời tiết cực đoan"
+                  }
+                ],
+                "evidence_en": "Governments can develop early warning systems for storms, floods and droughts.\nPeople can receive timely information and prepare ways to protect themselves.\nThis helps reduce damage to human lives and property.",
+                "evidence_vi": "Chính phủ có thể xây dựng hệ thống cảnh báo sớm về bão, lũ lụt và hạn hán.\nNgười dân có thể nhận được thông tin kịp thời và chuẩn bị các biện pháp bảo vệ bản thân.\nĐiều này giúp giảm thiệt hại về người và tài sản.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "early warning systems",
+                      "vi": "hệ thống cảnh báo sớm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "flood-resistant infrastructure",
+                      "vi": "cơ sở hạ tầng chống ngập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "minimize economic losses",
+                      "vi": "giảm thiểu thiệt hại kinh tế"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO 01 (ĐỒNG Ý): PHÁT TRIỂN CÁC NGUỒN NĂNG LƯỢNG SẠCH (DEVELOPING CLEAN ENERGY SOURCES)",
+                "point_en": "Government investment can promote the development and use of clean energy sources.",
+                "point_vi": "Đầu tư của chính phủ có thể thúc đẩy việc phát triển và sử dụng các nguồn năng lượng sạch.",
+                "point_collocations": [
+                  {
+                    "en": "renewable energy",
+                    "vi": "năng lượng tái tạo"
+                  },
+                  {
+                    "en": "solar and wind power",
+                    "vi": "năng lượng mặt trời và gió"
+                  }
+                ],
+                "evidence_en": "Governments can fund research projects and the development of renewable energy infrastructure.\nSupporting clean energy companies can lower costs and make these energy sources more widely available.\nWhen renewable energy is widely used, countries can reduce greenhouse gas emissions from electricity generation.\nThis helps limit global warming and build a sustainable energy system for the future.",
+                "evidence_vi": "Chính phủ có thể tài trợ cho các dự án nghiên cứu và xây dựng cơ sở hạ tầng năng lượng tái tạo.\nViệc hỗ trợ các công ty sản xuất năng lượng sạch có thể giúp giảm chi phí và khiến những nguồn năng lượng này trở nên phổ biến hơn.\nKhi năng lượng tái tạo được sử dụng rộng rãi, các quốc gia có thể giảm lượng khí nhà kính từ hoạt động sản xuất điện.\nĐiều này góp phần hạn chế sự nóng lên toàn cầu và xây dựng một hệ thống năng lượng bền vững trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "renewable energy",
+                      "vi": "năng lượng tái tạo"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "invest heavily in",
+                      "vi": "đầu tư mạnh vào"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "greenhouse gas emissions",
+                      "vi": "khí thải nhà kính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "global warming",
+                      "vi": "sự nóng lên toàn cầu"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 02 (ĐỒNG Ý): PHÁT TRIỂN CÔNG NGHỆ THÂN THIỆN VỚI MÔI TRƯỜNG (DEVELOPING ENVIRONMENTALLY FRIENDLY TECHNOLOGY)",
+                "point_en": "Government investment in research and technological innovation can create effective solutions to combat climate change.",
+                "point_vi": "Chính phủ đầu tư vào nghiên cứu và đổi mới công nghệ có thể tạo ra những giải pháp hiệu quả để chống biến đổi khí hậu.",
+                "point_collocations": [
+                  {
+                    "en": "technological innovation",
+                    "vi": "đổi mới công nghệ"
+                  },
+                  {
+                    "en": "energy-efficient technology",
+                    "vi": "công nghệ tiết kiệm năng lượng"
+                  }
+                ],
+                "evidence_en": "Governments can fund universities and research institutes to develop energy-efficient technologies and carbon-reduction solutions.\nThese innovations can help industries reduce greenhouse gas emissions without stopping their production activities.\nGovernments can also help businesses adopt new technologies through grants and financial incentives.\nThis helps accelerate the transition to a greener and more sustainable economy.",
+                "evidence_vi": "Chính phủ có thể tài trợ cho các trường đại học và viện nghiên cứu để phát triển công nghệ tiết kiệm năng lượng và giảm phát thải carbon.\nNhững đổi mới này có thể giúp các ngành công nghiệp giảm lượng khí nhà kính mà không phải ngừng hoạt động sản xuất.\nChính phủ cũng có thể hỗ trợ doanh nghiệp ứng dụng công nghệ mới thông qua các khoản trợ cấp và ưu đãi tài chính.\nĐiều này giúp đẩy nhanh quá trình chuyển đổi sang nền kinh tế xanh và bền vững hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "energy-efficient technology",
+                      "vi": "công nghệ tiết kiệm năng lượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "reduce carbon emissions",
+                      "vi": "giảm khí thải carbon"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "technological innovation",
+                      "vi": "đổi mới công nghệ"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sustainable development",
+                      "vi": "phát triển bền vững"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 03 (ĐỒNG Ý): BẢO VỆ RỪNG VÀ HỆ SINH THÁI TỰ NHIÊN (PROTECTING FORESTS AND NATURAL ECOSYSTEMS)",
+                "point_en": "Investment in environmental programmes helps protect forests and natural ecosystems.",
+                "point_vi": "Đầu tư vào các chương trình bảo vệ môi trường giúp bảo tồn rừng và các hệ sinh thái tự nhiên.",
+                "point_collocations": [
+                  {
+                    "en": "forest restoration",
+                    "vi": "phục hồi rừng"
+                  },
+                  {
+                    "en": "protect natural ecosystems",
+                    "vi": "bảo vệ hệ sinh thái tự nhiên"
+                  }
+                ],
+                "evidence_en": "Governments can allocate funding to prevent deforestation and restore damaged forest areas.\nForests play an important role in absorbing carbon dioxide and regulating the climate.\nConservation programmes also help maintain biodiversity and protect ecosystems from climate-related changes.\nIn the long term, these activities help maintain ecological balance and preserve natural resources for future generations.",
+                "evidence_vi": "Chính phủ có thể phân bổ ngân sách để ngăn chặn nạn phá rừng và phục hồi những khu vực rừng bị suy thoái.\nRừng đóng vai trò quan trọng trong việc hấp thụ carbon dioxide và điều hòa khí hậu.\nCác chương trình bảo tồn cũng giúp duy trì đa dạng sinh học và bảo vệ hệ sinh thái trước những thay đổi của khí hậu.\nVề lâu dài, những hoạt động này góp phần duy trì sự cân bằng sinh thái và bảo vệ tài nguyên thiên nhiên cho các thế hệ tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "prevent deforestation",
+                      "vi": "ngăn chặn nạn phá rừng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "carbon dioxide",
+                      "vi": "khí carbon dioxide"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "maintain biodiversity",
+                      "vi": "duy trì đa dạng sinh học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "protect natural ecosystems",
+                      "vi": "bảo vệ hệ sinh thái tự nhiên"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 04 (ĐỒNG Ý): NÂNG CAO NHẬN THỨC CỘNG ĐỒNG VÀ KHUYẾN KHÍCH LỐI SỐNG XANH (RAISING PUBLIC AWARENESS AND ENCOURAGING GREEN LIFESTYLES)",
+                "point_en": "Government investment in environmental education programmes can encourage people to adopt more environmentally friendly habits.",
+                "point_vi": "Chính phủ đầu tư vào các chương trình giáo dục môi trường có thể khuyến khích người dân thay đổi thói quen theo hướng thân thiện với môi trường.",
+                "point_collocations": [
+                  {
+                    "en": "environmental awareness",
+                    "vi": "nhận thức về môi trường"
+                  },
+                  {
+                    "en": "green lifestyle",
+                    "vi": "lối sống xanh"
+                  }
+                ],
+                "evidence_en": "Educational programmes can help people understand the connection between daily activities and greenhouse gas emissions.\nWhen people understand the consequences of climate change, they may actively choose more environmentally friendly transport and products.\nWidespread public participation can create a greater positive impact than individual efforts alone.\nThis helps build a community with a stronger sense of environmental responsibility.",
+                "evidence_vi": "Các chương trình giáo dục có thể giúp người dân hiểu mối liên hệ giữa những hoạt động hằng ngày và lượng khí thải gây hiệu ứng nhà kính.\nKhi nhận thức được hậu quả của biến đổi khí hậu, người dân có thể chủ động lựa chọn những phương tiện và sản phẩm thân thiện với môi trường hơn.\nSự tham gia của đông đảo người dân có thể tạo ra tác động tích cực lớn hơn so với những nỗ lực riêng lẻ.\nĐiều này giúp xây dựng một cộng đồng có trách nhiệm hơn trong việc bảo vệ môi trường.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "greenhouse gas emissions",
+                      "vi": "khí thải nhà kính"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "green lifestyle",
+                      "vi": "lối sống xanh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "environmental awareness",
+                      "vi": "nhận thức về môi trường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "recycle household waste",
+                      "vi": "tái chế rác thải sinh hoạt"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 05 (ĐỒNG Ý): CHUẨN BỊ VÀ GIẢM THIỂU TÁC ĐỘNG CỦA THIÊN TAI DO BIẾN ĐỔI KHÍ HẬU (PREPARING FOR AND REDUCING THE IMPACT OF CLIMATE-RELATED DISASTERS)",
+                "point_en": "Government investment helps countries prepare for and reduce the damage caused by extreme weather events.",
+                "point_vi": "Đầu tư của chính phủ giúp các quốc gia chuẩn bị tốt hơn và giảm thiểu thiệt hại do các hiện tượng thời tiết cực đoan gây ra.",
+                "point_collocations": [
+                  {
+                    "en": "extreme weather events",
+                    "vi": "các hiện tượng thời tiết cực đoan"
+                  },
+                  {
+                    "en": "early warning systems",
+                    "vi": "hệ thống cảnh báo sớm"
+                  }
+                ],
+                "evidence_en": "Governments can invest in drainage systems, sea dikes and flood-resistant infrastructure.\nThese structures help cities and residential areas cope better with floods and rising sea levels.\nEarly warning systems also give authorities and residents more time to evacuate and prepare for natural disasters.\nAs a result, countries can minimize economic losses and protect people's lives.",
+                "evidence_vi": "Chính phủ có thể đầu tư vào hệ thống thoát nước, đê biển và cơ sở hạ tầng chống ngập.\nNhững công trình này giúp các thành phố và khu dân cư đối phó tốt hơn với lũ lụt và nước biển dâng.\nHệ thống cảnh báo sớm cũng giúp chính quyền và người dân có thêm thời gian sơ tán và chuẩn bị ứng phó với thiên tai.\nNhờ đó, các quốc gia có thể giảm thiểu thiệt hại kinh tế và bảo vệ cuộc sống của người dân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "flood-resistant infrastructure",
+                      "vi": "cơ sở hạ tầng chống ngập"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "rising sea levels",
+                      "vi": "mực nước biển dâng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "early warning systems",
+                      "vi": "hệ thống cảnh báo sớm"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "minimize economic losses",
+                      "vi": "giảm thiểu thiệt hại kinh tế"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "climate change",
+              "vi": "biến đổi khí hậu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "global warming",
+              "vi": "sự nóng lên toàn cầu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "extreme weather events",
+              "vi": "các hiện tượng thời tiết cực đoan",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "rising sea levels",
+              "vi": "mực nước biển dâng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "environmental degradation",
+              "vi": "suy thoái môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "invest heavily in",
+              "vi": "đầu tư mạnh vào",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "combat climate change",
+              "vi": "chống biến đổi khí hậu",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "renewable energy",
+              "vi": "năng lượng tái tạo",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "solar and wind power",
+              "vi": "năng lượng mặt trời và gió",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "energy-efficient technology",
+              "vi": "công nghệ tiết kiệm năng lượng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "reduce carbon emissions",
+              "vi": "giảm khí thải carbon",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "forest restoration",
+              "vi": "phục hồi rừng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "prevent deforestation",
+              "vi": "ngăn chặn nạn phá rừng",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "protect natural ecosystems",
+              "vi": "bảo vệ hệ sinh thái tự nhiên",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "maintain biodiversity",
+              "vi": "duy trì đa dạng sinh học",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "environmental awareness",
+              "vi": "nhận thức về môi trường",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "green lifestyle",
+              "vi": "lối sống xanh",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "recycle household waste",
+              "vi": "tái chế rác thải sinh hoạt",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "combat",
+                "ipa": "/ˈkɒm.bæt/",
+                "pos": "v",
+                "vi": "chống lại, đối phó với",
+                "level": "B1, B2",
+                "example_en": "Countries must work together to combat global climate change effectively.",
+                "example_vi": "Các quốc gia phải hợp tác cùng nhau để chống lại biến đổi khí hậu toàn cầu hiệu quả."
+              },
+              {
+                "word": "renewable",
+                "ipa": "/rɪˈnjuː.ə.bəl/",
+                "pos": "adj",
+                "vi": "có thể tái tạo",
+                "level": "B1, B2",
+                "example_en": "Wind and solar power are clean, renewable sources of electricity.",
+                "example_vi": "Năng lượng gió và mặt trời là những nguồn điện sạch, có thể tái tạo."
+              },
+              {
+                "word": "infrastructure",
+                "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+                "pos": "n",
+                "vi": "cơ sở hạ tầng",
+                "level": "B1, B2",
+                "example_en": "Coastal cities need stronger infrastructure to deal with heavy storms.",
+                "example_vi": "Các thành phố ven biển cần cơ sở hạ tầng vững chắc hơn để ứng phó với bão lớn."
+              },
+              {
+                "word": "innovation",
+                "ipa": "/ˌɪn.əˈveɪ.ʃən/",
+                "pos": "n",
+                "vi": "sự đổi mới, sáng kiến",
+                "level": "B1, B2",
+                "example_en": "Green innovation helps factories produce goods with far less pollution.",
+                "example_vi": "Đổi mới xanh giúp các nhà máy sản xuất hàng hóa với mức ô nhiễm thấp hơn nhiều."
+              },
+              {
+                "word": "grant",
+                "ipa": "/ɡrɑːnt/",
+                "pos": "n",
+                "vi": "khoản trợ cấp, tài trợ",
+                "level": "B1, B2",
+                "example_en": "Universities receive government grants to research cleaner battery technology.",
+                "example_vi": "Các trường đại học nhận khoản tài trợ của chính phủ để nghiên cứu công nghệ pin sạch hơn."
+              },
+              {
+                "word": "transition",
+                "ipa": "/trænˈzɪʃ.ən/",
+                "pos": "n",
+                "vi": "quá trình chuyển đổi",
+                "level": "B1, B2",
+                "example_en": "Public funding speeds up the transition from coal power to clean energy.",
+                "example_vi": "Nguồn vốn công đẩy nhanh quá trình chuyển đổi từ điện than sang năng lượng sạch."
+              },
+              {
+                "word": "allocate",
+                "ipa": "/ˈæl.ə.keɪt/",
+                "pos": "v",
+                "vi": "phân bổ (ngân sách, nguồn lực)",
+                "level": "B1, B2",
+                "example_en": "Local governments should allocate more funds to forest protection projects.",
+                "example_vi": "Chính quyền địa phương nên phân bổ thêm kinh phí cho các dự án bảo vệ rừng."
+              },
+              {
+                "word": "absorb",
+                "ipa": "/əbˈzɔːb/",
+                "pos": "v",
+                "vi": "hấp thụ",
+                "level": "B1, B2",
+                "example_en": "Healthy forests naturally absorb large amounts of carbon dioxide every year.",
+                "example_vi": "Những khu rừng khỏe mạnh hấp thụ tự nhiên lượng lớn khí carbon dioxide mỗi năm."
+              },
+              {
+                "word": "biodiversity",
+                "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+                "pos": "n",
+                "vi": "đa dạng sinh học",
+                "level": "B1, B2",
+                "example_en": "National parks help preserve wildlife habitats and protect biodiversity.",
+                "example_vi": "Các vườn quốc gia giúp bảo tồn môi trường sống động vật hoang dã và bảo vệ đa dạng sinh học."
+              },
+              {
+                "word": "ecosystem",
+                "ipa": "/ˈiː.kəʊ.sɪs.təm/",
+                "pos": "n",
+                "vi": "hệ sinh thái",
+                "level": "B1, B2",
+                "example_en": "Rising ocean temperatures put marine ecosystems under serious threat.",
+                "example_vi": "Nhiệt độ đại dương tăng cao đặt các hệ sinh thái biển trước mối đe dọa nghiêm trọng."
+              },
+              {
+                "word": "campaign",
+                "ipa": "/kæmˈpeɪn/",
+                "pos": "n",
+                "vi": "chiến dịch",
+                "level": "B1, B2",
+                "example_en": "Television campaigns encourage families to save electricity at home.",
+                "example_vi": "Các chiến dịch truyền hình khuyến khích các gia đình tiết kiệm điện tại nhà."
+              },
+              {
+                "word": "drought",
+                "ipa": "/draʊt/",
+                "pos": "n",
+                "vi": "hạn hán",
+                "level": "B1, B2",
+                "example_en": "Long periods of drought can destroy crops and cause water shortages.",
+                "example_vi": "Những đợt hạn hán kéo dài có thể phá hủy mùa màng và gây thiếu nước."
+              },
+              {
+                "word": "evacuate",
+                "ipa": "/ɪˈvæk.ju.eɪt/",
+                "pos": "v",
+                "vi": "sơ tán",
+                "level": "B1, B2",
+                "example_en": "Early weather alerts give coastal villagers enough time to evacuate safely.",
+                "example_vi": "Cảnh báo thời tiết sớm cho người dân ven biển đủ thời gian sơ tán an toàn."
+              },
+              {
+                "word": "minimize",
+                "ipa": "/ˈmɪn.ɪ.maɪz/",
+                "pos": "v",
+                "vi": "giảm thiểu",
+                "level": "B1, B2",
+                "example_en": "Better drainage systems help cities minimize damage during heavy floods.",
+                "example_vi": "Hệ thống thoát nước tốt hơn giúp các thành phố giảm thiểu thiệt hại trong các trận lũ lớn."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Biến đổi Khí hậu, Năng lượng Sạch & Đổi mới Công nghệ (Climate & Clean Energy)",
+                "icon": "⚡",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "climate change",
+                    "vi": "biến đổi khí hậu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Climate change affects agriculture, coastal cities, and human health worldwide.",
+                    "example_vi": "Biến đổi khí hậu ảnh hưởng đến nông nghiệp, các thành phố ven biển và sức khỏe con người trên toàn cầu."
+                  },
+                  {
+                    "en": "global warming",
+                    "vi": "sự nóng lên toàn cầu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Cutting greenhouse gases is essential to slow down global warming.",
+                    "example_vi": "Cắt giảm khí nhà kính là điều thiết yếu để làm chậm sự nóng lên toàn cầu."
+                  },
+                  {
+                    "en": "extreme weather events",
+                    "vi": "các hiện tượng thời tiết cực đoan",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Stronger storms and heatwaves are becoming common extreme weather events.",
+                    "example_vi": "Những cơn bão mạnh hơn và đợt nắng nóng đang trở thành các hiện tượng thời tiết cực đoan phổ biến."
+                  },
+                  {
+                    "en": "rising sea levels",
+                    "vi": "mực nước biển dâng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Rising sea levels threaten millions of residents in low-lying coastal regions.",
+                    "example_vi": "Mực nước biển dâng đe dọa hàng triệu cư dân tại các vùng ven biển trũng thấp."
+                  },
+                  {
+                    "en": "environmental degradation",
+                    "vi": "suy thoái môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Uncontrolled industrial waste accelerates soil and water environmental degradation.",
+                    "example_vi": "Chất thải công nghiệp không kiểm soát đẩy nhanh tình trạng suy thoái môi trường đất và nước."
+                  },
+                  {
+                    "en": "invest heavily in",
+                    "vi": "đầu tư mạnh vào",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Many governments now invest heavily in solar farms and public transport.",
+                    "example_vi": "Nhiều chính phủ hiện đầu tư mạnh vào các trang trại điện mặt trời và giao thông công cộng."
+                  },
+                  {
+                    "en": "combat climate change",
+                    "vi": "chống biến đổi khí hậu",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Long-term national budgets are necessary to combat climate change successfully.",
+                    "example_vi": "Ngân sách quốc gia dài hạn là cần thiết để chống biến đổi khí hậu thành công."
+                  },
+                  {
+                    "en": "renewable energy",
+                    "vi": "năng lượng tái tạo",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Expanding renewable energy reduces a nation's reliance on imported coal and oil.",
+                    "example_vi": "Mở rộng năng lượng tái tạo giúp giảm sự phụ thuộc của quốc gia vào than và dầu nhập khẩu."
+                  },
+                  {
+                    "en": "solar and wind power",
+                    "vi": "năng lượng mặt trời và gió",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Solar and wind power have become much more affordable over the past decade.",
+                    "example_vi": "Năng lượng mặt trời và gió đã trở nên hợp túi tiền hơn nhiều trong thập kỷ qua."
+                  },
+                  {
+                    "en": "fossil fuels",
+                    "vi": "nhiên liệu hóa thạch",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Burning fossil fuels in power plants is a major source of air pollution.",
+                    "example_vi": "Đốt nhiên liệu hóa thạch tại các nhà máy điện là nguồn gây ô nhiễm không khí lớn."
+                  },
+                  {
+                    "en": "greenhouse gas emissions",
+                    "vi": "khí thải nhà kính",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Clean electricity generation helps lower national greenhouse gas emissions.",
+                    "example_vi": "Sản xuất điện sạch giúp giảm lượng khí thải nhà kính của quốc gia."
+                  },
+                  {
+                    "en": "carbon dioxide",
+                    "vi": "khí carbon dioxide",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Planting new forests helps absorb excess carbon dioxide from the atmosphere.",
+                    "example_vi": "Trồng rừng mới giúp hấp thụ lượng khí carbon dioxide dư thừa từ khí quyển."
+                  },
+                  {
+                    "en": "carbon emissions",
+                    "vi": "khí thải carbon",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Electric buses produce zero direct carbon emissions during daily city trips.",
+                    "example_vi": "Xe buýt điện không tạo ra khí thải carbon trực tiếp trong các chuyến đi hằng ngày trong thành phố."
+                  },
+                  {
+                    "en": "technological innovation",
+                    "vi": "đổi mới công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public grants for universities often lead to useful green technological innovation.",
+                    "example_vi": "Các khoản tài trợ công cho trường đại học thường dẫn đến những đổi mới công nghệ xanh hữu ích."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Bảo tồn Rừng, Lối sống Xanh & Ứng phó Thiên tai (Conservation & Resilience)",
+                "icon": "🌳",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "energy-efficient technology",
+                    "vi": "công nghệ tiết kiệm năng lượng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Energy-efficient technology helps factories lower electricity bills and pollution.",
+                    "example_vi": "Công nghệ tiết kiệm năng lượng giúp các nhà máy giảm hóa đơn điện và ô nhiễm."
+                  },
+                  {
+                    "en": "reduce carbon emissions",
+                    "vi": "giảm khí thải carbon",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Modern manufacturing machines enable companies to reduce carbon emissions steadily.",
+                    "example_vi": "Máy móc sản xuất hiện đại cho phép các công ty giảm khí thải carbon đều đặn."
+                  },
+                  {
+                    "en": "forest restoration",
+                    "vi": "phục hồi rừng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "National forest restoration programmes bring damaged hillsides back to life.",
+                    "example_vi": "Các chương trình phục hồi rừng quốc gia mang lại sức sống cho những sườn đồi bị tàn phá."
+                  },
+                  {
+                    "en": "prevent deforestation",
+                    "vi": "ngăn chặn nạn phá rừng",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Strict forest patrols and clear laws help governments prevent deforestation.",
+                    "example_vi": "Tuần tra rừng nghiêm ngặt và luật pháp rõ ràng giúp chính phủ ngăn chặn nạn phá rừng."
+                  },
+                  {
+                    "en": "protect natural ecosystems",
+                    "vi": "bảo vệ hệ sinh thái tự nhiên",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Conservation funding is essential to protect natural ecosystems for future generations.",
+                    "example_vi": "Nguồn vốn bảo tồn là thiết yếu để bảo vệ hệ sinh thái tự nhiên cho các thế hệ tương lai."
+                  },
+                  {
+                    "en": "maintain biodiversity",
+                    "vi": "duy trì đa dạng sinh học",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Preserving wetlands and forests helps countries maintain biodiversity.",
+                    "example_vi": "Bảo tồn vùng đất ngập nước và rừng giúp các quốc gia duy trì đa dạng sinh học."
+                  },
+                  {
+                    "en": "environmental awareness",
+                    "vi": "nhận thức về môi trường",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "School projects build strong environmental awareness among young children.",
+                    "example_vi": "Các dự án học đường xây dựng nhận thức về môi trường vững chắc ở trẻ nhỏ."
+                  },
+                  {
+                    "en": "green lifestyle",
+                    "vi": "lối sống xanh",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Public campaigns encourage urban families to adopt a simple green lifestyle.",
+                    "example_vi": "Các chiến dịch cộng đồng khuyến khích các gia đình đô thị áp dụng lối sống xanh đơn giản."
+                  },
+                  {
+                    "en": "recycle household waste",
+                    "vi": "tái chế rác thải sinh hoạt",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Clear sorting bins make it easier for residents to recycle household waste.",
+                    "example_vi": "Thùng phân loại rác rõ ràng giúp cư dân dễ dàng tái chế rác thải sinh hoạt hơn."
+                  },
+                  {
+                    "en": "early warning systems",
+                    "vi": "hệ thống cảnh báo sớm",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Accurate early warning systems save thousands of lives before major typhoons.",
+                    "example_vi": "Hệ thống cảnh báo sớm chính xác cứu sống hàng nghìn người trước các cơn bão lớn."
+                  },
+                  {
+                    "en": "flood-resistant infrastructure",
+                    "vi": "cơ sở hạ tầng chống ngập",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Coastal cities are building sea dikes and flood-resistant infrastructure to protect homes.",
+                    "example_vi": "Các thành phố ven biển đang xây dựng đê biển và cơ sở hạ tầng chống ngập để bảo vệ nhà cửa."
+                  },
+                  {
+                    "en": "minimize economic losses",
+                    "vi": "giảm thiểu thiệt hại kinh tế",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Good disaster preparation helps nations minimize economic losses after storms.",
+                    "example_vi": "Chuẩn bị ứng phó thiên tai tốt giúp các quốc gia giảm thiểu thiệt hại kinh tế sau bão."
+                  },
+                  {
+                    "en": "sustainable development",
+                    "vi": "phát triển bền vững",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Clean energy and forest protection are key pillars of sustainable development.",
+                    "example_vi": "Năng lượng sạch và bảo vệ rừng là những trụ cột chính của phát triển bền vững."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>governments should invest heavily in finding and encouraging solutions to combat climate change</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>government investment can promote the development and use of clean energy sources</em></strong>. First, governments can invest in solar and wind power to reduce dependence on fossil fuels. These clean energy sources can help reduce harmful emissions every day. As a result, countries can develop more environmentally friendly energy systems.\n\n<strong>Another important reason is that</strong> <strong><em>government investment in research and technological innovation can create effective solutions to combat climate change</em></strong>. For example, scientists can develop new technologies to reduce emissions from factories and vehicles. These technologies can help businesses reduce their negative environmental impact. Consequently, industrial production can become much cleaner and more efficient.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>investment in environmental programmes helps protect forests and natural ecosystems</em></strong>. Specifically, governments can organize tree-planting programmes and forest restoration projects. Trees absorb carbon dioxide and help improve air quality in many regions. This also helps protect the natural habitats of both humans and animals.\n\nIn conclusion, I strongly agree with the idea that <strong>governments should invest heavily in finding and encouraging solutions to combat climate change</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that national leaders take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>chính phủ nên đầu tư mạnh vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên tôi đồng ý với quan điểm này là</strong> <strong><em>đầu tư của chính phủ có thể thúc đẩy sự phát triển và sử dụng các nguồn năng lượng sạch</em></strong>. Trước hết, chính phủ có thể đầu tư vào năng lượng mặt trời và năng lượng gió để giảm sự phụ thuộc vào nhiên liệu hóa thạch. Những nguồn năng lượng sạch này giúp giảm khí thải độc hại mỗi ngày. Nhờ đó, các quốc gia có thể xây dựng những hệ thống năng lượng thân thiện với môi trường hơn.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>đầu tư của chính phủ vào nghiên cứu và đổi mới công nghệ có thể tạo ra các giải pháp hiệu quả để chống biến đổi khí hậu</em></strong>. Ví dụ, các nhà khoa học có thể phát triển công nghệ mới nhằm giảm khí thải từ nhà máy và phương tiện giao thông. Những công nghệ này giúp doanh nghiệp giảm tác động tiêu cực đến môi trường. Do đó, hoạt động sản xuất công nghiệp có thể trở nên sạch hơn và hiệu quả hơn nhiều.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>đầu tư vào các chương trình môi trường giúp bảo vệ rừng và các hệ sinh thái tự nhiên</em></strong>. Cụ thể, chính phủ có thể tổ chức các chương trình trồng cây và dự án phục hồi rừng. Cây xanh hấp thụ carbon dioxide và giúp cải thiện chất lượng không khí ở nhiều khu vực. Điều này cũng giúp bảo vệ môi trường sống tự nhiên của cả con người và động vật.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>chính phủ nên đầu tư mạnh vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là các nhà lãnh đạo quốc gia cần cân nhắc nghiêm túc vấn đề này.",
+          "sample_b2": "In recent years, the idea that <strong>governments should invest heavily in finding and encouraging solutions to combat climate change</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>government investment can promote the development and use of clean energy sources</em></strong>. Governments can fund research projects and build renewable energy infrastructure across the country. Supporting clean energy companies lowers production costs and makes solar and wind power more widely available. When renewable energy is used broadly, nations cut greenhouse gas emissions and limit global warming effectively.\n\n<strong>Another important reason is that</strong> <strong><em>government investment in research and technological innovation can create effective solutions to combat climate change</em></strong>. Public budgets can fund universities and research institutes to develop energy-efficient technology and carbon-reduction solutions. Through grants and financial incentives, governments can also help industries adopt cleaner machines without stopping production. This accelerates the transition toward a greener and more sustainable economy.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>investment in environmental programmes helps protect forests and natural ecosystems</em></strong>. Governments can allocate funding to prevent deforestation and restore damaged forest areas. Because forests absorb carbon dioxide and regulate the climate, strong conservation programmes help maintain biodiversity and ecological balance. In the long term, these efforts preserve vital natural resources for future generations.\n\nIn conclusion, I strongly agree with the idea that <strong>governments should invest heavily in finding and encouraging solutions to combat climate change</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>chính phủ nên đầu tư mạnh vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu</strong> đã thu hút nhiều sự chú ý và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên tôi đồng ý với quan điểm này là</strong> <strong><em>đầu tư của chính phủ có thể thúc đẩy sự phát triển và sử dụng các nguồn năng lượng sạch</em></strong>. Chính phủ có thể tài trợ các dự án nghiên cứu và xây dựng cơ sở hạ tầng năng lượng tái tạo trên toàn quốc. Việc hỗ trợ các công ty năng lượng sạch giúp giảm chi phí sản xuất và khiến điện mặt trời, điện gió phổ biến hơn. Khi năng lượng tái tạo được sử dụng rộng rãi, các quốc gia giảm khí thải nhà kính và hạn chế sự nóng lên toàn cầu hiệu quả.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>đầu tư của chính phủ vào nghiên cứu và đổi mới công nghệ có thể tạo ra các giải pháp hiệu quả để chống biến đổi khí hậu</em></strong>. Ngân sách công có thể tài trợ các trường đại học và viện nghiên cứu để phát triển công nghệ tiết kiệm năng lượng và giải pháp giảm carbon. Thông qua các khoản trợ cấp và ưu đãi tài chính, chính phủ cũng có thể giúp các ngành công nghiệp áp dụng máy móc sạch hơn mà không ngừng sản xuất. Điều này đẩy nhanh quá trình chuyển đổi sang nền kinh tế xanh và bền vững hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>đầu tư vào các chương trình môi trường giúp bảo vệ rừng và các hệ sinh thái tự nhiên</em></strong>. Chính phủ có thể phân bổ ngân sách để ngăn chặn nạn phá rừng và phục hồi những khu vực rừng bị suy thoái. Vì rừng hấp thụ khí carbon dioxide và điều hòa khí hậu, các chương trình bảo tồn mạnh mẽ giúp duy trì đa dạng sinh học và cân bằng sinh thái. Về lâu dài, những nỗ lực này bảo tồn tài nguyên thiên nhiên thiết yếu cho các thế hệ tương lai.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>chính phủ nên đầu tư mạnh vào việc tìm kiếm và khuyến khích các giải pháp chống biến đổi khí hậu</strong>. Những lập luận được trình bày ở trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được cân nhắc kỹ lưỡng trong xã hội hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Climate Action: Investing in Renewable Energy and Clean Innovation",
+              "source": "United Nations Climate Action",
+              "url": "https://www.un.org/en/climatechange/raising-ambition/renewable-energy",
+              "summary": "Phân tích vai trò đầu tư công vào năng lượng mặt trời, gió và công nghệ giảm phát thải carbon để ứng phó với biến đổi khí hậu."
+            },
+            {
+              "title": "Forests, Biodiversity, and Natural Climate Solutions",
+              "source": "World Wildlife Fund (WWF)",
+              "url": "https://www.worldwildlife.org/initiatives/climate",
+              "summary": "Trình bày tầm quan trọng của việc ngăn chặn phá rừng, phục hồi rừng và bảo vệ hệ sinh thái tự nhiên nhằm hấp thụ CO2."
+            },
+            {
+              "title": "Early Warning Systems and Flood-Resistant Infrastructure",
+              "source": "World Meteorological Organization (WMO)",
+              "url": "https://wmo.int/topics/early-warning-systems",
+              "summary": "Đánh giá cách hệ thống cảnh báo sớm, đê biển và cơ sở hạ tầng chống ngập giúp giảm thiệt hại về người và kinh tế trước thiên tai."
+            },
+            {
+              "title": "Public Policies for Sustainable Development and Green Lifestyles",
+              "source": "OECD Climate Change",
+              "url": "https://www.oecd.org/en/topics/climate-change.html",
+              "summary": "Tổng hợp các chính sách hỗ trợ doanh nghiệp chuyển đổi công nghệ xanh và chiến dịch giáo dục nâng cao ý thức cộng đồng."
+            }
+          ]
+        }
       },
       {
         "id": 24,
