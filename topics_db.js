@@ -309424,13 +309424,898 @@ const ESSAY_DATA = [
         "title_en": "A good English speaker can gain valuable knowledge from international resources.",
         "title_vi": "Người nói tiếng Anh giỏi có thể tiếp cận kho tri thức quốc tế.",
         "paraphrases": [
-          "People with strong English skills can access valuable knowledge from global sources.",
-          "A high level of English allows learners to acquire useful information from worldwide materials.",
-          "Being fluent in / good at English enables/allows individuals to benefit from international academic resources."
+          {
+            "en": "People proficient in English can access international resources and specialized materials before they are translated.",
+            "vi": "Những người thành thạo tiếng Anh có thể tiếp cận nguồn tài liệu quốc tế và tài liệu chuyên ngành trước khi chúng được dịch."
+          },
+          {
+            "en": "expanding one's knowledge through academic journals, global websites, and online learning platforms",
+            "vi": "mở rộng kiến thức thông qua các tạp chí học thuật, trang web toàn cầu và nền tảng học trực tuyến"
+          },
+          {
+            "en": "participating in international educational opportunities and professional training programmes taught by foreign experts",
+            "vi": "tham gia các cơ hội giáo dục quốc tế và chương trình đào tạo chuyên môn do chuyên gia nước ngoài giảng dạy"
+          },
+          {
+            "en": "keeping up with the latest scientific research, research findings, and rapid technological developments",
+            "vi": "cập nhật các nghiên cứu khoa học, kết quả nghiên cứu và những tiến bộ công nghệ nhanh chóng mới nhất"
+          },
+          {
+            "en": "applying updated international knowledge to practice for career advancement",
+            "vi": "áp dụng kiến thức quốc tế cập nhật vào thực tiễn để thăng tiến trong sự nghiệp"
+          },
+          {
+            "en": "becoming more competitive in the job market by learning global professional standards",
+            "vi": "trở nên có tính cạnh tranh hơn trên thị trường lao động nhờ học hỏi các tiêu chuẩn nghề nghiệp toàn cầu"
+          },
+          {
+            "en": "developing critical thinking skills, broader perspectives, and the ability to evaluate the reliability of information",
+            "vi": "phát triển kỹ năng tư duy phản biện, góc nhìn rộng hơn và khả năng đánh giá độ tin cậy của thông tin"
+          }
         ],
         "context": "English has become an international language and is widely used in education, business, science, and technology. As a result, people who are proficient in English can access a vast amount of information from books, academic journals, websites, online courses, and other international resources. Some people therefore believe that a good English speaker can gain valuable knowledge that may not be easily available to those who do not know the language.",
         "prompt": "Do you agree or disagree with this view? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "has_full_details": true,
+        "tags": "[Opinion / Agree]",
+        "context_vi": "Tiếng Anh đã trở thành một ngôn ngữ quốc tế và được sử dụng rộng rãi trong giáo dục, kinh doanh, khoa học và công nghệ. Nhờ đó, những người thành thạo tiếng Anh có thể tiếp cận một lượng thông tin khổng lồ từ sách, tạp chí học thuật, trang web, khóa học trực tuyến và các nguồn tài nguyên quốc tế khác. Vì vậy, một số người tin rằng người giỏi tiếng Anh có thể tiếp thu nhiều kiến thức quý giá mà những người không biết ngôn ngữ này khó có thể tiếp cận dễ dàng.",
+        "prompt_vi": "Bạn đồng ý hay không đồng ý với quan điểm này? Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LÝ DO 01 (ĐỒNG Ý): TIẾP CẬN NGUỒN THÔNG TIN ĐA DẠNG (ACCESS TO A WIDE RANGE OF INFORMATION)",
+                "point_en": "People who are proficient in English can access a wider range of international information and materials.",
+                "point_vi": "Những người giỏi tiếng Anh có thể tiếp cận nhiều nguồn thông tin và tài liệu quốc tế hơn.",
+                "point_collocations": [
+                  {
+                    "en": "be proficient in English",
+                    "vi": "thành thạo tiếng Anh"
+                  },
+                  {
+                    "en": "a wide range of information",
+                    "vi": "nhiều nguồn thông tin đa dạng"
+                  }
+                ],
+                "evidence_en": "They can read books, newspapers and online articles in English.\nAs a result, they can explore different topics and expand their knowledge.\nThey also have more choices of reading materials than people who only use their mother tongue.",
+                "evidence_vi": "Họ có thể đọc sách, báo và các bài viết trực tuyến bằng tiếng Anh.\nNhờ đó, họ có thể tìm hiểu nhiều chủ đề khác nhau và mở rộng kiến thức.\nHọ cũng có nhiều lựa chọn tài liệu hơn so với những người chỉ sử dụng tiếng mẹ đẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "access international resources",
+                      "vi": "tiếp cận nguồn tài liệu quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "expand one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "specialized materials",
+                      "vi": "tài liệu chuyên ngành"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 02 (ĐỒNG Ý): TIẾP CẬN NỀN GIÁO DỤC QUỐC TẾ (ACCESS TO INTERNATIONAL EDUCATION)",
+                "point_en": "English helps learners access more international educational opportunities and resources.",
+                "point_vi": "Tiếng Anh giúp người học tiếp cận nhiều cơ hội học tập và nguồn giáo dục quốc tế.",
+                "point_collocations": [
+                  {
+                    "en": "international educational opportunities",
+                    "vi": "cơ hội giáo dục quốc tế"
+                  }
+                ],
+                "evidence_en": "They can take online courses offered by foreign universities.\nThey can gain additional knowledge and learn new skills from these courses.\nThis helps them improve their education and develop themselves.",
+                "evidence_vi": "Họ có thể tham gia các khóa học trực tuyến do các trường đại học nước ngoài cung cấp.\nHọ có thể học thêm kiến thức và kỹ năng mới từ những khóa học này.\nĐiều này giúp họ cải thiện trình độ học vấn và phát triển bản thân.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online learning platforms",
+                      "vi": "nền tảng học trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "expand one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international educational opportunities",
+                      "vi": "cơ hội giáo dục quốc tế"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 03 (ĐỒNG Ý): CẬP NHẬT TIẾN BỘ KHOA HỌC VÀ CÔNG NGHỆ (KEEPING UP WITH SCIENTIFIC AND TECHNOLOGICAL DEVELOPMENTS)",
+                "point_en": "English helps people keep up with the latest developments in science and technology.",
+                "point_vi": "Tiếng Anh giúp mọi người cập nhật những tiến bộ mới trong khoa học và công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "technological developments",
+                    "vi": "những tiến bộ công nghệ"
+                  },
+                  {
+                    "en": "keep up with the latest trends",
+                    "vi": "cập nhật những xu hướng mới nhất"
+                  }
+                ],
+                "evidence_en": "Much new information about science and technology is published in English.\nPeople who know English can read this information without waiting for translations.\nThis helps them learn more about new inventions and technologies.",
+                "evidence_vi": "Nhiều thông tin mới về khoa học và công nghệ được đăng tải bằng tiếng Anh.\nNgười biết tiếng Anh có thể đọc những thông tin này mà không cần chờ bản dịch.\nĐiều này giúp họ hiểu thêm về những phát minh và công nghệ mới.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "scientific research",
+                      "vi": "nghiên cứu khoa học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "research findings",
+                      "vi": "kết quả nghiên cứu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "technological developments",
+                      "vi": "những tiến bộ công nghệ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 04 (ĐỒNG Ý): NÂNG CAO KIẾN THỨC CHUYÊN MÔN VÀ PHÁT TRIỂN SỰ NGHIỆP (IMPROVING PROFESSIONAL KNOWLEDGE AND CAREER DEVELOPMENT)",
+                "point_en": "English proficiency helps people improve their professional knowledge and develop their careers.",
+                "point_vi": "Khả năng sử dụng tiếng Anh giúp mọi người nâng cao kiến thức chuyên môn và phát triển nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "career advancement",
+                    "vi": "sự thăng tiến trong sự nghiệp"
+                  }
+                ],
+                "evidence_en": "They can read professional materials and learn new knowledge related to their jobs.\nThey can improve their skills and perform their jobs more effectively.\nThis may give them more opportunities for career advancement in the future.",
+                "evidence_vi": "Họ có thể đọc tài liệu chuyên ngành và học hỏi những kiến thức mới liên quan đến công việc.\nHọ có thể cải thiện kỹ năng và thực hiện công việc hiệu quả hơn.\nĐiều này có thể giúp họ có thêm cơ hội thăng tiến trong tương lai.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "specialized materials",
+                      "vi": "tài liệu chuyên ngành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apply knowledge to practice",
+                      "vi": "áp dụng kiến thức vào thực tiễn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "career advancement",
+                      "vi": "sự thăng tiến trong sự nghiệp"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 05 (ĐỒNG Ý): PHÁT TRIỂN TƯ DUY PHẢN BIỆN VÀ GÓC NHÌN RỘNG HƠN (DEVELOPING CRITICAL THINKING AND A BROADER PERSPECTIVE)",
+                "point_en": "Accessing English-language information helps people develop critical thinking and gain broader perspectives.",
+                "point_vi": "Tiếp cận các nguồn thông tin tiếng Anh giúp mọi người phát triển tư duy phản biện và có góc nhìn đa chiều hơn.",
+                "point_collocations": [
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện"
+                  },
+                  {
+                    "en": "broader perspectives",
+                    "vi": "góc nhìn rộng hơn"
+                  }
+                ],
+                "evidence_en": "They can read different opinions about the same issue.\nThey can compare opinions and understand an issue from different perspectives.\nThis helps them form personal opinions and make better decisions.",
+                "evidence_vi": "Họ có thể đọc các quan điểm khác nhau về cùng một vấn đề.\nHọ có thể so sánh các ý kiến và hiểu vấn đề từ nhiều góc độ.\nĐiều này giúp họ hình thành ý kiến cá nhân và đưa ra quyết định tốt hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "broader perspectives",
+                      "vi": "góc nhìn rộng hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "evaluate the reliability of information",
+                      "vi": "đánh giá độ tin cậy của thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "think independently",
+                      "vi": "suy nghĩ độc lập"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO 01 (ĐỒNG Ý): TIẾP CẬN NGUỒN THÔNG TIN ĐA DẠNG (ACCESS TO A WIDE RANGE OF INFORMATION)",
+                "point_en": "People who are proficient in English can access a wider range of international information and materials.",
+                "point_vi": "Những người giỏi tiếng Anh có thể tiếp cận nhiều nguồn thông tin và tài liệu quốc tế hơn.",
+                "point_collocations": [
+                  {
+                    "en": "be proficient in English",
+                    "vi": "thành thạo tiếng Anh"
+                  },
+                  {
+                    "en": "access international resources",
+                    "vi": "tiếp cận nguồn tài liệu quốc tế"
+                  }
+                ],
+                "evidence_en": "Many specialized materials and international information sources are published in English.\nTherefore, readers can explore new knowledge that may not have been translated into their own language.\nThis is particularly useful when they need to research less common or specialized topics.\nThey can also compare information from different international sources to develop a more comprehensive understanding.",
+                "evidence_vi": "Nhiều tài liệu chuyên ngành và nguồn thông tin quốc tế được xuất bản bằng tiếng Anh.\nVì vậy, người đọc có thể tìm hiểu những kiến thức mới mà có thể chưa được dịch sang ngôn ngữ của họ.\nĐiều này đặc biệt hữu ích khi họ cần nghiên cứu những chủ đề ít phổ biến hoặc chuyên sâu.\nHọ cũng có thể so sánh thông tin từ nhiều nguồn quốc tế để có cái nhìn toàn diện hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "specialized materials",
+                      "vi": "tài liệu chuyên ngành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "a wide range of information",
+                      "vi": "nhiều nguồn thông tin đa dạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "academic journals",
+                      "vi": "tạp chí học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "broader perspectives",
+                      "vi": "góc nhìn rộng hơn"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 02 (ĐỒNG Ý): TIẾP CẬN NỀN GIÁO DỤC QUỐC TẾ (ACCESS TO INTERNATIONAL EDUCATION)",
+                "point_en": "English helps learners access more international educational opportunities and resources.",
+                "point_vi": "Tiếng Anh giúp người học tiếp cận nhiều cơ hội học tập và nguồn giáo dục quốc tế.",
+                "point_collocations": [
+                  {
+                    "en": "international educational opportunities",
+                    "vi": "cơ hội giáo dục quốc tế"
+                  },
+                  {
+                    "en": "online learning platforms",
+                    "vi": "nền tảng học trực tuyến"
+                  }
+                ],
+                "evidence_en": "Many universities and international educational platforms use English in their lectures and learning materials.\nLearners can participate in international training programmes without depending entirely on translated materials.\nThey also have opportunities to learn from foreign experts and lecturers.\nAs a result, they can gain access to new learning methods and knowledge from different countries.",
+                "evidence_vi": "Nhiều trường đại học và nền tảng giáo dục quốc tế sử dụng tiếng Anh trong các bài giảng và tài liệu học tập.\nNgười học có thể tham gia các chương trình đào tạo quốc tế mà không bị phụ thuộc hoàn toàn vào tài liệu đã dịch.\nHọ cũng có cơ hội học hỏi từ các chuyên gia và giảng viên nước ngoài.\nNhờ đó, họ có thể tiếp cận những phương pháp học tập và kiến thức mới từ nhiều quốc gia.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "online learning platforms",
+                      "vi": "nền tảng học trực tuyến"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "professional training programmes",
+                      "vi": "chương trình đào tạo chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "international educational opportunities",
+                      "vi": "cơ hội giáo dục quốc tế"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "expand one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 03 (ĐỒNG Ý): CẬP NHẬT TIẾN BỘ KHOA HỌC VÀ CÔNG NGHỆ (KEEPING UP WITH SCIENTIFIC AND TECHNOLOGICAL DEVELOPMENTS)",
+                "point_en": "English helps people keep up with the latest developments in science and technology.",
+                "point_vi": "Tiếng Anh giúp mọi người cập nhật những tiến bộ mới trong khoa học và công nghệ.",
+                "point_collocations": [
+                  {
+                    "en": "scientific research",
+                    "vi": "nghiên cứu khoa học"
+                  },
+                  {
+                    "en": "technological developments",
+                    "vi": "những tiến bộ công nghệ"
+                  }
+                ],
+                "evidence_en": "Scientific studies, academic papers and technical materials are often published in English.\nPeople with good English skills can access new research findings directly.\nThey can apply this knowledge to their studies, work and research activities.\nAs a result, they can adapt better to rapid changes in the modern world.",
+                "evidence_vi": "Các nghiên cứu khoa học, bài báo chuyên ngành và tài liệu kỹ thuật thường được công bố bằng tiếng Anh.\nNgười có khả năng sử dụng tiếng Anh có thể tiếp cận trực tiếp những kết quả nghiên cứu mới.\nHọ có thể áp dụng những kiến thức này vào học tập, công việc và hoạt động nghiên cứu.\nNhờ vậy, họ có thể thích nghi tốt hơn với những thay đổi nhanh chóng trong thế giới hiện đại.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "academic journals",
+                      "vi": "tạp chí học thuật"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "research findings",
+                      "vi": "kết quả nghiên cứu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "apply knowledge to practice",
+                      "vi": "áp dụng kiến thức vào thực tiễn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "keep up with the latest trends",
+                      "vi": "cập nhật những xu hướng mới nhất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 04 (ĐỒNG Ý): NÂNG CAO KIẾN THỨC CHUYÊN MÔN VÀ PHÁT TRIỂN SỰ NGHIỆP (IMPROVING PROFESSIONAL KNOWLEDGE AND CAREER DEVELOPMENT)",
+                "point_en": "English proficiency helps people improve their professional knowledge and develop their careers.",
+                "point_vi": "Khả năng sử dụng tiếng Anh giúp mọi người nâng cao kiến thức chuyên môn và phát triển nghề nghiệp.",
+                "point_collocations": [
+                  {
+                    "en": "career advancement",
+                    "vi": "sự thăng tiến trong sự nghiệp"
+                  },
+                  {
+                    "en": "competitive in the job market",
+                    "vi": "có tính cạnh tranh trên thị trường lao động"
+                  }
+                ],
+                "evidence_en": "Many professional training materials and career development programmes are available in English.\nEmployees can learn professional skills and work experience from international experts.\nThey can keep up with professional standards and working methods used in other countries.\nThis knowledge can help them become more competitive in the job market.",
+                "evidence_vi": "Nhiều tài liệu đào tạo chuyên môn và chương trình phát triển nghề nghiệp được cung cấp bằng tiếng Anh.\nNhân viên có thể học hỏi các kỹ năng và kinh nghiệm làm việc từ những chuyên gia quốc tế.\nHọ có thể cập nhật những tiêu chuẩn và phương pháp làm việc được áp dụng ở các quốc gia khác.\nNhững kiến thức này có thể giúp họ nâng cao năng lực cạnh tranh trên thị trường lao động.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "professional training programmes",
+                      "vi": "chương trình đào tạo chuyên môn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "specialized materials",
+                      "vi": "tài liệu chuyên ngành"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "keep up with the latest trends",
+                      "vi": "cập nhật những xu hướng mới nhất"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "competitive in the job market",
+                      "vi": "có tính cạnh tranh trên thị trường lao động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO 05 (ĐỒNG Ý): PHÁT TRIỂN TƯ DUY PHẢN BIỆN VÀ GÓC NHÌN RỘNG HƠN (DEVELOPING CRITICAL THINKING AND A BROADER PERSPECTIVE)",
+                "point_en": "Accessing English-language information helps people develop critical thinking and gain broader perspectives.",
+                "point_vi": "Tiếp cận các nguồn thông tin tiếng Anh giúp mọi người phát triển tư duy phản biện và có góc nhìn đa chiều hơn.",
+                "point_collocations": [
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện"
+                  },
+                  {
+                    "en": "broader perspectives",
+                    "vi": "góc nhìn rộng hơn"
+                  }
+                ],
+                "evidence_en": "International information sources expose readers to different viewpoints and approaches.\nThey can evaluate and compare arguments instead of accepting information from only one source.\nThis process encourages them to think independently and evaluate the reliability of information.\nAs a result, they can develop better-informed opinions about issues in education and everyday life.",
+                "evidence_vi": "Các nguồn thông tin quốc tế giúp người đọc tiếp xúc với những quan điểm và cách tiếp cận khác nhau.\nHọ có thể đánh giá và so sánh các lập luận thay vì chỉ tiếp nhận thông tin từ một nguồn duy nhất.\nQuá trình này khuyến khích họ suy nghĩ độc lập và đánh giá độ tin cậy của thông tin.\nNhờ đó, họ có thể đưa ra những nhận định có cơ sở hơn về các vấn đề trong học tập và cuộc sống.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "broader perspectives",
+                      "vi": "góc nhìn rộng hơn"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "critical thinking skills",
+                      "vi": "kỹ năng tư duy phản biện"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "think independently",
+                      "vi": "suy nghĩ độc lập"
+                    },
+                    {
+                      "en": "evaluate the reliability of information",
+                      "vi": "đánh giá độ tin cậy của thông tin"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "expand one's knowledge",
+                      "vi": "mở rộng kiến thức"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "be proficient in English",
+              "vi": "thành thạo tiếng Anh",
+              "type": "Cụm tính từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "access international resources",
+              "vi": "tiếp cận nguồn tài liệu quốc tế",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "a wide range of information",
+              "vi": "nhiều nguồn thông tin đa dạng",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "academic journals",
+              "vi": "tạp chí học thuật",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "specialized materials",
+              "vi": "tài liệu chuyên ngành",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "expand one's knowledge",
+              "vi": "mở rộng kiến thức",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "online learning platforms",
+              "vi": "nền tảng học trực tuyến",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "international educational opportunities",
+              "vi": "cơ hội giáo dục quốc tế",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "professional training programmes",
+              "vi": "chương trình đào tạo chuyên môn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "research findings",
+              "vi": "kết quả nghiên cứu",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "technological developments",
+              "vi": "những tiến bộ công nghệ",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "keep up with the latest trends",
+              "vi": "cập nhật những xu hướng mới nhất",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "apply knowledge to practice",
+              "vi": "áp dụng kiến thức vào thực tiễn",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "career advancement",
+              "vi": "sự thăng tiến trong sự nghiệp",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "competitive in the job market",
+              "vi": "có tính cạnh tranh trên thị trường lao động",
+              "type": "Cụm tính từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "critical thinking skills",
+              "vi": "kỹ năng tư duy phản biện",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "broader perspectives",
+              "vi": "góc nhìn rộng hơn",
+              "type": "Cụm danh từ",
+              "level": "B1, B2"
+            },
+            {
+              "en": "evaluate the reliability of information",
+              "vi": "đánh giá độ tin cậy của thông tin",
+              "type": "Cụm động từ",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "single_words": [
+              {
+                "word": "proficient",
+                "ipa": "/prəˈfɪʃ.ənt/",
+                "pos": "adj",
+                "vi": "thành thạo, giỏi",
+                "level": "B1, B2",
+                "example_en": "Graduates proficient in English can read international reports easily.",
+                "example_vi": "Sinh viên tốt nghiệp thành thạo tiếng Anh có thể đọc báo cáo quốc tế dễ dàng."
+              },
+              {
+                "word": "resource",
+                "ipa": "/rɪˈzɔːs/",
+                "pos": "n",
+                "vi": "nguồn tài liệu, nguồn lực",
+                "level": "B1, B2",
+                "example_en": "Digital libraries offer free academic resources to students worldwide.",
+                "example_vi": "Thư viện số cung cấp nguồn tài liệu học thuật miễn phí cho sinh viên khắp thế giới."
+              },
+              {
+                "word": "specialized",
+                "ipa": "/ˈspeʃ.əl.aɪzd/",
+                "pos": "adj",
+                "vi": "chuyên ngành, chuyên sâu",
+                "level": "B1, B2",
+                "example_en": "Medical students often read specialized books published in English.",
+                "example_vi": "Sinh viên y khoa thường đọc các sách chuyên ngành xuất bản bằng tiếng Anh."
+              },
+              {
+                "word": "translate",
+                "ipa": "/trænzˈleɪt/",
+                "pos": "v",
+                "vi": "dịch thuật",
+                "level": "B1, B2",
+                "example_en": "It takes months to translate new scientific textbooks into local languages.",
+                "example_vi": "Phải mất nhiều tháng để dịch sách giáo khoa khoa học mới sang ngôn ngữ bản địa."
+              },
+              {
+                "word": "comprehensive",
+                "ipa": "/ˌkɒm.prɪˈhen.sɪv/",
+                "pos": "adj",
+                "vi": "toàn diện, đầy đủ",
+                "level": "B1, B2",
+                "example_en": "Comparing international articles gives readers a comprehensive view of world events.",
+                "example_vi": "So sánh các bài báo quốc tế mang lại cho người đọc cái nhìn toàn diện về sự kiện thế giới."
+              },
+              {
+                "word": "platform",
+                "ipa": "/ˈplæt.fɔːm/",
+                "pos": "n",
+                "vi": "nền tảng",
+                "level": "B1, B2",
+                "example_en": "Popular study platforms host thousands of video courses in English.",
+                "example_vi": "Các nền tảng học tập phổ biến cung cấp hàng nghìn khóa học video bằng tiếng Anh."
+              },
+              {
+                "word": "lecturer",
+                "ipa": "/ˈlek.tʃər.ər/",
+                "pos": "n",
+                "vi": "giảng viên",
+                "level": "B1, B2",
+                "example_en": "Online programmes allow students to attend classes taught by foreign lecturers.",
+                "example_vi": "Các chương trình trực tuyến cho phép sinh viên tham dự lớp học do giảng viên nước ngoài giảng dạy."
+              },
+              {
+                "word": "invention",
+                "ipa": "/ɪnˈven.ʃən/",
+                "pos": "n",
+                "vi": "phát minh",
+                "level": "B1, B2",
+                "example_en": "Reading English tech news keeps learners updated on recent inventions.",
+                "example_vi": "Đọc tin tức công nghệ bằng tiếng Anh giúp người học cập nhật những phát minh gần đây."
+              },
+              {
+                "word": "finding",
+                "ipa": "/ˈfaɪn.dɪŋ/",
+                "pos": "n",
+                "vi": "kết quả nghiên cứu, phát hiện",
+                "level": "B1, B2",
+                "example_en": "Scientists share important research findings at international conferences.",
+                "example_vi": "Các nhà khoa học chia sẻ những kết quả nghiên cứu quan trọng tại các hội nghị quốc tế."
+              },
+              {
+                "word": "adapt",
+                "ipa": "/əˈdæpt/",
+                "pos": "v",
+                "vi": "thích nghi",
+                "level": "B1, B2",
+                "example_en": "Learning new skills in English helps workers adapt quickly to modern workplaces.",
+                "example_vi": "Học các kỹ năng mới bằng tiếng Anh giúp người lao động thích nghi nhanh với nơi làm việc hiện đại."
+              },
+              {
+                "word": "advancement",
+                "ipa": "/ədˈvɑːns.mənt/",
+                "pos": "n",
+                "vi": "sự thăng tiến, sự tiến bộ",
+                "level": "B1, B2",
+                "example_en": "Strong language skills create faster opportunities for career advancement.",
+                "example_vi": "Kỹ năng ngôn ngữ vững chắc tạo ra cơ hội thăng tiến sự nghiệp nhanh hơn."
+              },
+              {
+                "word": "competitive",
+                "ipa": "/kəmˈpet.ɪ.tɪv/",
+                "pos": "adj",
+                "vi": "có sức cạnh tranh",
+                "level": "B1, B2",
+                "example_en": "Bilingual employees are usually more competitive in international companies.",
+                "example_vi": "Nhân viên song ngữ thường có sức cạnh tranh cao hơn tại các công ty quốc tế."
+              },
+              {
+                "word": "perspective",
+                "ipa": "/pəˈspek.tɪv/",
+                "pos": "n",
+                "vi": "góc nhìn, quan điểm",
+                "level": "B1, B2",
+                "example_en": "Reading foreign newspapers introduces learners to fresh cultural perspectives.",
+                "example_vi": "Đọc báo nước ngoài giúp người học tiếp cận những góc nhìn văn hóa mới mẻ."
+              },
+              {
+                "word": "reliability",
+                "ipa": "/rɪˌlaɪ.əˈbɪl.ə.ti/",
+                "pos": "n",
+                "vi": "độ tin cậy",
+                "level": "B1, B2",
+                "example_en": "Students should check multiple websites to judge the reliability of online news.",
+                "example_vi": "Học sinh nên kiểm tra nhiều trang web để đánh giá độ tin cậy của tin tức trực tuyến."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "group_1",
+                "name": "Nhóm 1: Tiếp cận Tri thức, Học thuật & Giáo dục Quốc tế (Information & Education)",
+                "icon": "📚",
+                "badge": "Nhóm 1",
+                "items": [
+                  {
+                    "en": "be proficient in English",
+                    "vi": "thành thạo tiếng Anh",
+                    "type": "Cụm tính từ",
+                    "level": "B1, B2",
+                    "example_en": "Students need to be proficient in English to study smoothly at international universities.",
+                    "example_vi": "Sinh viên cần thành thạo tiếng Anh để học tập suôn sẻ tại các trường đại học quốc tế."
+                  },
+                  {
+                    "en": "access international resources",
+                    "vi": "tiếp cận nguồn tài liệu quốc tế",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Good reading skills allow researchers to access international resources directly online.",
+                    "example_vi": "Kỹ năng đọc tốt cho phép các nhà nghiên cứu tiếp cận trực tiếp nguồn tài liệu quốc tế trên mạng."
+                  },
+                  {
+                    "en": "a wide range of information",
+                    "vi": "nhiều nguồn thông tin đa dạng",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "English websites give everyday users a wide range of information on health and science.",
+                    "example_vi": "Các trang web tiếng Anh mang lại cho người dùng nhiều nguồn thông tin đa dạng về y tế và khoa học."
+                  },
+                  {
+                    "en": "academic journals",
+                    "vi": "tạp chí học thuật",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Most leading academic journals publish new articles in English first.",
+                    "example_vi": "Phần lớn các tạp chí học thuật hàng đầu đăng tải bài viết mới bằng tiếng Anh trước tiên."
+                  },
+                  {
+                    "en": "specialized materials",
+                    "vi": "tài liệu chuyên ngành",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Engineers often read specialized materials in English to learn updated methods.",
+                    "example_vi": "Kỹ sư thường đọc tài liệu chuyên ngành bằng tiếng Anh để học các phương pháp cập nhật."
+                  },
+                  {
+                    "en": "expand one's knowledge",
+                    "vi": "mở rộng kiến thức",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Watching documentaries in English is an enjoyable way to expand one's knowledge.",
+                    "example_vi": "Xem phim tài liệu bằng tiếng Anh là cách thú vị để mở rộng kiến thức."
+                  },
+                  {
+                    "en": "online learning platforms",
+                    "vi": "nền tảng học trực tuyến",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Online learning platforms like Coursera connect learners with top global teachers.",
+                    "example_vi": "Các nền tảng học trực tuyến như Coursera kết nối người học với những giảng viên hàng đầu thế giới."
+                  },
+                  {
+                    "en": "international educational opportunities",
+                    "vi": "cơ hội giáo dục quốc tế",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Strong English skills open the door to scholarships and international educational opportunities.",
+                    "example_vi": "Kỹ năng tiếng Anh vững mở ra cánh cửa đến với học bổng và các cơ hội giáo dục quốc tế."
+                  },
+                  {
+                    "en": "professional training programmes",
+                    "vi": "chương trình đào tạo chuyên môn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Many companies send staff to English-taught professional training programmes.",
+                    "example_vi": "Nhiều công ty cử nhân viên tham gia các chương trình đào tạo chuyên môn giảng dạy bằng tiếng Anh."
+                  },
+                  {
+                    "en": "scientific research",
+                    "vi": "nghiên cứu khoa học",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "English serves as the common working language for global scientific research.",
+                    "example_vi": "Tiếng Anh đóng vai trò là ngôn ngữ làm việc chung cho hoạt động nghiên cứu khoa học toàn cầu."
+                  }
+                ]
+              },
+              {
+                "id": "group_2",
+                "name": "Nhóm 2: Khoa học Công nghệ, Sự nghiệp & Tư duy Phản biện (Science, Career & Critical Thinking)",
+                "icon": "🚀",
+                "badge": "Nhóm 2",
+                "items": [
+                  {
+                    "en": "research findings",
+                    "vi": "kết quả nghiên cứu",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Doctors read English journals to apply the latest medical research findings quickly.",
+                    "example_vi": "Bác sĩ đọc tạp chí tiếng Anh để áp dụng nhanh chóng những kết quả nghiên cứu y khoa mới nhất."
+                  },
+                  {
+                    "en": "technological developments",
+                    "vi": "những tiến bộ công nghệ",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "IT workers must follow English manuals to understand fast technological developments.",
+                    "example_vi": "Nhân viên công nghệ thông tin phải theo dõi tài liệu tiếng Anh để nắm bắt những tiến bộ công nghệ nhanh chóng."
+                  },
+                  {
+                    "en": "keep up with the latest trends",
+                    "vi": "cập nhật những xu hướng mới nhất",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Reading global business blogs helps managers keep up with the latest trends.",
+                    "example_vi": "Đọc các trang kinh doanh toàn cầu giúp nhà quản lý cập nhật những xu hướng mới nhất."
+                  },
+                  {
+                    "en": "apply knowledge to practice",
+                    "vi": "áp dụng kiến thức vào thực tiễn",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Employees can learn modern techniques online and apply knowledge to practice at work.",
+                    "example_vi": "Nhân viên có thể học kỹ thuật hiện đại trực tuyến và áp dụng kiến thức vào thực tiễn công việc."
+                  },
+                  {
+                    "en": "career advancement",
+                    "vi": "sự thăng tiến trong sự nghiệp",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Continuous learning through English resources strongly supports long-term career advancement.",
+                    "example_vi": "Học tập liên tục qua các nguồn tiếng Anh hỗ trợ mạnh mẽ cho sự thăng tiến nghề nghiệp lâu dài."
+                  },
+                  {
+                    "en": "competitive in the job market",
+                    "vi": "có tính cạnh tranh trên thị trường lao động",
+                    "type": "Cụm tính từ",
+                    "level": "B1, B2",
+                    "example_en": "Young graduates with strong English skills become far more competitive in the job market.",
+                    "example_vi": "Sinh viên mới ra trường giỏi tiếng Anh trở nên có tính cạnh tranh hơn nhiều trên thị trường lao động."
+                  },
+                  {
+                    "en": "critical thinking skills",
+                    "vi": "kỹ năng tư duy phản biện",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Comparing different international viewpoints helps university students build critical thinking skills.",
+                    "example_vi": "So sánh các quan điểm quốc tế khác nhau giúp sinh viên đại học xây dựng kỹ năng tư duy phản biện."
+                  },
+                  {
+                    "en": "broader perspectives",
+                    "vi": "góc nhìn rộng hơn",
+                    "type": "Cụm danh từ",
+                    "level": "B1, B2",
+                    "example_en": "Reading articles from several countries gives learners broader perspectives on global issues.",
+                    "example_vi": "Đọc bài viết từ nhiều quốc gia mang lại cho người học góc nhìn rộng hơn về các vấn đề toàn cầu."
+                  },
+                  {
+                    "en": "evaluate the reliability of information",
+                    "vi": "đánh giá độ tin cậy của thông tin",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Cross-checking English news sources helps readers evaluate the reliability of information.",
+                    "example_vi": "Đối chiếu các nguồn tin tiếng Anh giúp người đọc đánh giá độ tin cậy của thông tin."
+                  },
+                  {
+                    "en": "think independently",
+                    "vi": "suy nghĩ độc lập",
+                    "type": "Cụm động từ",
+                    "level": "B1, B2",
+                    "example_en": "Exploring diverse ideas encourages students to question assumptions and think independently.",
+                    "example_vi": "Khám phá nhiều ý tưởng đa dạng khuyến khích học sinh đặt câu hỏi và suy nghĩ độc lập."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>the ability to speak English helps people gain valuable knowledge</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>good English speakers can access a wider range of international information and materials</em></strong>. First, they can easily read books, newspapers, and online articles in English every day. As a result, they can explore many different topics and expand their knowledge. They also have far more choices of reading materials than people using only their mother tongue.\n\n<strong>Another important reason is that</strong> <strong><em>English helps learners access more international educational opportunities and resources</em></strong>. For example, they can take online courses from foreign universities right at home. Through these programmes, they can gain additional knowledge and learn practical new skills. This helps them improve their education and develop themselves effectively.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>English helps people keep up with the latest developments in science and technology</em></strong>. In fact, much new information about science and technology is published in English first. Therefore, English speakers can read these updates directly without waiting for translations. This helps them learn more about new inventions and modern technologies.\n\nIn conclusion, I strongly agree with the idea that <strong>the ability to speak English helps people gain valuable knowledge</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that learners take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>khả năng nói tiếng Anh giúp mọi người tiếp thu nhiều kiến thức quý giá</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên tôi đồng ý với quan điểm này là</strong> <strong><em>những người giỏi tiếng Anh có thể tiếp cận nhiều nguồn thông tin và tài liệu quốc tế hơn</em></strong>. Trước hết, họ có thể dễ dàng đọc sách, báo và các bài viết trực tuyến bằng tiếng Anh mỗi ngày. Nhờ đó, họ có thể tìm hiểu nhiều chủ đề khác nhau và mở rộng kiến thức. Họ cũng có nhiều lựa chọn tài liệu đọc hơn hẳn so với những người chỉ sử dụng tiếng mẹ đẻ.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>tiếng Anh giúp người học tiếp cận nhiều cơ hội giáo dục và nguồn tài nguyên quốc tế hơn</em></strong>. Ví dụ, họ có thể tham gia các khóa học trực tuyến của các trường đại học nước ngoài ngay tại nhà. Thông qua các chương trình này, họ có thể tích lũy thêm kiến thức và học những kỹ năng thực tế mới. Điều này giúp họ cải thiện trình độ học vấn và phát triển bản thân hiệu quả.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>tiếng Anh giúp mọi người cập nhật những tiến bộ mới nhất trong khoa học và công nghệ</em></strong>. Trên thực tế, rất nhiều thông tin mới về khoa học và công nghệ được đăng tải bằng tiếng Anh trước tiên. Vì vậy, người biết tiếng Anh có thể đọc trực tiếp các cập nhật này mà không cần chờ bản dịch. Điều này giúp họ hiểu thêm về những phát minh mới và công nghệ hiện đại.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>khả năng nói tiếng Anh giúp mọi người tiếp thu nhiều kiến thức quý giá</strong>. Những lý do trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là người học cần cân nhắc nghiêm túc vấn đề này.",
+          "sample_b2": "In recent years, the idea that <strong>the ability to speak English helps people gain valuable knowledge</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>proficient English speakers can access a wider range of international information and materials</em></strong>. Many specialized materials and international information sources are published in English. Therefore, readers can explore new knowledge before it is translated into their own language. This is particularly useful when they research specialized topics, and comparing international sources helps them build a more comprehensive understanding.\n\n<strong>Another important reason is that</strong> <strong><em>English helps learners access more international educational opportunities and resources</em></strong>. Many universities and global learning platforms use English in their lectures and study materials. Consequently, learners can join international training programmes without depending entirely on translated textbooks. They also have opportunities to learn directly from foreign experts and gain new study methods from different countries.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>English helps people keep up with the latest developments in science and technology</em></strong>. Scientific studies, academic journals, and technical documents are usually published in English first. As a result, people with strong English skills can read new research findings directly and apply this knowledge to their studies or work. In the long term, this helps them adapt smoothly to rapid changes in the modern world.\n\nIn conclusion, I strongly agree with the idea that <strong>the ability to speak English helps people gain valuable knowledge</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>khả năng nói tiếng Anh giúp mọi người tiếp thu nhiều kiến thức quý giá</strong> đã thu hút nhiều sự chú ý và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì nhiều lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên tôi đồng ý với quan điểm này là</strong> <strong><em>những người thành thạo tiếng Anh có thể tiếp cận nhiều nguồn thông tin và tài liệu quốc tế hơn</em></strong>. Nhiều tài liệu chuyên ngành và nguồn thông tin quốc tế được xuất bản bằng tiếng Anh. Vì vậy, người đọc có thể khám phá kiến thức mới trước khi chúng được dịch sang ngôn ngữ của họ. Điều này đặc biệt hữu ích khi họ nghiên cứu các chủ đề chuyên sâu, và việc so sánh các nguồn quốc tế giúp họ xây dựng sự hiểu biết toàn diện hơn.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>tiếng Anh giúp người học tiếp cận nhiều cơ hội và nguồn tài nguyên giáo dục quốc tế hơn</em></strong>. Nhiều trường đại học và nền tảng học tập toàn cầu sử dụng tiếng Anh trong bài giảng và tài liệu học tập. Do đó, người học có thể tham gia các chương trình đào tạo quốc tế mà không phải phụ thuộc hoàn toàn vào sách dịch. Họ cũng có cơ hội học trực tiếp từ các chuyên gia nước ngoài và tiếp thu phương pháp học mới từ nhiều quốc gia.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>tiếng Anh giúp mọi người cập nhật những tiến bộ mới nhất trong khoa học và công nghệ</em></strong>. Các nghiên cứu khoa học, tạp chí học thuật và tài liệu kỹ thuật thường được công bố bằng tiếng Anh trước tiên. Nhờ đó, người có kỹ năng tiếng Anh tốt có thể đọc trực tiếp các kết quả nghiên cứu mới và áp dụng kiến thức này vào học tập hoặc công việc. Về lâu dài, điều này giúp họ thích nghi thuận lợi với những thay đổi nhanh chóng trong thế giới hiện đại.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>khả năng nói tiếng Anh giúp mọi người tiếp thu nhiều kiến thức quý giá</strong>. Những lập luận được trình bày ở trên giải thích rõ ràng vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được cân nhắc kỹ lưỡng trong xã hội hiện đại.",
+          "reference_articles": [
+            {
+              "title": "The Role of English as the Global Language of Knowledge and Education",
+              "source": "British Council",
+              "url": "https://www.britishcouncil.org/research-insight",
+              "summary": "Phân tích vai trò của tiếng Anh trong việc tiếp cận tài liệu học thuật, các khóa học trực tuyến quốc tế và cơ hội học tập toàn cầu."
+            },
+            {
+              "title": "Why English Dominates Scientific Publishing and Research",
+              "source": "Nature Careers",
+              "url": "https://www.nature.com/careers",
+              "summary": "Giải thích lý do phần lớn tạp chí khoa học, báo cáo kỹ thuật và phát hiện nghiên cứu mới đều được công bố đầu tiên bằng tiếng Anh."
+            },
+            {
+              "title": "English Proficiency and Career Advancement in a Global Economy",
+              "source": "OECD Education and Skills",
+              "url": "https://www.oecd.org/en/topics/education.html",
+              "summary": "Đánh giá tác động của năng lực tiếng Anh đến khả năng cập nhật tiêu chuẩn nghề nghiệp quốc tế và năng lực cạnh tranh trên thị trường lao động."
+            },
+            {
+              "title": "How Reading International Sources Builds Critical Thinking",
+              "source": "UNESCO",
+              "url": "https://www.unesco.org/en/education",
+              "summary": "Thảo luận cách tiếp xúc với nhiều góc nhìn đa chiều bằng tiếng Anh giúp người học tư duy độc lập và đánh giá độ tin cậy của thông tin."
+            }
+          ]
+        }
       },
       {
         "id": 16,
