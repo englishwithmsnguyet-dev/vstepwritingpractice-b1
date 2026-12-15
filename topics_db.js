@@ -335816,13 +335816,2830 @@ const ESSAY_DATA = [
         "id": 14,
         "title_en": "Increasing physical-education time is the best way to reduce obesity among children.",
         "title_vi": "Tăng thời lượng thể dục là cách tốt nhất để giảm béo phì ở trẻ em.",
-        "paraphrases": [
-          "Allocating more time to physical education can play a key role in reducing obesity among children.",
-          "Increasing students’ participation in physical education is considered the most effective solution to childhood obesity."
-        ],
+        "has_full_details": true,
         "context": "Childhood obesity has become a growing public health concern in many countries. Increasing numbers of children are overweight due to factors such as unhealthy eating habits, sedentary lifestyles, and excessive screen time. To address this issue, some people believe that increasing the amount of time spent on physical education at school is the best way to reduce obesity among children.",
+        "context_vi": "Béo phì ở trẻ em đã trở thành một mối lo ngại ngày càng tăng về sức khỏe cộng đồng tại nhiều quốc gia. Ngày càng nhiều trẻ bị thừa cân do các yếu tố như thói quen ăn uống không lành mạnh, lối sống ít vận động và thời gian dùng màn hình quá mức. Để giải quyết vấn đề này, một số người tin rằng tăng thời lượng môn Giáo dục thể chất ở trường là cách tốt nhất để giảm béo phì ở trẻ em.",
         "prompt": "Do you agree or disagree that increasing physical-education time is the best way to reduce obesity among children? Include reasons and any relevant examples to support your answer. You should write at least 250 words. Your response will be evaluated in terms of Task Fulfillment, Organization, Vocabulary, and Grammar.",
-        "has_full_details": false
+        "prompt_vi": "Bạn đồng ý hay không đồng ý rằng tăng thời lượng môn Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em? Bao gồm lý do và các ví dụ phù hợp để củng cố câu trả lời. Bạn nên viết ít nhất 250 từ. Bài viết của bạn sẽ được đánh giá theo các tiêu chí: Hoàn thành nhiệm vụ, Bố cục, Từ vựng và Ngữ pháp.",
+        "paraphrases": [
+          {
+            "en": "unhealthy eating habits, sugary drinks, and excess daily energy intake",
+            "vi": "thói quen ăn uống không lành mạnh, đồ uống có đường và lượng năng lượng nạp vào dư thừa"
+          },
+          {
+            "en": "limiting screen time outside school hours and encouraging children to play outdoors",
+            "vi": "hạn chế thời gian dùng màn hình ngoài giờ học và khuyến khích trẻ chơi ngoài trời"
+          },
+          {
+            "en": "adjusting PE programmes for different physical conditions to lower the risk of injury",
+            "vi": "điều chỉnh chương trình thể dục theo thể trạng khác nhau để giảm nguy cơ chấn thương"
+          },
+          {
+            "en": "a combination of nutrition education, healthy school meals, and strong family cooperation",
+            "vi": "sự kết hợp giữa giáo dục dinh dưỡng, bữa ăn học đường lành mạnh và phối hợp từ gia đình"
+          },
+          {
+            "en": "burning excess calories, maintaining energy balance, and avoiding an inactive lifestyle",
+            "vi": "đốt cháy calo dư thừa, duy trì cân bằng năng lượng và tránh lối sống ít vận động"
+          },
+          {
+            "en": "improving endurance, muscle strength, and healthy physical development from an early age",
+            "vi": "cải thiện sức bền, sức mạnh cơ bắp và sự phát triển thể chất khỏe mạnh từ nhỏ"
+          },
+          {
+            "en": "equal access to safe, supervised school sports facilities across all economic backgrounds",
+            "vi": "quyền tiếp cận bình đẳng cơ sở thể thao học đường an toàn, có giám sát cho mọi hoàn cảnh kinh tế"
+          }
+        ],
+        "details": {
+          "mindmap_img": "",
+          "ideas_b1": {
+            "benefits": [
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: CHẾ ĐỘ ĂN UỐNG KHÔNG LÀNH MẠNH MỚI LÀ VẤN ĐỀ CỐT LÕI (UNHEALTHY EATING HABITS)",
+                "point_en": "Increasing exercise time will not be enough to control obesity if children continue to have unhealthy eating habits.",
+                "point_vi": "Tăng thời gian tập thể dục sẽ không đủ để kiểm soát béo phì nếu trẻ vẫn duy trì thói quen ăn uống không lành mạnh.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
+                  }
+                ],
+                "evidence_en": "Many children regularly eat fast food, sweets, and sugary drinks.\nThese foods provide many calories but often contain few essential nutrients.\nTherefore, even if children exercise more, they may still gain weight if they continue eating too much unhealthy food.",
+                "evidence_vi": "Nhiều trẻ thường xuyên ăn thức ăn nhanh, bánh kẹo và uống nước ngọt chứa nhiều đường.\nNhững thực phẩm này cung cấp nhiều calo nhưng lại chứa ít dưỡng chất thiết yếu.\nVì vậy, dù tập thể dục nhiều hơn, trẻ vẫn có thể tăng cân nếu tiếp tục ăn quá nhiều đồ không lành mạnh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "essential nutrients",
+                      "vi": "chất dinh dưỡng thiết yếu"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "energy intake",
+                      "vi": "lượng năng lượng nạp vào"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỜI GIAN TẬP Ở TRƯỜNG KHÔNG ĐỦ BÙ ĐẮP LỐI SỐNG ÍT VẬN ĐỘNG NGOÀI GIỜ (LIMITED IMPACT OUTSIDE SCHOOL)",
+                "point_en": "Physical-education lessons at school may not make up for long hours of sitting and low activity during the rest of the day.",
+                "point_vi": "Các tiết thể dục ở trường khó bù đắp cho nhiều giờ trẻ ngồi một chỗ và ít vận động trong phần còn lại của ngày.",
+                "point_collocations": [
+                  {
+                    "en": "outside school hours",
+                    "vi": "ngoài giờ học"
+                  }
+                ],
+                "evidence_en": "Outside school hours, many children spend hours watching television, playing video games, or using phones.\nThey often sit for long periods instead of taking part in outdoor activities.\nTherefore, simply increasing PE time at school may not be enough to change children's inactive lifestyles.",
+                "evidence_vi": "Ngoài giờ học, nhiều trẻ dành hàng giờ xem tivi, chơi game hoặc dùng điện thoại.\nCác em thường ngồi một chỗ rất lâu thay vì tham gia hoạt động ngoài trời.\nDo đó, chỉ tăng giờ thể dục ở trường có thể không đủ để thay đổi lối sống ít vận động của trẻ.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outside school hours",
+                      "vi": "ngoài giờ học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "play outdoors",
+                      "vi": "chơi ngoài trời"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "inactive lifestyle",
+                      "vi": "lối sống ít vận động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: KHÔNG PHẢI TRẺ EM NÀO CŨNG PHÙ HỢP VỚI CÙNG CƯỜNG ĐỘ VẬN ĐỘNG (DIFFERENT PHYSICAL ABILITIES)",
+                "point_en": "Increasing physical-education time may not be suitable for all children because they have different health conditions and physical abilities.",
+                "point_vi": "Tăng thời lượng thể dục có thể không phù hợp với mọi trẻ em vì các em có tình trạng sức khỏe và khả năng vận động khác nhau.",
+                "point_collocations": [
+                  {
+                    "en": "physical condition",
+                    "vi": "thể trạng"
+                  }
+                ],
+                "evidence_en": "Some children have health problems or poor fitness, so they may find it difficult to take part in intense exercises.\nIf they have to exercise too much, they may feel exhausted or get injured.\nTherefore, schools need to choose suitable activities for each student's ability instead of simply increasing exercise time.",
+                "evidence_vi": "Một số trẻ có vấn đề sức khỏe hoặc thể lực yếu nên khó theo kịp các bài tập cường độ cao.\nNếu phải vận động quá sức, các em dễ kiệt sức hoặc bị chấn thương.\nVì vậy, nhà trường cần chọn hoạt động phù hợp khả năng từng em thay vì chỉ tăng thời lượng tập.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical condition",
+                      "vi": "thể trạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "risk of injury",
+                      "vi": "nguy cơ chấn thương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical education",
+                      "vi": "môn Giáo dục thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: GIA ĐÌNH ĐÓNG VAI TRÒ QUAN TRỌNG TRONG THÓI QUEN SINH HOẠT (THE CRUCIAL ROLE OF FAMILIES)",
+                "point_en": "Schools cannot effectively address childhood obesity if parents do not help children develop healthy eating habits and lifestyles at home.",
+                "point_vi": "Nhà trường khó giải quyết hiệu quả tình trạng béo phì nếu cha mẹ không hỗ trợ trẻ xây dựng chế độ ăn và lối sống lành mạnh tại nhà.",
+                "point_collocations": [
+                  {
+                    "en": "family environment",
+                    "vi": "môi trường gia đình"
+                  }
+                ],
+                "evidence_en": "Parents often decide what types of food are bought and prepared for family meals.\nIf children regularly eat fast food and snacks at home, it is difficult for them to maintain a healthy diet.\nTherefore, parents need to encourage their children to eat more vegetables and fruit and take part in physical activities outside school.",
+                "evidence_vi": "Cha mẹ thường quyết định loại thực phẩm được mua và chế biến cho bữa ăn gia đình.\nNếu trẻ thường xuyên ăn thức ăn nhanh và đồ ăn vặt ở nhà, các em khó giữ chế độ ăn lành mạnh.\nVì vậy, cha mẹ cần khuyến khích con ăn nhiều rau quả và vận động ngoài trường học.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "family environment",
+                      "vi": "môi trường gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "unhealthy eating habits",
+                      "vi": "thói quen ăn uống không lành mạnh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "play outdoors",
+                      "vi": "chơi ngoài trời"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: CẦN KẾT HỢP NHIỀU BIỆN PHÁP THAY VÌ CHỈ TĂNG GIỜ THỂ DỤC (NEEDING A COMBINATION OF MEASURES)",
+                "point_en": "Reducing childhood obesity requires a combination of nutrition education, physical activities, and family support.",
+                "point_vi": "Giảm béo phì ở trẻ em đòi hỏi sự kết hợp giữa giáo dục dinh dưỡng, hoạt động thể chất và sự hỗ trợ từ gia đình.",
+                "point_collocations": [
+                  {
+                    "en": "combination of measures",
+                    "vi": "sự kết hợp nhiều biện pháp"
+                  }
+                ],
+                "evidence_en": "Children need to learn how to choose healthy food and limit products high in sugar, salt, and fat.\nParents need to help children maintain healthy eating habits and encourage them to exercise at home.\nWhen schools and families work together, children will have more opportunities to develop healthier lifestyles.",
+                "evidence_vi": "Trẻ cần học cách chọn thực phẩm tốt cho sức khỏe và hạn chế đồ nhiều đường, muối và chất béo.\nCha mẹ cần giúp trẻ giữ thói quen ăn uống lành mạnh và khuyến khích vận động ở nhà.\nKhi nhà trường và gia đình cùng phối hợp, trẻ có nhiều cơ hội xây dựng lối sống lành mạnh hơn.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "nutrition education",
+                      "vi": "giáo dục dinh dưỡng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "family environment",
+                      "vi": "môi trường gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "combination of measures",
+                      "vi": "sự kết hợp nhiều biện pháp"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "ideas_b2": {
+            "benefits": [
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 01: CHẾ ĐỘ ĂN UỐNG KHÔNG LÀNH MẠNH MỚI LÀ VẤN ĐỀ CỐT LÕI (UNHEALTHY EATING HABITS)",
+                "point_en": "Extra PE lessons cannot effectively tackle obesity without addressing children's unhealthy diets.",
+                "point_vi": "Tăng thêm tiết thể dục không thể giải quyết hiệu quả béo phì nếu không xử lý chế độ ăn uống kém lành mạnh của trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh"
+                  },
+                  {
+                    "en": "energy intake",
+                    "vi": "lượng năng lượng nạp vào"
+                  }
+                ],
+                "evidence_en": "Childhood obesity often occurs when children regularly take in more calories than their bodies can burn.\nMany types of fast food, snacks, and sugary drinks are high in calories, so children can easily consume too much energy.\nIf children do not change their diets, extra exercise time at school may not be enough to balance their excess energy intake.\nTherefore, nutrition education and healthy meals need to be provided alongside physical activities.",
+                "evidence_vi": "Béo phì ở trẻ em thường xảy ra khi lượng calo nạp vào thường xuyên vượt mức cơ thể có thể đốt cháy.\nNhiều loại thức ăn nhanh, đồ ăn vặt và nước ngọt chứa nhiều calo nên trẻ dễ nạp quá mức năng lượng.\nNếu không đổi chế độ ăn, tăng giờ tập thể dục ở trường có thể không đủ cân bằng lượng năng lượng dư thừa.\nVì vậy, giáo dục dinh dưỡng và bữa ăn lành mạnh cần đi đôi với hoạt động thể chất.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "energy intake",
+                      "vi": "lượng năng lượng nạp vào"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "energy balance",
+                      "vi": "sự cân bằng năng lượng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "nutrition education",
+                      "vi": "giáo dục dinh dưỡng"
+                    },
+                    {
+                      "en": "healthy school meals",
+                      "vi": "bữa ăn học đường lành mạnh"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỜI GIAN TẬP Ở TRƯỜNG KHÔNG ĐỦ BÙ ĐẮP LỐI SỐNG ÍT VẬN ĐỘNG NGOÀI GIỜ (LIMITED IMPACT OUTSIDE SCHOOL)",
+                "point_en": "Additional PE classes at school cannot fully offset hours of screen time and inactivity at home.",
+                "point_vi": "Thêm giờ thể dục ở trường không thể bù đắp hoàn toàn hàng giờ dùng màn hình và ít vận động tại nhà.",
+                "point_collocations": [
+                  {
+                    "en": "outside school hours",
+                    "vi": "ngoài giờ học"
+                  },
+                  {
+                    "en": "limit screen time",
+                    "vi": "hạn chế thời gian sử dụng màn hình"
+                  }
+                ],
+                "evidence_en": "Children may spend many hours each day studying, watching television, and using electronic devices after school.\nLong periods without movement can reduce children's overall daily physical activity.\nAlthough increasing PE time helps children exercise more at school, this measure does not directly change their habits at home.\nTherefore, parents need to encourage children to play outdoors, limit screen time, and remain physically active after school.",
+                "evidence_vi": "Trẻ có thể dành nhiều giờ mỗi ngày học bài, xem tivi và dùng thiết bị điện tử sau giờ tan trường.\nNhững khoảng thời gian dài không vận động làm giảm tổng mức độ hoạt động thể chất trong ngày.\nDù tăng giờ thể dục giúp trẻ vận động hơn ở trường, biện pháp này không trực tiếp đổi thói quen ở nhà.\nDo đó, cha mẹ cần khuyến khích con chơi ngoài trời, hạn chế thời gian màn hình và vận động sau giờ học.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "outside school hours",
+                      "vi": "ngoài giờ học"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "inactive lifestyle",
+                      "vi": "lối sống ít vận động"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily routines",
+                      "vi": "lịch trình hằng ngày"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "play outdoors",
+                      "vi": "chơi ngoài trời"
+                    },
+                    {
+                      "en": "limit screen time",
+                      "vi": "hạn chế thời gian sử dụng màn hình"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 03: KHÔNG PHẢI TRẺ EM NÀO CŨNG PHÙ HỢP VỚI CÙNG CƯỜNG ĐỘ VẬN ĐỘNG (DIFFERENT PHYSICAL ABILITIES)",
+                "point_en": "A uniform increase in PE time overlooks differences in children's health conditions and physical fitness.",
+                "point_vi": "Tăng đồng loạt thời lượng thể dục dễ bỏ qua sự khác biệt về tình trạng sức khỏe và thể lực giữa các trẻ.",
+                "point_collocations": [
+                  {
+                    "en": "physical condition",
+                    "vi": "thể trạng"
+                  },
+                  {
+                    "en": "risk of injury",
+                    "vi": "nguy cơ chấn thương"
+                  }
+                ],
+                "evidence_en": "Children may differ in their physical condition, endurance, and ability to take part in sports.\nSome children have health conditions or find it difficult to perform highly demanding physical exercises.\nIf the PE programme is not adjusted appropriately, extra exercise time may make these children feel pressured or put them at risk of injury.\nTherefore, schools need to design suitable activities for the age, physical condition, and abilities of different groups of students.",
+                "evidence_vi": "Trẻ em khác nhau về thể trạng, sức bền và khả năng tham gia thể thao.\nMột số em có vấn đề sức khỏe hoặc gặp khó khăn với các bài tập đòi hỏi thể lực cao.\nNếu chương trình PE không được điều chỉnh hợp lý, tăng giờ tập có thể gây áp lực hoặc nguy cơ chấn thương.\nVì vậy, nhà trường cần thiết kế hoạt động phù hợp với độ tuổi, thể trạng và khả năng từng nhóm học sinh.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "physical condition",
+                      "vi": "thể trạng"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "muscle strength",
+                      "vi": "sức mạnh cơ bắp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "risk of injury",
+                      "vi": "nguy cơ chấn thương"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "physical education",
+                      "vi": "môn Giáo dục thể chất"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 04: GIA ĐÌNH ĐÓNG VAI TRÒ QUAN TRỌNG TRONG THÓI QUEN SINH HOẠT (THE CRUCIAL ROLE OF FAMILIES)",
+                "point_en": "Without strong family support, school exercise programmes alone have limited long-term success.",
+                "point_vi": "Thiếu sự hỗ trợ mạnh mẽ từ gia đình, các chương trình vận động ở trường đơn lẻ khó đạt hiệu quả lâu dài.",
+                "point_collocations": [
+                  {
+                    "en": "family environment",
+                    "vi": "môi trường gia đình"
+                  },
+                  {
+                    "en": "active lifestyle",
+                    "vi": "lối sống năng động"
+                  }
+                ],
+                "evidence_en": "Children often depend on their parents to choose food, prepare meals, and organise daily activities.\nIf families regularly consume fast food and sugary drinks, children may develop unhealthy eating habits.\nIn addition, parents can influence children's activity levels by encouraging them to play sports or allowing too much screen time.\nTherefore, cooperation between families and schools is necessary to help children maintain a balanced diet and an active lifestyle.",
+                "evidence_vi": "Trẻ em thường phụ thuộc vào cha mẹ trong việc chọn thực phẩm, nấu ăn và sắp xếp hoạt động hằng ngày.\nNếu gia đình thường xuyên dùng thức ăn nhanh và nước ngọt, trẻ dễ hình thành thói quen ăn uống xấu.\nNgoài ra, cha mẹ tác động trực tiếp đến mức vận động của con qua việc khuyến khích thể thao hay cho dùng thiết bị quá lâu.\nVì thế, sự phối hợp giữa gia đình và nhà trường là thiết yếu để trẻ giữ chế độ ăn cân bằng và lối sống năng động.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "family environment",
+                      "vi": "môi trường gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "sugary drinks",
+                      "vi": "đồ uống có đường"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "limit screen time",
+                      "vi": "hạn chế thời gian sử dụng màn hình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "active lifestyle",
+                      "vi": "lối sống năng động"
+                    }
+                  ]
+                ]
+              },
+              {
+                "title": "LÝ DO KHÔNG ĐỒNG Ý 05: CẦN KẾT HỢP NHIỀU BIỆN PHÁP THAY VÌ CHỈ TĂNG GIỜ THỂ DỤC (NEEDING A COMBINATION OF MEASURES)",
+                "point_en": "Childhood obesity has multiple causes and therefore requires a coordinated combination of solutions.",
+                "point_vi": "Béo phì ở trẻ em có nhiều nguyên nhân nên cần một hệ thống giải pháp phối hợp đồng bộ.",
+                "point_collocations": [
+                  {
+                    "en": "combination of measures",
+                    "vi": "sự kết hợp nhiều biện pháp"
+                  },
+                  {
+                    "en": "healthy school meals",
+                    "vi": "bữa ăn học đường lành mạnh"
+                  }
+                ],
+                "evidence_en": "Childhood obesity is influenced by several factors, including diet, physical activity levels, screen time, and the family environment.\nTherefore, simply increasing PE time cannot address all the root causes of this problem.\nSchools need to combine PE lessons with nutrition education, healthy school meals, and physical activities outside regular classes.\nAt the same time, parents need to help children maintain healthy habits at home so that school-based measures can produce long-term results.",
+                "evidence_vi": "Béo phì ở trẻ chịu ảnh hưởng từ nhiều yếu tố như chế độ ăn, mức vận động, thời gian màn hình và môi trường gia đình.\nDo đó, chỉ tăng thời lượng PE không thể giải quyết mọi nguyên nhân gốc rễ của vấn đề.\nNhà trường cần kết hợp giờ thể dục với giáo dục dinh dưỡng, bữa ăn học đường lành mạnh và vận động ngoại khóa.\nĐồng thời, cha mẹ cần giúp trẻ duy trì thói quen tốt tại nhà để các biện pháp ở trường phát huy hiệu quả bền vững.",
+                "evidence_collocations": [
+                  [
+                    {
+                      "en": "family environment",
+                      "vi": "môi trường gia đình"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "combination of measures",
+                      "vi": "sự kết hợp nhiều biện pháp"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "nutrition education",
+                      "vi": "giáo dục dinh dưỡng"
+                    },
+                    {
+                      "en": "healthy school meals",
+                      "vi": "bữa ăn học đường lành mạnh"
+                    }
+                  ],
+                  [
+                    {
+                      "en": "daily routines",
+                      "vi": "lịch trình hằng ngày"
+                    }
+                  ]
+                ]
+              }
+            ],
+            "drawbacks": []
+          },
+          "vocab": [
+            {
+              "en": "unhealthy eating habits",
+              "vi": "thói quen ăn uống không lành mạnh",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "sugary drinks",
+              "vi": "đồ uống có đường",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "essential nutrients",
+              "vi": "chất dinh dưỡng thiết yếu",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "energy intake",
+              "vi": "lượng năng lượng nạp vào",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "nutrition education",
+              "vi": "giáo dục dinh dưỡng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "outside school hours",
+              "vi": "ngoài giờ học",
+              "type": "Prep Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "limit screen time",
+              "vi": "hạn chế thời gian sử dụng màn hình",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "play outdoors",
+              "vi": "chơi ngoài trời",
+              "type": "Verb + Adv",
+              "level": "B1, B2"
+            },
+            {
+              "en": "physical condition",
+              "vi": "thể trạng",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "risk of injury",
+              "vi": "nguy cơ chấn thương",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "physical education",
+              "vi": "môn Giáo dục thể chất",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "burn calories",
+              "vi": "đốt cháy calo",
+              "type": "Verb + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "excess calories",
+              "vi": "lượng calo dư thừa",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "energy balance",
+              "vi": "sự cân bằng năng lượng",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "maintain a healthy weight",
+              "vi": "duy trì cân nặng hợp lý",
+              "type": "Verb Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "inactive lifestyle",
+              "vi": "lối sống ít vận động",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "active lifestyle",
+              "vi": "lối sống năng động",
+              "type": "Adj + Noun",
+              "level": "B1, B2"
+            },
+            {
+              "en": "muscle strength",
+              "vi": "sức mạnh cơ bắp",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "physical development",
+              "vi": "sự phát triển thể chất",
+              "type": "Noun Phrase",
+              "level": "B1, B2"
+            },
+            {
+              "en": "from an early age",
+              "vi": "từ khi còn nhỏ",
+              "type": "Prep Phrase",
+              "level": "B1, B2"
+            }
+          ],
+          "vocab_step": {
+            "theme": "Tăng giờ thể dục để giảm béo phì ở trẻ em (PE Time and Childhood Obesity)",
+            "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai mượt mà cả hướng ưu tiên Không đồng ý (5 lý do) lẫn hướng Đồng ý (5 lý do) về giải pháp giảm béo phì ở trẻ em.",
+            "single_words": [
+              {
+                "word": "obesity",
+                "pos": "n",
+                "ipa": "/əʊˈbiː.sə.ti/",
+                "level": "B1, B2",
+                "vi": "bệnh béo phì",
+                "word_family": "obese (adj)",
+                "example_en": "Schools and parents must work together to prevent childhood obesity effectively.",
+                "example_vi": "Nhà trường và cha mẹ cần phối hợp để ngăn ngừa béo phì ở trẻ em một cách hiệu quả."
+              },
+              {
+                "word": "calorie",
+                "pos": "n",
+                "ipa": "/ˈkæl.ər.i/",
+                "level": "B1, B2",
+                "vi": "calo",
+                "word_family": "burn calories (v phr)",
+                "example_en": "One large sugary drink can contain more calories than a whole healthy lunch.",
+                "example_vi": "Một ly nước ngọt cỡ lớn có thể chứa nhiều calo hơn cả một bữa trưa lành mạnh."
+              },
+              {
+                "word": "inactive",
+                "pos": "adj",
+                "ipa": "/ɪnˈæk.tɪv/",
+                "level": "B1, B2",
+                "vi": "ít vận động, thụ động",
+                "word_family": "inactivity (n), active (antonym)",
+                "example_en": "Hours of watching television each evening can push young children into an inactive routine.",
+                "example_vi": "Nhiều giờ xem tivi mỗi tối có thể đẩy trẻ nhỏ vào thói quen sinh hoạt ít vận động."
+              },
+              {
+                "word": "endurance",
+                "pos": "n",
+                "ipa": "/ɪnˈdjʊə.rəns/",
+                "level": "B1, B2",
+                "vi": "sức bền",
+                "word_family": "endure (v)",
+                "example_en": "Swimming and jogging twice a week help students steadily build physical endurance.",
+                "example_vi": "Bơi lội và chạy bộ hai lần mỗi tuần giúp học sinh tăng dần sức bền thể chất."
+              },
+              {
+                "word": "coordination",
+                "pos": "n",
+                "ipa": "/kəʊˌɔː.dɪˈneɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "khả năng phối hợp vận động",
+                "word_family": "coordinate (v)",
+                "example_en": "Team games like basketball and badminton improve children's balance and body coordination.",
+                "example_vi": "Các môn đồng đội như bóng rổ và cầu lông cải thiện khả năng giữ thăng bằng và phối hợp cơ thể của trẻ."
+              },
+              {
+                "word": "fitness",
+                "pos": "n",
+                "ipa": "/ˈfɪt.nəs/",
+                "level": "B1, B2",
+                "vi": "thể lực, sự cân đối",
+                "word_family": "fit (adj)",
+                "example_en": "PE teachers should match running distances to each pupil's current level of fitness.",
+                "example_vi": "Giáo viên thể dục nên điều chỉnh cự ly chạy phù hợp với mức thể lực hiện tại của từng học sinh."
+              },
+              {
+                "word": "enrol",
+                "pos": "v",
+                "ipa": "/ɪnˈrəʊl/",
+                "level": "B1, B2",
+                "vi": "đăng ký theo học",
+                "word_family": "enrolment (n)",
+                "example_en": "Low-income families often cannot afford to enrol their children in private swimming clubs.",
+                "example_vi": "Các gia đình thu nhập thấp thường không đủ tiền đăng ký cho con học tại câu lạc bộ bơi tư nhân."
+              },
+              {
+                "word": "supervised",
+                "pos": "adj",
+                "ipa": "/ˈsuː.pə.vaɪzd/",
+                "level": "B1, B2",
+                "vi": "có sự giám sát, hướng dẫn",
+                "word_family": "supervise (v), supervision (n)",
+                "example_en": "School playgrounds offer safe, supervised sports activities for children of all ages.",
+                "example_vi": "Sân trường cung cấp các hoạt động thể thao an toàn và có giám sát cho trẻ ở mọi lứa tuổi."
+              },
+              {
+                "word": "nutrient",
+                "pos": "n",
+                "ipa": "/ˈnjuː.tri.ənt/",
+                "level": "B1, B2",
+                "vi": "chất dinh dưỡng",
+                "word_family": "nutrition (n), nutritious (adj)",
+                "example_en": "Fresh fruits, vegetables, and milk supply almost every essential nutrient for growth.",
+                "example_vi": "Trái cây tươi, rau xanh và sữa cung cấp gần như mọi dưỡng chất thiết yếu cho sự phát triển."
+              },
+              {
+                "word": "intake",
+                "pos": "n",
+                "ipa": "/ˈɪn.teɪk/",
+                "level": "B1, B2",
+                "vi": "lượng tiêu thụ, nạp vào",
+                "word_family": "calorie intake (n)",
+                "example_en": "Reducing daily sugar intake is just as important as increasing exercise time.",
+                "example_vi": "Giảm lượng đường nạp vào hằng ngày cũng quan trọng ngang với việc tăng thời gian tập thể dục."
+              },
+              {
+                "word": "intense",
+                "pos": "adj",
+                "ipa": "/ɪnˈtens/",
+                "level": "B1, B2",
+                "vi": "cường độ cao, mạnh",
+                "word_family": "intensity (n)",
+                "example_en": "Very intense running drills may feel too difficult for overweight primary school students.",
+                "example_vi": "Các bài chạy cường độ rất cao có thể quá sức với học sinh tiểu học đang thừa cân."
+              },
+              {
+                "word": "injury",
+                "pos": "n",
+                "ipa": "/ˈɪn.dʒər.i/",
+                "level": "B1, B2",
+                "vi": "chấn thương",
+                "word_family": "injure (v), injured (adj)",
+                "example_en": "Proper warm-up exercises before PE lessons protect young pupils from a painful ankle injury.",
+                "example_vi": "Khởi động kỹ trước giờ thể dục giúp bảo vệ học sinh khỏi chấn thương mắt cá chân."
+              },
+              {
+                "word": "exhausted",
+                "pos": "adj",
+                "ipa": "/ɪɡˈzɔː.stɪd/",
+                "level": "B1, B2",
+                "vi": "kiệt sức",
+                "word_family": "exhaustion (n)",
+                "example_en": "If PE classes are too demanding, tired pupils may feel exhausted during afternoon lessons.",
+                "example_vi": "Nếu tiết thể dục quá nặng, học sinh có thể cảm thấy kiệt sức trong các tiết học buổi chiều."
+              },
+              {
+                "word": "cooperation",
+                "pos": "n",
+                "ipa": "/kəʊˌɒp.əˈreɪ.ʃən/",
+                "level": "B1, B2",
+                "vi": "sự phối hợp, hợp tác",
+                "word_family": "cooperate (v), cooperative (adj)",
+                "example_en": "Close cooperation between parents and teachers brings lasting improvements in children's health.",
+                "example_vi": "Sự phối hợp chặt chẽ giữa cha mẹ và giáo viên mang lại cải thiện bền vững cho sức khỏe của trẻ."
+              }
+            ],
+            "collocation_groups": [
+              {
+                "id": "disagree",
+                "name": "Lý do Không đồng ý – Cần kết hợp nhiều giải pháp (Disagree)",
+                "icon": "🥗",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "unhealthy eating habits",
+                    "vi": "thói quen ăn uống không lành mạnh",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Extra sports lessons cannot solve weight gain if children keep unhealthy eating habits.",
+                    "example_vi": "Thêm giờ thể thao không thể giải quyết tăng cân nếu trẻ vẫn giữ thói quen ăn uống không lành mạnh."
+                  },
+                  {
+                    "en": "sugary drinks",
+                    "vi": "đồ uống có đường",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Replacing sugary drinks with plain water helps primary students cut excess daily calories.",
+                    "example_vi": "Thay đồ uống có đường bằng nước lọc giúp học sinh tiểu học giảm lượng calo thừa hằng ngày."
+                  },
+                  {
+                    "en": "essential nutrients",
+                    "vi": "chất dinh dưỡng thiết yếu",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Sweet snacks contain lots of energy but lack vitamins, fibre, and essential nutrients.",
+                    "example_vi": "Đồ ăn vặt ngọt chứa nhiều năng lượng nhưng thiếu vitamin, chất xơ và dưỡng chất thiết yếu."
+                  },
+                  {
+                    "en": "energy intake",
+                    "vi": "lượng năng lượng nạp vào",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Children gain excess weight when their daily energy intake stays higher than their activity level.",
+                    "example_vi": "Trẻ tăng cân quá mức khi lượng năng lượng nạp vào hằng ngày cao hơn mức vận động."
+                  },
+                  {
+                    "en": "nutrition education",
+                    "vi": "giáo dục dinh dưỡng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Practical nutrition education teaches pupils how to build balanced lunches at school.",
+                    "example_vi": "Giáo dục dinh dưỡng thực tế dạy học sinh cách chọn bữa trưa cân bằng ở trường."
+                  },
+                  {
+                    "en": "outside school hours",
+                    "vi": "ngoài giờ học",
+                    "type": "Prep Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Many teenagers spend four or five hours on mobile phones outside school hours.",
+                    "example_vi": "Nhiều thanh thiếu niên dành bốn đến năm tiếng dùng điện thoại ngoài giờ học."
+                  },
+                  {
+                    "en": "limit screen time",
+                    "vi": "hạn chế thời gian sử dụng màn hình",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Parents should set clear rules to limit screen time before dinner and bedtime.",
+                    "example_vi": "Cha mẹ nên đặt quy tắc rõ ràng để hạn chế thời gian sử dụng màn hình trước bữa tối và giờ ngủ."
+                  },
+                  {
+                    "en": "play outdoors",
+                    "vi": "chơi ngoài trời",
+                    "type": "Verb + Adv",
+                    "level": "B1, B2",
+                    "example_en": "Encouraging children to play outdoors with friends keeps them active after school.",
+                    "example_vi": "Khuyến khích trẻ chơi ngoài trời cùng bạn bè giúp các em năng động sau giờ học."
+                  },
+                  {
+                    "en": "physical condition",
+                    "vi": "thể trạng",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "PE teachers should design gentle exercises for pupils with a weaker physical condition.",
+                    "example_vi": "Giáo viên thể dục nên thiết kế bài tập nhẹ nhàng cho học sinh có thể trạng yếu hơn."
+                  },
+                  {
+                    "en": "risk of injury",
+                    "vi": "nguy cơ chấn thương",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Forcing untrained children into heavy workouts can increase the risk of injury.",
+                    "example_vi": "Ép trẻ chưa quen vận động tập quá nặng có thể làm tăng nguy cơ chấn thương."
+                  },
+                  {
+                    "en": "family environment",
+                    "vi": "môi trường gia đình",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "A supportive family environment plays a decisive role in shaping children's eating habits.",
+                    "example_vi": "Môi trường gia đình tích cực đóng vai trò quyết định trong việc hình thành thói quen ăn uống của trẻ."
+                  },
+                  {
+                    "en": "healthy school meals",
+                    "vi": "bữa ăn học đường lành mạnh",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Providing healthy school meals with fresh vegetables helps pupils control their weight naturally.",
+                    "example_vi": "Cung cấp bữa ăn học đường lành mạnh nhiều rau tươi giúp học sinh kiểm soát cân nặng tự nhiên."
+                  },
+                  {
+                    "en": "combination of measures",
+                    "vi": "sự kết hợp nhiều biện pháp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Fighting childhood obesity requires a smart combination of measures at school and at home.",
+                    "example_vi": "Phòng chống béo phì ở trẻ đòi hỏi sự kết hợp khéo léo nhiều biện pháp ở cả trường và nhà."
+                  }
+                ]
+              },
+              {
+                "id": "agree",
+                "name": "Lý do Đồng ý – Lợi ích của việc tăng giờ thể dục (Agree)",
+                "icon": "⚽",
+                "badge": "13 cụm",
+                "items": [
+                  {
+                    "en": "physical education",
+                    "vi": "môn Giáo dục thể chất",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Regular physical education classes ensure every child gets weekly exercise at school.",
+                    "example_vi": "Các tiết Giáo dục thể chất đều đặn đảm bảo mọi trẻ em đều được vận động hằng tuần tại trường."
+                  },
+                  {
+                    "en": "burn calories",
+                    "vi": "đốt cháy calo",
+                    "type": "Verb + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Active games like football and jumping rope help young students quickly burn calories.",
+                    "example_vi": "Các trò vận động như đá bóng và nhảy dây giúp học sinh nhanh chóng đốt cháy calo."
+                  },
+                  {
+                    "en": "excess calories",
+                    "vi": "lượng calo dư thừa",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Daily sports practice prevents excess calories from turning into unwanted body fat.",
+                    "example_vi": "Tập thể thao hằng ngày ngăn lượng calo dư thừa chuyển hóa thành mỡ thừa cơ thể."
+                  },
+                  {
+                    "en": "energy balance",
+                    "vi": "sự cân bằng năng lượng",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Regular movement helps growing children keep a healthy energy balance every day.",
+                    "example_vi": "Vận động thường xuyên giúp trẻ đang lớn duy trì sự cân bằng năng lượng lành mạnh mỗi ngày."
+                  },
+                  {
+                    "en": "maintain a healthy weight",
+                    "vi": "duy trì cân nặng hợp lý",
+                    "type": "Verb Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Combining weekly sports with nutritious meals helps children maintain a healthy weight.",
+                    "example_vi": "Kết hợp thể thao hằng tuần với bữa ăn bổ dưỡng giúp trẻ duy trì cân nặng hợp lý."
+                  },
+                  {
+                    "en": "inactive lifestyle",
+                    "vi": "lối sống ít vận động",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Extra PE sessions pull children away from screens and break an inactive lifestyle.",
+                    "example_vi": "Thêm tiết thể dục kéo trẻ khỏi màn hình và phá vỡ lối sống ít vận động."
+                  },
+                  {
+                    "en": "active lifestyle",
+                    "vi": "lối sống năng động",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "Fun school sports motivate children to enjoy an active lifestyle well into adulthood.",
+                    "example_vi": "Thể thao học đường vui nhộn tạo động lực để trẻ tận hưởng lối sống năng động tới tận khi trưởng thành."
+                  },
+                  {
+                    "en": "muscle strength",
+                    "vi": "sức mạnh cơ bắp",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Climbing, swimming, and ball sports steadily improve children's endurance and muscle strength.",
+                    "example_vi": "Leo trèo, bơi lội và các môn bóng cải thiện đều đặn sức bền và sức mạnh cơ bắp của trẻ."
+                  },
+                  {
+                    "en": "physical development",
+                    "vi": "sự phát triển thể chất",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Structured exercise supports strong bones, healthy lungs, and overall physical development.",
+                    "example_vi": "Vận động bài bản hỗ trợ xương chắc khỏe, phổi khỏe và sự phát triển thể chất toàn diện."
+                  },
+                  {
+                    "en": "from an early age",
+                    "vi": "từ khi còn nhỏ",
+                    "type": "Prep Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Teaching children to enjoy sports from an early age protects their lifelong health.",
+                    "example_vi": "Dạy trẻ yêu thích thể thao từ khi còn nhỏ giúp bảo vệ sức khỏe suốt đời."
+                  },
+                  {
+                    "en": "daily routines",
+                    "vi": "lịch trình hằng ngày",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "When exercise is part of school daily routines, students view sport as a normal habit.",
+                    "example_vi": "Khi vận động nằm trong lịch trình hằng ngày ở trường, học sinh xem thể thao như thói quen tự nhiên."
+                  },
+                  {
+                    "en": "sports facilities",
+                    "vi": "cơ sở thể thao",
+                    "type": "Noun Phrase",
+                    "level": "B1, B2",
+                    "example_en": "Public schools give low-income pupils free access to courts, fields, and sports facilities.",
+                    "example_vi": "Trường công lập cho học sinh thu nhập thấp tiếp cận miễn phí sân bãi và cơ sở thể thao."
+                  },
+                  {
+                    "en": "economic backgrounds",
+                    "vi": "hoàn cảnh kinh tế",
+                    "type": "Adj + Noun",
+                    "level": "B1, B2",
+                    "example_en": "School PE ensures children from all economic backgrounds have equal chances to stay fit.",
+                    "example_vi": "Thể dục học đường đảm bảo trẻ từ mọi hoàn cảnh kinh tế đều có cơ hội rèn luyện ngang nhau."
+                  }
+                ]
+              }
+            ]
+          },
+          "sample_b1": "Nowadays, the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>increasing exercise time will not be enough to control obesity if children continue to have unhealthy eating habits</em></strong>. Many children regularly eat fast food, sweets, and sugary drinks. These foods provide many calories but often contain few essential nutrients. Therefore, even if children exercise more, they may still gain weight if they continue eating too much unhealthy food.\n\n<strong>Another important reason is that</strong> <strong><em>physical-education lessons at school may not make up for long hours of sitting and low activity during the rest of the day</em></strong>. Outside school hours, many children spend hours watching television, playing video games, or using phones. They often sit for long periods instead of taking part in outdoor activities. Therefore, simply increasing PE time at school may not be enough to change children's inactive lifestyles.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>reducing childhood obesity requires a combination of nutrition education, physical activities, and family support</em></strong>. Children need to learn how to choose healthy food and limit products high in sugar, salt, and fat. Parents need to help children maintain healthy eating habits and encourage them to exercise at home. When schools and families work together, children will have more opportunities to develop healthier lifestyles.\n\nIn conclusion, I strongly disagree with the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that <strong>schools and parents</strong> take this matter into consideration.",
+          "translation_b1": "Ngày nay, quan điểm cho rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>tăng thời gian tập thể dục sẽ không đủ để kiểm soát béo phì nếu trẻ vẫn giữ thói quen ăn uống không lành mạnh</em></strong>. Nhiều trẻ thường xuyên ăn thức ăn nhanh, bánh kẹo và uống nước ngọt có đường. Những thực phẩm này cung cấp nhiều calo nhưng lại chứa ít dưỡng chất thiết yếu. Vì vậy, dù tập thể dục nhiều hơn, trẻ vẫn có thể tăng cân nếu tiếp tục ăn quá nhiều đồ không lành mạnh.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các tiết thể dục ở trường có thể không bù đắp được nhiều giờ ngồi một chỗ và ít vận động trong phần còn lại của ngày</em></strong>. Ngoài giờ học, nhiều trẻ dành hàng giờ xem tivi, chơi điện tử hoặc dùng điện thoại. Các em thường ngồi rất lâu thay vì tham gia hoạt động ngoài trời. Do đó, chỉ tăng thời lượng PE ở trường có thể không đủ thay đổi lối sống ít vận động của trẻ.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>giảm béo phì ở trẻ em đòi hỏi sự kết hợp giữa giáo dục dinh dưỡng, hoạt động thể chất và sự hỗ trợ từ gia đình</em></strong>. Trẻ cần học cách chọn thực phẩm lành mạnh và hạn chế đồ nhiều đường, muối và chất béo. Cha mẹ cần giúp trẻ duy trì thói quen ăn uống tốt và khuyến khích con tập thể dục tại nhà. Khi nhà trường và gia đình cùng phối hợp, trẻ sẽ có nhiều cơ hội xây dựng lối sống lành mạnh hơn.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong>. Những lý do trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, điều thiết yếu là <strong>nhà trường và phụ huynh</strong> cần xem xét kỹ vấn đề này.",
+          "sample_b2": "In recent years, the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong> has attracted considerable public attention and discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>extra PE lessons cannot effectively tackle obesity without addressing children's unhealthy diets</em></strong>. Childhood obesity often occurs when children regularly take in more calories than their bodies can burn. Fast food, sweet snacks, and sugary drinks supply huge amounts of energy while offering very few essential nutrients. Unless schools and parents improve daily diets, extra exercise hours alone cannot balance excess energy intake.\n\n<strong>Another important reason is that</strong> <strong><em>additional PE classes at school cannot fully offset hours of screen time and inactivity at home</em></strong>. After school, many children spend long periods studying, watching television, or playing on electronic devices instead of moving outdoors. Moreover, children differ in physical condition and fitness, so intense uniform workouts may leave weaker students exhausted or at risk of injury. Changing home habits and limiting screen time are therefore just as critical as school exercise.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>childhood obesity has multiple causes and therefore requires a coordinated combination of solutions</em></strong>. Parents control family meals and daily routines, while schools can combine inclusive PE lessons with nutrition education and healthy school meals. When families and educators cooperate closely, children receive consistent guidance both at school and at home. Only this broad approach can produce lasting improvements in children's weight and health.\n\nIn conclusion, I strongly disagree with the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+          "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>tăng thêm tiết thể dục không thể giải quyết hiệu quả béo phì nếu không xử lý chế độ ăn kém lành mạnh của trẻ</em></strong>. Béo phì ở trẻ thường xảy ra khi lượng calo nạp vào thường xuyên vượt mức cơ thể đốt cháy. Thức ăn nhanh, đồ ăn vặt ngọt và nước ngọt cung cấp rất nhiều năng lượng nhưng lại rất ít dưỡng chất thiết yếu. Nếu nhà trường và cha mẹ không cải thiện bữa ăn hằng ngày, chỉ thêm giờ vận động sẽ không cân bằng được lượng năng lượng thừa.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>tăng tiết thể dục ở trường không thể bù đắp hoàn toàn hàng giờ dùng màn hình và ít vận động tại nhà</em></strong>. Sau giờ học, nhiều trẻ ngồi lâu để học bài, xem tivi hoặc chơi thiết bị điện tử thay vì vận động ngoài trời. Hơn nữa, trẻ khác nhau về thể trạng và thể lực nên bài tập cường độ cao đồng loạt dễ khiến học sinh yếu kiệt sức hoặc gặp nguy cơ chấn thương. Thay đổi thói quen tại nhà và hạn chế thời gian màn hình vì thế quan trọng không kém vận động ở trường.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>béo phì ở trẻ em có nhiều nguyên nhân nên đòi hỏi một hệ thống giải pháp phối hợp đồng bộ</em></strong>. Cha mẹ quyết định bữa ăn gia đình và lịch sinh hoạt hằng ngày, trong khi nhà trường có thể kết hợp tiết thể dục phù hợp với giáo dục dinh dưỡng và bữa ăn học đường lành mạnh. Khi gia đình và nhà trường phối hợp chặt chẽ, trẻ nhận được định hướng nhất quán ở cả trường lẫn nhà. Chỉ cách tiếp cận toàn diện này mới mang lại cải thiện bền vững cho cân nặng và sức khỏe của trẻ.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+          "reference_articles": [
+            {
+              "title": "Ending Childhood Obesity: Diet, Activity, and Family Action",
+              "source": "World Health Organization (WHO)",
+              "summary": "Recommends combining school physical activity with healthy school meals, nutrition education, and family lifestyle changes.",
+              "link": "https://www.who.int/health-topics/obesity"
+            },
+            {
+              "title": "Physical Activity Guidelines for Children and Adolescents",
+              "source": "Centers for Disease Control and Prevention (CDC)",
+              "summary": "Details how daily physical activity improves weight control, heart health, muscle strength, and lifelong active habits.",
+              "link": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html"
+            },
+            {
+              "title": "Healthy School Environments and Nutrition Education",
+              "source": "UNICEF – Childhood Nutrition",
+              "summary": "Explains why limiting sugary drinks and improving school and home diets must accompany physical education.",
+              "link": "https://www.unicef.org/nutrition/childhood-overweight"
+            },
+            {
+              "title": "Quality Physical Education for All Students",
+              "source": "UNESCO – Quality Physical Education",
+              "summary": "Highlights inclusive, age-appropriate PE programmes that adapt to diverse fitness levels and economic backgrounds.",
+              "link": "https://www.unesco.org/en/sport-and-anti-doping/qpe"
+            }
+          ]
+        },
+        "approaches": [
+          {
+            "name": "HƯỚNG 01: KHÔNG ĐỒNG Ý (DISAGREE – KHUYÊN DÙNG)",
+            "stance": "disagree",
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: CHẾ ĐỘ ĂN UỐNG KHÔNG LÀNH MẠNH MỚI LÀ VẤN ĐỀ CỐT LÕI (UNHEALTHY EATING HABITS)",
+                    "point_en": "Increasing exercise time will not be enough to control obesity if children continue to have unhealthy eating habits.",
+                    "point_vi": "Tăng thời gian tập thể dục sẽ không đủ để kiểm soát béo phì nếu trẻ vẫn duy trì thói quen ăn uống không lành mạnh.",
+                    "point_collocations": [
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
+                      }
+                    ],
+                    "evidence_en": "Many children regularly eat fast food, sweets, and sugary drinks.\nThese foods provide many calories but often contain few essential nutrients.\nTherefore, even if children exercise more, they may still gain weight if they continue eating too much unhealthy food.",
+                    "evidence_vi": "Nhiều trẻ thường xuyên ăn thức ăn nhanh, bánh kẹo và uống nước ngọt chứa nhiều đường.\nNhững thực phẩm này cung cấp nhiều calo nhưng lại chứa ít dưỡng chất thiết yếu.\nVì vậy, dù tập thể dục nhiều hơn, trẻ vẫn có thể tăng cân nếu tiếp tục ăn quá nhiều đồ không lành mạnh.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "sugary drinks",
+                          "vi": "đồ uống có đường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "essential nutrients",
+                          "vi": "chất dinh dưỡng thiết yếu"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "energy intake",
+                          "vi": "lượng năng lượng nạp vào"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỜI GIAN TẬP Ở TRƯỜNG KHÔNG ĐỦ BÙ ĐẮP LỐI SỐNG ÍT VẬN ĐỘNG NGOÀI GIỜ (LIMITED IMPACT OUTSIDE SCHOOL)",
+                    "point_en": "Physical-education lessons at school may not make up for long hours of sitting and low activity during the rest of the day.",
+                    "point_vi": "Các tiết thể dục ở trường khó bù đắp cho nhiều giờ trẻ ngồi một chỗ và ít vận động trong phần còn lại của ngày.",
+                    "point_collocations": [
+                      {
+                        "en": "outside school hours",
+                        "vi": "ngoài giờ học"
+                      }
+                    ],
+                    "evidence_en": "Outside school hours, many children spend hours watching television, playing video games, or using phones.\nThey often sit for long periods instead of taking part in outdoor activities.\nTherefore, simply increasing PE time at school may not be enough to change children's inactive lifestyles.",
+                    "evidence_vi": "Ngoài giờ học, nhiều trẻ dành hàng giờ xem tivi, chơi game hoặc dùng điện thoại.\nCác em thường ngồi một chỗ rất lâu thay vì tham gia hoạt động ngoài trời.\nDo đó, chỉ tăng giờ thể dục ở trường có thể không đủ để thay đổi lối sống ít vận động của trẻ.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "outside school hours",
+                          "vi": "ngoài giờ học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play outdoors",
+                          "vi": "chơi ngoài trời"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inactive lifestyle",
+                          "vi": "lối sống ít vận động"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: KHÔNG PHẢI TRẺ EM NÀO CŨNG PHÙ HỢP VỚI CÙNG CƯỜNG ĐỘ VẬN ĐỘNG (DIFFERENT PHYSICAL ABILITIES)",
+                    "point_en": "Increasing physical-education time may not be suitable for all children because they have different health conditions and physical abilities.",
+                    "point_vi": "Tăng thời lượng thể dục có thể không phù hợp với mọi trẻ em vì các em có tình trạng sức khỏe và khả năng vận động khác nhau.",
+                    "point_collocations": [
+                      {
+                        "en": "physical condition",
+                        "vi": "thể trạng"
+                      }
+                    ],
+                    "evidence_en": "Some children have health problems or poor fitness, so they may find it difficult to take part in intense exercises.\nIf they have to exercise too much, they may feel exhausted or get injured.\nTherefore, schools need to choose suitable activities for each student's ability instead of simply increasing exercise time.",
+                    "evidence_vi": "Một số trẻ có vấn đề sức khỏe hoặc thể lực yếu nên khó theo kịp các bài tập cường độ cao.\nNếu phải vận động quá sức, các em dễ kiệt sức hoặc bị chấn thương.\nVì vậy, nhà trường cần chọn hoạt động phù hợp khả năng từng em thay vì chỉ tăng thời lượng tập.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "physical condition",
+                          "vi": "thể trạng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "risk of injury",
+                          "vi": "nguy cơ chấn thương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: GIA ĐÌNH ĐÓNG VAI TRÒ QUAN TRỌNG TRONG THÓI QUEN SINH HOẠT (THE CRUCIAL ROLE OF FAMILIES)",
+                    "point_en": "Schools cannot effectively address childhood obesity if parents do not help children develop healthy eating habits and lifestyles at home.",
+                    "point_vi": "Nhà trường khó giải quyết hiệu quả tình trạng béo phì nếu cha mẹ không hỗ trợ trẻ xây dựng chế độ ăn và lối sống lành mạnh tại nhà.",
+                    "point_collocations": [
+                      {
+                        "en": "family environment",
+                        "vi": "môi trường gia đình"
+                      }
+                    ],
+                    "evidence_en": "Parents often decide what types of food are bought and prepared for family meals.\nIf children regularly eat fast food and snacks at home, it is difficult for them to maintain a healthy diet.\nTherefore, parents need to encourage their children to eat more vegetables and fruit and take part in physical activities outside school.",
+                    "evidence_vi": "Cha mẹ thường quyết định loại thực phẩm được mua và chế biến cho bữa ăn gia đình.\nNếu trẻ thường xuyên ăn thức ăn nhanh và đồ ăn vặt ở nhà, các em khó giữ chế độ ăn lành mạnh.\nVì vậy, cha mẹ cần khuyến khích con ăn nhiều rau quả và vận động ngoài trường học.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family environment",
+                          "vi": "môi trường gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "unhealthy eating habits",
+                          "vi": "thói quen ăn uống không lành mạnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play outdoors",
+                          "vi": "chơi ngoài trời"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: CẦN KẾT HỢP NHIỀU BIỆN PHÁP THAY VÌ CHỈ TĂNG GIỜ THỂ DỤC (NEEDING A COMBINATION OF MEASURES)",
+                    "point_en": "Reducing childhood obesity requires a combination of nutrition education, physical activities, and family support.",
+                    "point_vi": "Giảm béo phì ở trẻ em đòi hỏi sự kết hợp giữa giáo dục dinh dưỡng, hoạt động thể chất và sự hỗ trợ từ gia đình.",
+                    "point_collocations": [
+                      {
+                        "en": "combination of measures",
+                        "vi": "sự kết hợp nhiều biện pháp"
+                      }
+                    ],
+                    "evidence_en": "Children need to learn how to choose healthy food and limit products high in sugar, salt, and fat.\nParents need to help children maintain healthy eating habits and encourage them to exercise at home.\nWhen schools and families work together, children will have more opportunities to develop healthier lifestyles.",
+                    "evidence_vi": "Trẻ cần học cách chọn thực phẩm tốt cho sức khỏe và hạn chế đồ nhiều đường, muối và chất béo.\nCha mẹ cần giúp trẻ giữ thói quen ăn uống lành mạnh và khuyến khích vận động ở nhà.\nKhi nhà trường và gia đình cùng phối hợp, trẻ có nhiều cơ hội xây dựng lối sống lành mạnh hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "nutrition education",
+                          "vi": "giáo dục dinh dưỡng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "family environment",
+                          "vi": "môi trường gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "combination of measures",
+                          "vi": "sự kết hợp nhiều biện pháp"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 01: CHẾ ĐỘ ĂN UỐNG KHÔNG LÀNH MẠNH MỚI LÀ VẤN ĐỀ CỐT LÕI (UNHEALTHY EATING HABITS)",
+                    "point_en": "Extra PE lessons cannot effectively tackle obesity without addressing children's unhealthy diets.",
+                    "point_vi": "Tăng thêm tiết thể dục không thể giải quyết hiệu quả béo phì nếu không xử lý chế độ ăn uống kém lành mạnh của trẻ.",
+                    "point_collocations": [
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh"
+                      },
+                      {
+                        "en": "energy intake",
+                        "vi": "lượng năng lượng nạp vào"
+                      }
+                    ],
+                    "evidence_en": "Childhood obesity often occurs when children regularly take in more calories than their bodies can burn.\nMany types of fast food, snacks, and sugary drinks are high in calories, so children can easily consume too much energy.\nIf children do not change their diets, extra exercise time at school may not be enough to balance their excess energy intake.\nTherefore, nutrition education and healthy meals need to be provided alongside physical activities.",
+                    "evidence_vi": "Béo phì ở trẻ em thường xảy ra khi lượng calo nạp vào thường xuyên vượt mức cơ thể có thể đốt cháy.\nNhiều loại thức ăn nhanh, đồ ăn vặt và nước ngọt chứa nhiều calo nên trẻ dễ nạp quá mức năng lượng.\nNếu không đổi chế độ ăn, tăng giờ tập thể dục ở trường có thể không đủ cân bằng lượng năng lượng dư thừa.\nVì vậy, giáo dục dinh dưỡng và bữa ăn lành mạnh cần đi đôi với hoạt động thể chất.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "energy intake",
+                          "vi": "lượng năng lượng nạp vào"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "sugary drinks",
+                          "vi": "đồ uống có đường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "energy balance",
+                          "vi": "sự cân bằng năng lượng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "nutrition education",
+                          "vi": "giáo dục dinh dưỡng"
+                        },
+                        {
+                          "en": "healthy school meals",
+                          "vi": "bữa ăn học đường lành mạnh"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 02: THỜI GIAN TẬP Ở TRƯỜNG KHÔNG ĐỦ BÙ ĐẮP LỐI SỐNG ÍT VẬN ĐỘNG NGOÀI GIỜ (LIMITED IMPACT OUTSIDE SCHOOL)",
+                    "point_en": "Additional PE classes at school cannot fully offset hours of screen time and inactivity at home.",
+                    "point_vi": "Thêm giờ thể dục ở trường không thể bù đắp hoàn toàn hàng giờ dùng màn hình và ít vận động tại nhà.",
+                    "point_collocations": [
+                      {
+                        "en": "outside school hours",
+                        "vi": "ngoài giờ học"
+                      },
+                      {
+                        "en": "limit screen time",
+                        "vi": "hạn chế thời gian sử dụng màn hình"
+                      }
+                    ],
+                    "evidence_en": "Children may spend many hours each day studying, watching television, and using electronic devices after school.\nLong periods without movement can reduce children's overall daily physical activity.\nAlthough increasing PE time helps children exercise more at school, this measure does not directly change their habits at home.\nTherefore, parents need to encourage children to play outdoors, limit screen time, and remain physically active after school.",
+                    "evidence_vi": "Trẻ có thể dành nhiều giờ mỗi ngày học bài, xem tivi và dùng thiết bị điện tử sau giờ tan trường.\nNhững khoảng thời gian dài không vận động làm giảm tổng mức độ hoạt động thể chất trong ngày.\nDù tăng giờ thể dục giúp trẻ vận động hơn ở trường, biện pháp này không trực tiếp đổi thói quen ở nhà.\nDo đó, cha mẹ cần khuyến khích con chơi ngoài trời, hạn chế thời gian màn hình và vận động sau giờ học.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "outside school hours",
+                          "vi": "ngoài giờ học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inactive lifestyle",
+                          "vi": "lối sống ít vận động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "daily routines",
+                          "vi": "lịch trình hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play outdoors",
+                          "vi": "chơi ngoài trời"
+                        },
+                        {
+                          "en": "limit screen time",
+                          "vi": "hạn chế thời gian sử dụng màn hình"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 03: KHÔNG PHẢI TRẺ EM NÀO CŨNG PHÙ HỢP VỚI CÙNG CƯỜNG ĐỘ VẬN ĐỘNG (DIFFERENT PHYSICAL ABILITIES)",
+                    "point_en": "A uniform increase in PE time overlooks differences in children's health conditions and physical fitness.",
+                    "point_vi": "Tăng đồng loạt thời lượng thể dục dễ bỏ qua sự khác biệt về tình trạng sức khỏe và thể lực giữa các trẻ.",
+                    "point_collocations": [
+                      {
+                        "en": "physical condition",
+                        "vi": "thể trạng"
+                      },
+                      {
+                        "en": "risk of injury",
+                        "vi": "nguy cơ chấn thương"
+                      }
+                    ],
+                    "evidence_en": "Children may differ in their physical condition, endurance, and ability to take part in sports.\nSome children have health conditions or find it difficult to perform highly demanding physical exercises.\nIf the PE programme is not adjusted appropriately, extra exercise time may make these children feel pressured or put them at risk of injury.\nTherefore, schools need to design suitable activities for the age, physical condition, and abilities of different groups of students.",
+                    "evidence_vi": "Trẻ em khác nhau về thể trạng, sức bền và khả năng tham gia thể thao.\nMột số em có vấn đề sức khỏe hoặc gặp khó khăn với các bài tập đòi hỏi thể lực cao.\nNếu chương trình PE không được điều chỉnh hợp lý, tăng giờ tập có thể gây áp lực hoặc nguy cơ chấn thương.\nVì vậy, nhà trường cần thiết kế hoạt động phù hợp với độ tuổi, thể trạng và khả năng từng nhóm học sinh.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "physical condition",
+                          "vi": "thể trạng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "muscle strength",
+                          "vi": "sức mạnh cơ bắp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "risk of injury",
+                          "vi": "nguy cơ chấn thương"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 04: GIA ĐÌNH ĐÓNG VAI TRÒ QUAN TRỌNG TRONG THÓI QUEN SINH HOẠT (THE CRUCIAL ROLE OF FAMILIES)",
+                    "point_en": "Without strong family support, school exercise programmes alone have limited long-term success.",
+                    "point_vi": "Thiếu sự hỗ trợ mạnh mẽ từ gia đình, các chương trình vận động ở trường đơn lẻ khó đạt hiệu quả lâu dài.",
+                    "point_collocations": [
+                      {
+                        "en": "family environment",
+                        "vi": "môi trường gia đình"
+                      },
+                      {
+                        "en": "active lifestyle",
+                        "vi": "lối sống năng động"
+                      }
+                    ],
+                    "evidence_en": "Children often depend on their parents to choose food, prepare meals, and organise daily activities.\nIf families regularly consume fast food and sugary drinks, children may develop unhealthy eating habits.\nIn addition, parents can influence children's activity levels by encouraging them to play sports or allowing too much screen time.\nTherefore, cooperation between families and schools is necessary to help children maintain a balanced diet and an active lifestyle.",
+                    "evidence_vi": "Trẻ em thường phụ thuộc vào cha mẹ trong việc chọn thực phẩm, nấu ăn và sắp xếp hoạt động hằng ngày.\nNếu gia đình thường xuyên dùng thức ăn nhanh và nước ngọt, trẻ dễ hình thành thói quen ăn uống xấu.\nNgoài ra, cha mẹ tác động trực tiếp đến mức vận động của con qua việc khuyến khích thể thao hay cho dùng thiết bị quá lâu.\nVì thế, sự phối hợp giữa gia đình và nhà trường là thiết yếu để trẻ giữ chế độ ăn cân bằng và lối sống năng động.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family environment",
+                          "vi": "môi trường gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "sugary drinks",
+                          "vi": "đồ uống có đường"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "limit screen time",
+                          "vi": "hạn chế thời gian sử dụng màn hình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "active lifestyle",
+                          "vi": "lối sống năng động"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO KHÔNG ĐỒNG Ý 05: CẦN KẾT HỢP NHIỀU BIỆN PHÁP THAY VÌ CHỈ TĂNG GIỜ THỂ DỤC (NEEDING A COMBINATION OF MEASURES)",
+                    "point_en": "Childhood obesity has multiple causes and therefore requires a coordinated combination of solutions.",
+                    "point_vi": "Béo phì ở trẻ em có nhiều nguyên nhân nên cần một hệ thống giải pháp phối hợp đồng bộ.",
+                    "point_collocations": [
+                      {
+                        "en": "combination of measures",
+                        "vi": "sự kết hợp nhiều biện pháp"
+                      },
+                      {
+                        "en": "healthy school meals",
+                        "vi": "bữa ăn học đường lành mạnh"
+                      }
+                    ],
+                    "evidence_en": "Childhood obesity is influenced by several factors, including diet, physical activity levels, screen time, and the family environment.\nTherefore, simply increasing PE time cannot address all the root causes of this problem.\nSchools need to combine PE lessons with nutrition education, healthy school meals, and physical activities outside regular classes.\nAt the same time, parents need to help children maintain healthy habits at home so that school-based measures can produce long-term results.",
+                    "evidence_vi": "Béo phì ở trẻ chịu ảnh hưởng từ nhiều yếu tố như chế độ ăn, mức vận động, thời gian màn hình và môi trường gia đình.\nDo đó, chỉ tăng thời lượng PE không thể giải quyết mọi nguyên nhân gốc rễ của vấn đề.\nNhà trường cần kết hợp giờ thể dục với giáo dục dinh dưỡng, bữa ăn học đường lành mạnh và vận động ngoại khóa.\nĐồng thời, cha mẹ cần giúp trẻ duy trì thói quen tốt tại nhà để các biện pháp ở trường phát huy hiệu quả bền vững.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "family environment",
+                          "vi": "môi trường gia đình"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "combination of measures",
+                          "vi": "sự kết hợp nhiều biện pháp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "nutrition education",
+                          "vi": "giáo dục dinh dưỡng"
+                        },
+                        {
+                          "en": "healthy school meals",
+                          "vi": "bữa ăn học đường lành mạnh"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "daily routines",
+                          "vi": "lịch trình hằng ngày"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "unhealthy eating habits",
+                  "vi": "thói quen ăn uống không lành mạnh",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "sugary drinks",
+                  "vi": "đồ uống có đường",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "essential nutrients",
+                  "vi": "chất dinh dưỡng thiết yếu",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "energy intake",
+                  "vi": "lượng năng lượng nạp vào",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "nutrition education",
+                  "vi": "giáo dục dinh dưỡng",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "outside school hours",
+                  "vi": "ngoài giờ học",
+                  "type": "Prep Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "limit screen time",
+                  "vi": "hạn chế thời gian sử dụng màn hình",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "play outdoors",
+                  "vi": "chơi ngoài trời",
+                  "type": "Verb + Adv",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "physical condition",
+                  "vi": "thể trạng",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "risk of injury",
+                  "vi": "nguy cơ chấn thương",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "physical education",
+                  "vi": "môn Giáo dục thể chất",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "burn calories",
+                  "vi": "đốt cháy calo",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "excess calories",
+                  "vi": "lượng calo dư thừa",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "energy balance",
+                  "vi": "sự cân bằng năng lượng",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "maintain a healthy weight",
+                  "vi": "duy trì cân nặng hợp lý",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "inactive lifestyle",
+                  "vi": "lối sống ít vận động",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "active lifestyle",
+                  "vi": "lối sống năng động",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "muscle strength",
+                  "vi": "sức mạnh cơ bắp",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "physical development",
+                  "vi": "sự phát triển thể chất",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "from an early age",
+                  "vi": "từ khi còn nhỏ",
+                  "type": "Prep Phrase",
+                  "level": "B1, B2"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Tăng giờ thể dục để giảm béo phì ở trẻ em (PE Time and Childhood Obesity)",
+                "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai mượt mà cả hướng ưu tiên Không đồng ý (5 lý do) lẫn hướng Đồng ý (5 lý do) về giải pháp giảm béo phì ở trẻ em.",
+                "single_words": [
+                  {
+                    "word": "obesity",
+                    "pos": "n",
+                    "ipa": "/əʊˈbiː.sə.ti/",
+                    "level": "B1, B2",
+                    "vi": "bệnh béo phì",
+                    "word_family": "obese (adj)",
+                    "example_en": "Schools and parents must work together to prevent childhood obesity effectively.",
+                    "example_vi": "Nhà trường và cha mẹ cần phối hợp để ngăn ngừa béo phì ở trẻ em một cách hiệu quả."
+                  },
+                  {
+                    "word": "calorie",
+                    "pos": "n",
+                    "ipa": "/ˈkæl.ər.i/",
+                    "level": "B1, B2",
+                    "vi": "calo",
+                    "word_family": "burn calories (v phr)",
+                    "example_en": "One large sugary drink can contain more calories than a whole healthy lunch.",
+                    "example_vi": "Một ly nước ngọt cỡ lớn có thể chứa nhiều calo hơn cả một bữa trưa lành mạnh."
+                  },
+                  {
+                    "word": "inactive",
+                    "pos": "adj",
+                    "ipa": "/ɪnˈæk.tɪv/",
+                    "level": "B1, B2",
+                    "vi": "ít vận động, thụ động",
+                    "word_family": "inactivity (n), active (antonym)",
+                    "example_en": "Hours of watching television each evening can push young children into an inactive routine.",
+                    "example_vi": "Nhiều giờ xem tivi mỗi tối có thể đẩy trẻ nhỏ vào thói quen sinh hoạt ít vận động."
+                  },
+                  {
+                    "word": "endurance",
+                    "pos": "n",
+                    "ipa": "/ɪnˈdjʊə.rəns/",
+                    "level": "B1, B2",
+                    "vi": "sức bền",
+                    "word_family": "endure (v)",
+                    "example_en": "Swimming and jogging twice a week help students steadily build physical endurance.",
+                    "example_vi": "Bơi lội và chạy bộ hai lần mỗi tuần giúp học sinh tăng dần sức bền thể chất."
+                  },
+                  {
+                    "word": "coordination",
+                    "pos": "n",
+                    "ipa": "/kəʊˌɔː.dɪˈneɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "khả năng phối hợp vận động",
+                    "word_family": "coordinate (v)",
+                    "example_en": "Team games like basketball and badminton improve children's balance and body coordination.",
+                    "example_vi": "Các môn đồng đội như bóng rổ và cầu lông cải thiện khả năng giữ thăng bằng và phối hợp cơ thể của trẻ."
+                  },
+                  {
+                    "word": "fitness",
+                    "pos": "n",
+                    "ipa": "/ˈfɪt.nəs/",
+                    "level": "B1, B2",
+                    "vi": "thể lực, sự cân đối",
+                    "word_family": "fit (adj)",
+                    "example_en": "PE teachers should match running distances to each pupil's current level of fitness.",
+                    "example_vi": "Giáo viên thể dục nên điều chỉnh cự ly chạy phù hợp với mức thể lực hiện tại của từng học sinh."
+                  },
+                  {
+                    "word": "enrol",
+                    "pos": "v",
+                    "ipa": "/ɪnˈrəʊl/",
+                    "level": "B1, B2",
+                    "vi": "đăng ký theo học",
+                    "word_family": "enrolment (n)",
+                    "example_en": "Low-income families often cannot afford to enrol their children in private swimming clubs.",
+                    "example_vi": "Các gia đình thu nhập thấp thường không đủ tiền đăng ký cho con học tại câu lạc bộ bơi tư nhân."
+                  },
+                  {
+                    "word": "supervised",
+                    "pos": "adj",
+                    "ipa": "/ˈsuː.pə.vaɪzd/",
+                    "level": "B1, B2",
+                    "vi": "có sự giám sát, hướng dẫn",
+                    "word_family": "supervise (v), supervision (n)",
+                    "example_en": "School playgrounds offer safe, supervised sports activities for children of all ages.",
+                    "example_vi": "Sân trường cung cấp các hoạt động thể thao an toàn và có giám sát cho trẻ ở mọi lứa tuổi."
+                  },
+                  {
+                    "word": "nutrient",
+                    "pos": "n",
+                    "ipa": "/ˈnjuː.tri.ənt/",
+                    "level": "B1, B2",
+                    "vi": "chất dinh dưỡng",
+                    "word_family": "nutrition (n), nutritious (adj)",
+                    "example_en": "Fresh fruits, vegetables, and milk supply almost every essential nutrient for growth.",
+                    "example_vi": "Trái cây tươi, rau xanh và sữa cung cấp gần như mọi dưỡng chất thiết yếu cho sự phát triển."
+                  },
+                  {
+                    "word": "intake",
+                    "pos": "n",
+                    "ipa": "/ˈɪn.teɪk/",
+                    "level": "B1, B2",
+                    "vi": "lượng tiêu thụ, nạp vào",
+                    "word_family": "calorie intake (n)",
+                    "example_en": "Reducing daily sugar intake is just as important as increasing exercise time.",
+                    "example_vi": "Giảm lượng đường nạp vào hằng ngày cũng quan trọng ngang với việc tăng thời gian tập thể dục."
+                  },
+                  {
+                    "word": "intense",
+                    "pos": "adj",
+                    "ipa": "/ɪnˈtens/",
+                    "level": "B1, B2",
+                    "vi": "cường độ cao, mạnh",
+                    "word_family": "intensity (n)",
+                    "example_en": "Very intense running drills may feel too difficult for overweight primary school students.",
+                    "example_vi": "Các bài chạy cường độ rất cao có thể quá sức với học sinh tiểu học đang thừa cân."
+                  },
+                  {
+                    "word": "injury",
+                    "pos": "n",
+                    "ipa": "/ˈɪn.dʒər.i/",
+                    "level": "B1, B2",
+                    "vi": "chấn thương",
+                    "word_family": "injure (v), injured (adj)",
+                    "example_en": "Proper warm-up exercises before PE lessons protect young pupils from a painful ankle injury.",
+                    "example_vi": "Khởi động kỹ trước giờ thể dục giúp bảo vệ học sinh khỏi chấn thương mắt cá chân."
+                  },
+                  {
+                    "word": "exhausted",
+                    "pos": "adj",
+                    "ipa": "/ɪɡˈzɔː.stɪd/",
+                    "level": "B1, B2",
+                    "vi": "kiệt sức",
+                    "word_family": "exhaustion (n)",
+                    "example_en": "If PE classes are too demanding, tired pupils may feel exhausted during afternoon lessons.",
+                    "example_vi": "Nếu tiết thể dục quá nặng, học sinh có thể cảm thấy kiệt sức trong các tiết học buổi chiều."
+                  },
+                  {
+                    "word": "cooperation",
+                    "pos": "n",
+                    "ipa": "/kəʊˌɒp.əˈreɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "sự phối hợp, hợp tác",
+                    "word_family": "cooperate (v), cooperative (adj)",
+                    "example_en": "Close cooperation between parents and teachers brings lasting improvements in children's health.",
+                    "example_vi": "Sự phối hợp chặt chẽ giữa cha mẹ và giáo viên mang lại cải thiện bền vững cho sức khỏe của trẻ."
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree",
+                    "name": "Lý do Không đồng ý – Cần kết hợp nhiều giải pháp (Disagree)",
+                    "icon": "🥗",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Extra sports lessons cannot solve weight gain if children keep unhealthy eating habits.",
+                        "example_vi": "Thêm giờ thể thao không thể giải quyết tăng cân nếu trẻ vẫn giữ thói quen ăn uống không lành mạnh."
+                      },
+                      {
+                        "en": "sugary drinks",
+                        "vi": "đồ uống có đường",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Replacing sugary drinks with plain water helps primary students cut excess daily calories.",
+                        "example_vi": "Thay đồ uống có đường bằng nước lọc giúp học sinh tiểu học giảm lượng calo thừa hằng ngày."
+                      },
+                      {
+                        "en": "essential nutrients",
+                        "vi": "chất dinh dưỡng thiết yếu",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Sweet snacks contain lots of energy but lack vitamins, fibre, and essential nutrients.",
+                        "example_vi": "Đồ ăn vặt ngọt chứa nhiều năng lượng nhưng thiếu vitamin, chất xơ và dưỡng chất thiết yếu."
+                      },
+                      {
+                        "en": "energy intake",
+                        "vi": "lượng năng lượng nạp vào",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Children gain excess weight when their daily energy intake stays higher than their activity level.",
+                        "example_vi": "Trẻ tăng cân quá mức khi lượng năng lượng nạp vào hằng ngày cao hơn mức vận động."
+                      },
+                      {
+                        "en": "nutrition education",
+                        "vi": "giáo dục dinh dưỡng",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Practical nutrition education teaches pupils how to build balanced lunches at school.",
+                        "example_vi": "Giáo dục dinh dưỡng thực tế dạy học sinh cách chọn bữa trưa cân bằng ở trường."
+                      },
+                      {
+                        "en": "outside school hours",
+                        "vi": "ngoài giờ học",
+                        "type": "Prep Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Many teenagers spend four or five hours on mobile phones outside school hours.",
+                        "example_vi": "Nhiều thanh thiếu niên dành bốn đến năm tiếng dùng điện thoại ngoài giờ học."
+                      },
+                      {
+                        "en": "limit screen time",
+                        "vi": "hạn chế thời gian sử dụng màn hình",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Parents should set clear rules to limit screen time before dinner and bedtime.",
+                        "example_vi": "Cha mẹ nên đặt quy tắc rõ ràng để hạn chế thời gian sử dụng màn hình trước bữa tối và giờ ngủ."
+                      },
+                      {
+                        "en": "play outdoors",
+                        "vi": "chơi ngoài trời",
+                        "type": "Verb + Adv",
+                        "level": "B1, B2",
+                        "example_en": "Encouraging children to play outdoors with friends keeps them active after school.",
+                        "example_vi": "Khuyến khích trẻ chơi ngoài trời cùng bạn bè giúp các em năng động sau giờ học."
+                      },
+                      {
+                        "en": "physical condition",
+                        "vi": "thể trạng",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "PE teachers should design gentle exercises for pupils with a weaker physical condition.",
+                        "example_vi": "Giáo viên thể dục nên thiết kế bài tập nhẹ nhàng cho học sinh có thể trạng yếu hơn."
+                      },
+                      {
+                        "en": "risk of injury",
+                        "vi": "nguy cơ chấn thương",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Forcing untrained children into heavy workouts can increase the risk of injury.",
+                        "example_vi": "Ép trẻ chưa quen vận động tập quá nặng có thể làm tăng nguy cơ chấn thương."
+                      },
+                      {
+                        "en": "family environment",
+                        "vi": "môi trường gia đình",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "A supportive family environment plays a decisive role in shaping children's eating habits.",
+                        "example_vi": "Môi trường gia đình tích cực đóng vai trò quyết định trong việc hình thành thói quen ăn uống của trẻ."
+                      },
+                      {
+                        "en": "healthy school meals",
+                        "vi": "bữa ăn học đường lành mạnh",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Providing healthy school meals with fresh vegetables helps pupils control their weight naturally.",
+                        "example_vi": "Cung cấp bữa ăn học đường lành mạnh nhiều rau tươi giúp học sinh kiểm soát cân nặng tự nhiên."
+                      },
+                      {
+                        "en": "combination of measures",
+                        "vi": "sự kết hợp nhiều biện pháp",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Fighting childhood obesity requires a smart combination of measures at school and at home.",
+                        "example_vi": "Phòng chống béo phì ở trẻ đòi hỏi sự kết hợp khéo léo nhiều biện pháp ở cả trường và nhà."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree",
+                    "name": "Lý do Đồng ý – Lợi ích của việc tăng giờ thể dục (Agree)",
+                    "icon": "⚽",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "physical education",
+                        "vi": "môn Giáo dục thể chất",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Regular physical education classes ensure every child gets weekly exercise at school.",
+                        "example_vi": "Các tiết Giáo dục thể chất đều đặn đảm bảo mọi trẻ em đều được vận động hằng tuần tại trường."
+                      },
+                      {
+                        "en": "burn calories",
+                        "vi": "đốt cháy calo",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Active games like football and jumping rope help young students quickly burn calories.",
+                        "example_vi": "Các trò vận động như đá bóng và nhảy dây giúp học sinh nhanh chóng đốt cháy calo."
+                      },
+                      {
+                        "en": "excess calories",
+                        "vi": "lượng calo dư thừa",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Daily sports practice prevents excess calories from turning into unwanted body fat.",
+                        "example_vi": "Tập thể thao hằng ngày ngăn lượng calo dư thừa chuyển hóa thành mỡ thừa cơ thể."
+                      },
+                      {
+                        "en": "energy balance",
+                        "vi": "sự cân bằng năng lượng",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Regular movement helps growing children keep a healthy energy balance every day.",
+                        "example_vi": "Vận động thường xuyên giúp trẻ đang lớn duy trì sự cân bằng năng lượng lành mạnh mỗi ngày."
+                      },
+                      {
+                        "en": "maintain a healthy weight",
+                        "vi": "duy trì cân nặng hợp lý",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Combining weekly sports with nutritious meals helps children maintain a healthy weight.",
+                        "example_vi": "Kết hợp thể thao hằng tuần với bữa ăn bổ dưỡng giúp trẻ duy trì cân nặng hợp lý."
+                      },
+                      {
+                        "en": "inactive lifestyle",
+                        "vi": "lối sống ít vận động",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Extra PE sessions pull children away from screens and break an inactive lifestyle.",
+                        "example_vi": "Thêm tiết thể dục kéo trẻ khỏi màn hình và phá vỡ lối sống ít vận động."
+                      },
+                      {
+                        "en": "active lifestyle",
+                        "vi": "lối sống năng động",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Fun school sports motivate children to enjoy an active lifestyle well into adulthood.",
+                        "example_vi": "Thể thao học đường vui nhộn tạo động lực để trẻ tận hưởng lối sống năng động tới tận khi trưởng thành."
+                      },
+                      {
+                        "en": "muscle strength",
+                        "vi": "sức mạnh cơ bắp",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Climbing, swimming, and ball sports steadily improve children's endurance and muscle strength.",
+                        "example_vi": "Leo trèo, bơi lội và các môn bóng cải thiện đều đặn sức bền và sức mạnh cơ bắp của trẻ."
+                      },
+                      {
+                        "en": "physical development",
+                        "vi": "sự phát triển thể chất",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Structured exercise supports strong bones, healthy lungs, and overall physical development.",
+                        "example_vi": "Vận động bài bản hỗ trợ xương chắc khỏe, phổi khỏe và sự phát triển thể chất toàn diện."
+                      },
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ",
+                        "type": "Prep Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Teaching children to enjoy sports from an early age protects their lifelong health.",
+                        "example_vi": "Dạy trẻ yêu thích thể thao từ khi còn nhỏ giúp bảo vệ sức khỏe suốt đời."
+                      },
+                      {
+                        "en": "daily routines",
+                        "vi": "lịch trình hằng ngày",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "When exercise is part of school daily routines, students view sport as a normal habit.",
+                        "example_vi": "Khi vận động nằm trong lịch trình hằng ngày ở trường, học sinh xem thể thao như thói quen tự nhiên."
+                      },
+                      {
+                        "en": "sports facilities",
+                        "vi": "cơ sở thể thao",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Public schools give low-income pupils free access to courts, fields, and sports facilities.",
+                        "example_vi": "Trường công lập cho học sinh thu nhập thấp tiếp cận miễn phí sân bãi và cơ sở thể thao."
+                      },
+                      {
+                        "en": "economic backgrounds",
+                        "vi": "hoàn cảnh kinh tế",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "School PE ensures children from all economic backgrounds have equal chances to stay fit.",
+                        "example_vi": "Thể dục học đường đảm bảo trẻ từ mọi hoàn cảnh kinh tế đều có cơ hội rèn luyện ngang nhau."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong> has become a common topic of discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>increasing exercise time will not be enough to control obesity if children continue to have unhealthy eating habits</em></strong>. Many children regularly eat fast food, sweets, and sugary drinks. These foods provide many calories but often contain few essential nutrients. Therefore, even if children exercise more, they may still gain weight if they continue eating too much unhealthy food.\n\n<strong>Another important reason is that</strong> <strong><em>physical-education lessons at school may not make up for long hours of sitting and low activity during the rest of the day</em></strong>. Outside school hours, many children spend hours watching television, playing video games, or using phones. They often sit for long periods instead of taking part in outdoor activities. Therefore, simply increasing PE time at school may not be enough to change children's inactive lifestyles.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>reducing childhood obesity requires a combination of nutrition education, physical activities, and family support</em></strong>. Children need to learn how to choose healthy food and limit products high in sugar, salt, and fat. Parents need to help children maintain healthy eating habits and encourage them to exercise at home. When schools and families work together, children will have more opportunities to develop healthier lifestyles.\n\nIn conclusion, I strongly disagree with the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong>. The reasons above clearly explain why I oppose this viewpoint. Therefore, it is essential that <strong>schools and parents</strong> take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>tăng thời gian tập thể dục sẽ không đủ để kiểm soát béo phì nếu trẻ vẫn giữ thói quen ăn uống không lành mạnh</em></strong>. Nhiều trẻ thường xuyên ăn thức ăn nhanh, bánh kẹo và uống nước ngọt có đường. Những thực phẩm này cung cấp nhiều calo nhưng lại chứa ít dưỡng chất thiết yếu. Vì vậy, dù tập thể dục nhiều hơn, trẻ vẫn có thể tăng cân nếu tiếp tục ăn quá nhiều đồ không lành mạnh.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>các tiết thể dục ở trường có thể không bù đắp được nhiều giờ ngồi một chỗ và ít vận động trong phần còn lại của ngày</em></strong>. Ngoài giờ học, nhiều trẻ dành hàng giờ xem tivi, chơi điện tử hoặc dùng điện thoại. Các em thường ngồi rất lâu thay vì tham gia hoạt động ngoài trời. Do đó, chỉ tăng thời lượng PE ở trường có thể không đủ thay đổi lối sống ít vận động của trẻ.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>giảm béo phì ở trẻ em đòi hỏi sự kết hợp giữa giáo dục dinh dưỡng, hoạt động thể chất và sự hỗ trợ từ gia đình</em></strong>. Trẻ cần học cách chọn thực phẩm lành mạnh và hạn chế đồ nhiều đường, muối và chất béo. Cha mẹ cần giúp trẻ duy trì thói quen ăn uống tốt và khuyến khích con tập thể dục tại nhà. Khi nhà trường và gia đình cùng phối hợp, trẻ sẽ có nhiều cơ hội xây dựng lối sống lành mạnh hơn.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong>. Những lý do trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, điều thiết yếu là <strong>nhà trường và phụ huynh</strong> cần xem xét kỹ vấn đề này.",
+              "sample_b2": "In recent years, the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong> has attracted considerable public attention and discussion. From my perspective, I completely disagree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I disagree with this opinion is that</strong> <strong><em>extra PE lessons cannot effectively tackle obesity without addressing children's unhealthy diets</em></strong>. Childhood obesity often occurs when children regularly take in more calories than their bodies can burn. Fast food, sweet snacks, and sugary drinks supply huge amounts of energy while offering very few essential nutrients. Unless schools and parents improve daily diets, extra exercise hours alone cannot balance excess energy intake.\n\n<strong>Another important reason is that</strong> <strong><em>additional PE classes at school cannot fully offset hours of screen time and inactivity at home</em></strong>. After school, many children spend long periods studying, watching television, or playing on electronic devices instead of moving outdoors. Moreover, children differ in physical condition and fitness, so intense uniform workouts may leave weaker students exhausted or at risk of injury. Changing home habits and limiting screen time are therefore just as critical as school exercise.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>childhood obesity has multiple causes and therefore requires a coordinated combination of solutions</em></strong>. Parents control family meals and daily routines, while schools can combine inclusive PE lessons with nutrition education and healthy school meals. When families and educators cooperate closely, children receive consistent guidance both at school and at home. Only this broad approach can produce lasting improvements in children's weight and health.\n\nIn conclusion, I strongly disagree with the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong>. The arguments presented above clearly explain why I oppose this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+              "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn không đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi không đồng ý với quan điểm này là</strong> <strong><em>tăng thêm tiết thể dục không thể giải quyết hiệu quả béo phì nếu không xử lý chế độ ăn kém lành mạnh của trẻ</em></strong>. Béo phì ở trẻ thường xảy ra khi lượng calo nạp vào thường xuyên vượt mức cơ thể đốt cháy. Thức ăn nhanh, đồ ăn vặt ngọt và nước ngọt cung cấp rất nhiều năng lượng nhưng lại rất ít dưỡng chất thiết yếu. Nếu nhà trường và cha mẹ không cải thiện bữa ăn hằng ngày, chỉ thêm giờ vận động sẽ không cân bằng được lượng năng lượng thừa.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>tăng tiết thể dục ở trường không thể bù đắp hoàn toàn hàng giờ dùng màn hình và ít vận động tại nhà</em></strong>. Sau giờ học, nhiều trẻ ngồi lâu để học bài, xem tivi hoặc chơi thiết bị điện tử thay vì vận động ngoài trời. Hơn nữa, trẻ khác nhau về thể trạng và thể lực nên bài tập cường độ cao đồng loạt dễ khiến học sinh yếu kiệt sức hoặc gặp nguy cơ chấn thương. Thay đổi thói quen tại nhà và hạn chế thời gian màn hình vì thế quan trọng không kém vận động ở trường.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>béo phì ở trẻ em có nhiều nguyên nhân nên đòi hỏi một hệ thống giải pháp phối hợp đồng bộ</em></strong>. Cha mẹ quyết định bữa ăn gia đình và lịch sinh hoạt hằng ngày, trong khi nhà trường có thể kết hợp tiết thể dục phù hợp với giáo dục dinh dưỡng và bữa ăn học đường lành mạnh. Khi gia đình và nhà trường phối hợp chặt chẽ, trẻ nhận được định hướng nhất quán ở cả trường lẫn nhà. Chỉ cách tiếp cận toàn diện này mới mang lại cải thiện bền vững cho cân nặng và sức khỏe của trẻ.\n\nTóm lại, tôi hoàn toàn không đồng ý với quan điểm rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi phản đối quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+              "reference_articles": [
+                {
+                  "title": "Ending Childhood Obesity: Diet, Activity, and Family Action",
+                  "source": "World Health Organization (WHO)",
+                  "summary": "Recommends combining school physical activity with healthy school meals, nutrition education, and family lifestyle changes.",
+                  "link": "https://www.who.int/health-topics/obesity"
+                },
+                {
+                  "title": "Physical Activity Guidelines for Children and Adolescents",
+                  "source": "Centers for Disease Control and Prevention (CDC)",
+                  "summary": "Details how daily physical activity improves weight control, heart health, muscle strength, and lifelong active habits.",
+                  "link": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html"
+                },
+                {
+                  "title": "Healthy School Environments and Nutrition Education",
+                  "source": "UNICEF – Childhood Nutrition",
+                  "summary": "Explains why limiting sugary drinks and improving school and home diets must accompany physical education.",
+                  "link": "https://www.unicef.org/nutrition/childhood-overweight"
+                },
+                {
+                  "title": "Quality Physical Education for All Students",
+                  "source": "UNESCO – Quality Physical Education",
+                  "summary": "Highlights inclusive, age-appropriate PE programmes that adapt to diverse fitness levels and economic backgrounds.",
+                  "link": "https://www.unesco.org/en/sport-and-anti-doping/qpe"
+                }
+              ]
+            }
+          },
+          {
+            "name": "HƯỚNG 02: ĐỒNG Ý (AGREE)",
+            "stance": "agree",
+            "details": {
+              "mindmap_img": "",
+              "ideas_b1": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÚP TRẺ ĐỐT CHÁY CALO VÀ KIỂM SOÁT CÂN NẶNG (BURNING CALORIES AND CONTROLLING WEIGHT)",
+                    "point_en": "Increasing physical-education time helps children exercise more and burn excess calories.",
+                    "point_vi": "Tăng thời lượng Giáo dục thể chất giúp trẻ vận động nhiều hơn và đốt cháy lượng calo dư thừa.",
+                    "point_collocations": [
+                      {
+                        "en": "burn calories",
+                        "vi": "đốt cháy calo"
+                      }
+                    ],
+                    "evidence_en": "When children take part in activities such as running, playing football, and jumping rope, they have to move their bodies continuously.\nThese activities help children burn calories and prevent extra energy from becoming body fat.\nIf they exercise regularly, children can control their weight better and reduce the risk of obesity.",
+                    "evidence_vi": "Khi tham gia các hoạt động như chạy bộ, đá bóng và nhảy dây, trẻ phải vận động cơ thể liên tục.\nNhững hoạt động này giúp trẻ đốt cháy calo và ngăn năng lượng dư thừa tích tụ thành mỡ.\nNếu tập luyện thường xuyên, trẻ kiểm soát cân nặng tốt hơn và giảm nguy cơ béo phì.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "burn calories",
+                          "vi": "đốt cháy calo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "maintain a healthy weight",
+                          "vi": "duy trì cân nặng hợp lý"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: HẠN CHẾ LỐI SỐNG ÍT VẬN ĐỘNG (REDUCING AN INACTIVE LIFESTYLE)",
+                    "point_en": "Increasing physical-education time helps children spend less time sitting and avoid an inactive lifestyle.",
+                    "point_vi": "Tăng thời lượng Giáo dục thể chất giúp trẻ giảm thời gian ngồi một chỗ và tránh lối sống ít vận động.",
+                    "point_collocations": [
+                      {
+                        "en": "inactive lifestyle",
+                        "vi": "lối sống ít vận động"
+                      }
+                    ],
+                    "evidence_en": "Many children spend most of their day sitting in class, watching television, or using phones.\nPhysical-education lessons give children opportunities to get up, move around, and take part in outdoor activities.\nAs a result, children can spend less time sitting and maintain a more active lifestyle.",
+                    "evidence_vi": "Nhiều trẻ dành phần lớn thời gian trong ngày để ngồi học, xem tivi hoặc dùng điện thoại.\nCác tiết Giáo dục thể chất tạo cơ hội để trẻ đứng dậy, di chuyển và tham gia hoạt động ngoài trời.\nNhờ đó, trẻ giảm thời gian ngồi một chỗ và duy trì lối sống năng động hơn.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "inactive lifestyle",
+                          "vi": "lối sống ít vận động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play outdoors",
+                          "vi": "chơi ngoài trời"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "active lifestyle",
+                          "vi": "lối sống năng động"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN SỨC KHỎE THỂ CHẤT VÀ THỂ LỰC (IMPROVING PHYSICAL FITNESS AND HEALTH)",
+                    "point_en": "Regular physical-education lessons help children improve their fitness and strengthen their overall health.",
+                    "point_vi": "Các tiết Giáo dục thể chất thường xuyên giúp trẻ cải thiện thể lực và tăng cường sức khỏe tổng thể.",
+                    "point_collocations": [
+                      {
+                        "en": "muscle strength",
+                        "vi": "sức mạnh cơ bắp"
+                      }
+                    ],
+                    "evidence_en": "Running, swimming, and playing sports help children build endurance and improve muscle strength.\nRegular exercise also helps the heart and lungs work better.\nWhen children are physically fit, they can take part in daily activities more easily and maintain good health in the long term.",
+                    "evidence_vi": "Chạy bộ, bơi lội và chơi thể thao giúp trẻ tăng sức bền và cải thiện sức mạnh cơ bắp.\nVận động thường xuyên cũng giúp tim và phổi hoạt động tốt hơn.\nKhi có thể lực tốt, trẻ dễ tham gia các hoạt động hằng ngày và duy trì sức khỏe lâu dài.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "muscle strength",
+                          "vi": "sức mạnh cơ bắp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical development",
+                          "vi": "sự phát triển thể chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "active lifestyle",
+                          "vi": "lối sống năng động"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: HÌNH THÀNH THÓI QUEN TẬP THỂ DỤC TỪ NHỎ (DEVELOPING EARLY EXERCISE HABITS)",
+                    "point_en": "Taking part in regular physical-education lessons helps children develop exercise habits and maintain a healthy lifestyle from an early age.",
+                    "point_vi": "Tham gia các tiết thể dục thường xuyên giúp trẻ hình thành thói quen vận động và sống lành mạnh từ nhỏ.",
+                    "point_collocations": [
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
+                      }
+                    ],
+                    "evidence_en": "When children exercise regularly at school, they may gradually see physical activity as a normal part of life.\nThey can discover their favourite sports and continue practising after school.\nGood early habits can help children maintain their health as adults.",
+                    "evidence_vi": "Khi tập thể dục thường xuyên ở trường, trẻ dần xem vận động là một phần tự nhiên của cuộc sống.\nCác em có thể khám phá môn thể thao yêu thích và tiếp tục luyện tập sau giờ học.\nNhững thói quen tốt từ nhỏ giúp trẻ giữ gìn sức khỏe khi trưởng thành.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "daily routines",
+                          "vi": "lịch trình hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play outdoors",
+                          "vi": "chơi ngoài trời"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "from an early age",
+                          "vi": "từ khi còn nhỏ"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: TẠO CƠ HỘI VẬN ĐỘNG BÌNH ĐẲNG CHO MỌI TRẺ EM (EQUAL EXERCISE OPPORTUNITIES FOR ALL)",
+                    "point_en": "Increasing physical-education time gives all students opportunities to take part in sports, including children without exercise opportunities outside school.",
+                    "point_vi": "Tăng thời lượng Giáo dục thể chất giúp mọi học sinh có cơ hội chơi thể thao, kể cả trẻ không có điều kiện tập luyện ngoài trường.",
+                    "point_collocations": [
+                      {
+                        "en": "economic backgrounds",
+                        "vi": "hoàn cảnh kinh tế"
+                      }
+                    ],
+                    "evidence_en": "Not every family has enough money to enrol their children in sports classes or clubs.\nPhysical-education lessons at school give children opportunities to run, play sports, and exercise without paying extra fees.\nAs a result, children from different economic backgrounds can all take part in physical activities.",
+                    "evidence_vi": "Không phải gia đình nào cũng đủ tiền cho con học các lớp hay câu lạc bộ thể thao.\nCác tiết thể dục ở trường giúp trẻ chạy, chơi thể thao và vận động mà không mất thêm phí.\nNhờ đó, trẻ em từ mọi hoàn cảnh kinh tế đều được tham gia hoạt động thể chất.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "sports facilities",
+                          "vi": "cơ sở thể thao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "economic backgrounds",
+                          "vi": "hoàn cảnh kinh tế"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "ideas_b2": {
+                "benefits": [
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 01: GIÚP TRẺ ĐỐT CHÁY CALO VÀ KIỂM SOÁT CÂN NẶNG (BURNING CALORIES AND CONTROLLING WEIGHT)",
+                    "point_en": "More physical-education hours increase calorie expenditure and help children maintain a healthy weight.",
+                    "point_vi": "Tăng giờ Giáo dục thể chất giúp tăng tiêu hao calo và hỗ trợ trẻ duy trì cân nặng hợp lý.",
+                    "point_collocations": [
+                      {
+                        "en": "excess calories",
+                        "vi": "lượng calo dư thừa"
+                      },
+                      {
+                        "en": "energy balance",
+                        "vi": "sự cân bằng năng lượng"
+                      }
+                    ],
+                    "evidence_en": "Physical activities such as running, swimming, and playing sports help the body use energy during exercise.\nWhen children exercise more, their calorie use increases and helps maintain energy balance.\nThis is particularly important for children with long hours of sitting in class or using electronic devices.\nIn the long term, regular physical activity can help children maintain a healthy weight and avoid obesity-related health problems.",
+                    "evidence_vi": "Các hoạt động thể chất như chạy, bơi lội và chơi thể thao giúp cơ thể tiêu hao năng lượng.\nKhi trẻ vận động nhiều hơn, lượng calo đốt cháy tăng lên và giúp duy trì cân bằng năng lượng.\nĐiều này đặc biệt quan trọng với trẻ ngồi học lâu trên lớp hoặc dùng nhiều thiết bị điện tử.\nVề lâu dài, vận động thường xuyên giúp trẻ giữ cân nặng khỏe mạnh và tránh các bệnh do béo phì.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "burn calories",
+                          "vi": "đốt cháy calo"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "energy balance",
+                          "vi": "sự cân bằng năng lượng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inactive lifestyle",
+                          "vi": "lối sống ít vận động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "maintain a healthy weight",
+                          "vi": "duy trì cân nặng hợp lý"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 02: HẠN CHẾ LỐI SỐNG ÍT VẬN ĐỘNG (REDUCING AN INACTIVE LIFESTYLE)",
+                    "point_en": "Additional PE classes break long periods of sitting and directly counter inactive daily routines.",
+                    "point_vi": "Tăng tiết thể dục giúp ngắt quãng thời gian ngồi lâu và trực tiếp đẩy lùi lối sống thụ động hằng ngày.",
+                    "point_collocations": [
+                      {
+                        "en": "inactive lifestyle",
+                        "vi": "lối sống ít vận động"
+                      },
+                      {
+                        "en": "active lifestyle",
+                        "vi": "lối sống năng động"
+                      }
+                    ],
+                    "evidence_en": "Studying and using electronic devices for many hours can lead children into daily routines with very little movement.\nIf PE time is increased, children will have more opportunities to take part in physical activities instead of sitting in classrooms.\nThese exercise sessions help break long periods of sitting and encourage children to stay active throughout the day.\nThis can reduce the risk of weight gain from an inactive lifestyle, especially when children rarely play sports outside school.",
+                    "evidence_vi": "Học tập và dùng thiết bị điện tử nhiều giờ dễ đẩy trẻ vào nhịp sinh hoạt rất ít vận động.\nNếu tăng thời lượng PE, trẻ sẽ có thêm cơ hội vận động thay vì ngồi yên trong lớp.\nNhững giờ tập này giúp ngắt quãng thời gian ngồi lâu và khuyến khích trẻ năng động suốt cả ngày.\nĐiều này giảm nguy cơ tăng cân từ lối sống thụ động, nhất là khi trẻ ít chơi thể thao ngoài trường.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "daily routines",
+                          "vi": "lịch trình hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "active lifestyle",
+                          "vi": "lối sống năng động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "inactive lifestyle",
+                          "vi": "lối sống ít vận động"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 03: CẢI THIỆN SỨC KHỎE THỂ CHẤT VÀ THỂ LỰC (IMPROVING PHYSICAL FITNESS AND HEALTH)",
+                    "point_en": "Regular PE training builds endurance, muscle strength, and healthy heart and lung development.",
+                    "point_vi": "Rèn luyện thể dục đều đặn giúp tăng sức bền, sức mạnh cơ bắp và hỗ trợ phát triển tim phổi khỏe mạnh.",
+                    "point_collocations": [
+                      {
+                        "en": "muscle strength",
+                        "vi": "sức mạnh cơ bắp"
+                      },
+                      {
+                        "en": "physical development",
+                        "vi": "sự phát triển thể chất"
+                      }
+                    ],
+                    "evidence_en": "Physical exercises help develop endurance, muscle strength, and coordination.\nActivities such as running and cycling also support heart health and improve lung function.\nChildren with good physical fitness can usually take part in sports and daily activities more easily.\nThese benefits not only help children control their weight but also support their physical development as they grow up.",
+                    "evidence_vi": "Các bài tập thể chất giúp phát triển sức bền, sức mạnh cơ bắp và khả năng phối hợp vận động.\nHoạt động như chạy và đạp xe cũng hỗ trợ sức khỏe tim mạch và cải thiện chức năng phổi.\nTrẻ có thể lực tốt thường dễ tham gia thể thao và sinh hoạt hằng ngày hơn.\nNhững lợi ích này vừa giúp kiểm soát cân nặng vừa hỗ trợ phát triển thể chất khi trưởng thành.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "muscle strength",
+                          "vi": "sức mạnh cơ bắp"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical condition",
+                          "vi": "thể trạng"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "active lifestyle",
+                          "vi": "lối sống năng động"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical development",
+                          "vi": "sự phát triển thể chất"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 04: HÌNH THÀNH THÓI QUEN TẬP THỂ DỤC TỪ NHỎ (DEVELOPING EARLY EXERCISE HABITS)",
+                    "point_en": "Integrating frequent PE into school timetables fosters lifelong exercise habits from an early age.",
+                    "point_vi": "Đưa nhiều tiết thể dục vào thời khóa biểu giúp hình thành thói quen tập luyện bền vững từ khi còn nhỏ.",
+                    "point_collocations": [
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ"
+                      },
+                      {
+                        "en": "daily routines",
+                        "vi": "lịch trình hằng ngày"
+                      }
+                    ],
+                    "evidence_en": "Children often find it easier to develop long-term habits when activities are included in their daily routines.\nRegular PE lessons help children understand that exercise is a necessary part of life rather than just entertainment.\nWhen children find their favourite sports, they may choose to join clubs or take part in outdoor activities during their free time.\nChildhood exercise habits can continue into adulthood and help reduce the risk of obesity in the future.",
+                    "evidence_vi": "Trẻ em dễ hình thành thói quen lâu dài hơn khi hoạt động được đưa vào lịch trình hằng ngày.\nCác tiết PE đều đặn giúp trẻ hiểu vận động là phần thiết yếu của cuộc sống chứ không chỉ là giải trí.\nKhi tìm thấy môn thể thao yêu thích, trẻ có thể tham gia câu lạc bộ hoặc hoạt động ngoài trời lúc rảnh.\nThói quen vận động từ tuổi thơ có thể duy trì đến khi trưởng thành và giảm nguy cơ béo phì về sau.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "daily routines",
+                          "vi": "lịch trình hằng ngày"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "play outdoors",
+                          "vi": "chơi ngoài trời"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "from an early age",
+                          "vi": "từ khi còn nhỏ"
+                        }
+                      ]
+                    ]
+                  },
+                  {
+                    "title": "LÝ DO ĐỒNG Ý 05: TẠO CƠ HỘI VẬN ĐỘNG BÌNH ĐẲNG CHO MỌI TRẺ EM (EQUAL EXERCISE OPPORTUNITIES FOR ALL)",
+                    "point_en": "Expanded school PE guarantees equal access to safe, supervised exercise regardless of family income.",
+                    "point_vi": "Mở rộng giờ thể dục tại trường đảm bảo mọi trẻ em đều được vận động an toàn, có hướng dẫn bất kể thu nhập gia đình.",
+                    "point_collocations": [
+                      {
+                        "en": "sports facilities",
+                        "vi": "cơ sở thể thao"
+                      },
+                      {
+                        "en": "economic backgrounds",
+                        "vi": "hoàn cảnh kinh tế"
+                      }
+                    ],
+                    "evidence_en": "Children from different economic backgrounds do not always have equal access to sports facilities or training programmes outside school.\nSome parents cannot afford sports clubs, swimming lessons, or paid extracurricular activities.\nIncreasing PE time allows schools to provide more exercise opportunities for all students in an organised and supervised environment.\nThis helps reduce differences in access to sports and supports children at high risk of obesity because of limited physical activity.",
+                    "evidence_vi": "Trẻ em có hoàn cảnh kinh tế khác nhau không phải lúc nào cũng tiếp cận bình đẳng cơ sở thể thao hay chương trình tập luyện ngoài trường.\nNhiều phụ huynh không đủ khả năng chi trả câu lạc bộ thể thao, lớp bơi hay ngoại khóa có phí.\nTăng thời lượng PE giúp nhà trường cung cấp cơ hội vận động cho tất cả học sinh trong môi trường có tổ chức và giám sát.\nĐiều này thu hẹp chênh lệch tiếp cận thể thao và hỗ trợ những trẻ có nguy cơ béo phì cao do ít vận động.",
+                    "evidence_collocations": [
+                      [
+                        {
+                          "en": "economic backgrounds",
+                          "vi": "hoàn cảnh kinh tế"
+                        },
+                        {
+                          "en": "sports facilities",
+                          "vi": "cơ sở thể thao"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "outside school hours",
+                          "vi": "ngoài giờ học"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "physical education",
+                          "vi": "môn Giáo dục thể chất"
+                        }
+                      ],
+                      [
+                        {
+                          "en": "maintain a healthy weight",
+                          "vi": "duy trì cân nặng hợp lý"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "drawbacks": []
+              },
+              "vocab": [
+                {
+                  "en": "unhealthy eating habits",
+                  "vi": "thói quen ăn uống không lành mạnh",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "sugary drinks",
+                  "vi": "đồ uống có đường",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "essential nutrients",
+                  "vi": "chất dinh dưỡng thiết yếu",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "energy intake",
+                  "vi": "lượng năng lượng nạp vào",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "nutrition education",
+                  "vi": "giáo dục dinh dưỡng",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "outside school hours",
+                  "vi": "ngoài giờ học",
+                  "type": "Prep Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "limit screen time",
+                  "vi": "hạn chế thời gian sử dụng màn hình",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "play outdoors",
+                  "vi": "chơi ngoài trời",
+                  "type": "Verb + Adv",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "physical condition",
+                  "vi": "thể trạng",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "risk of injury",
+                  "vi": "nguy cơ chấn thương",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "physical education",
+                  "vi": "môn Giáo dục thể chất",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "burn calories",
+                  "vi": "đốt cháy calo",
+                  "type": "Verb + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "excess calories",
+                  "vi": "lượng calo dư thừa",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "energy balance",
+                  "vi": "sự cân bằng năng lượng",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "maintain a healthy weight",
+                  "vi": "duy trì cân nặng hợp lý",
+                  "type": "Verb Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "inactive lifestyle",
+                  "vi": "lối sống ít vận động",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "active lifestyle",
+                  "vi": "lối sống năng động",
+                  "type": "Adj + Noun",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "muscle strength",
+                  "vi": "sức mạnh cơ bắp",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "physical development",
+                  "vi": "sự phát triển thể chất",
+                  "type": "Noun Phrase",
+                  "level": "B1, B2"
+                },
+                {
+                  "en": "from an early age",
+                  "vi": "từ khi còn nhỏ",
+                  "type": "Prep Phrase",
+                  "level": "B1, B2"
+                }
+              ],
+              "vocab_step": {
+                "theme": "Tăng giờ thể dục để giảm béo phì ở trẻ em (PE Time and Childhood Obesity)",
+                "overview": "Hệ thống 40 thẻ từ vựng cốt lõi B1–B2 giúp bạn triển khai mượt mà cả hướng ưu tiên Không đồng ý (5 lý do) lẫn hướng Đồng ý (5 lý do) về giải pháp giảm béo phì ở trẻ em.",
+                "single_words": [
+                  {
+                    "word": "obesity",
+                    "pos": "n",
+                    "ipa": "/əʊˈbiː.sə.ti/",
+                    "level": "B1, B2",
+                    "vi": "bệnh béo phì",
+                    "word_family": "obese (adj)",
+                    "example_en": "Schools and parents must work together to prevent childhood obesity effectively.",
+                    "example_vi": "Nhà trường và cha mẹ cần phối hợp để ngăn ngừa béo phì ở trẻ em một cách hiệu quả."
+                  },
+                  {
+                    "word": "calorie",
+                    "pos": "n",
+                    "ipa": "/ˈkæl.ər.i/",
+                    "level": "B1, B2",
+                    "vi": "calo",
+                    "word_family": "burn calories (v phr)",
+                    "example_en": "One large sugary drink can contain more calories than a whole healthy lunch.",
+                    "example_vi": "Một ly nước ngọt cỡ lớn có thể chứa nhiều calo hơn cả một bữa trưa lành mạnh."
+                  },
+                  {
+                    "word": "inactive",
+                    "pos": "adj",
+                    "ipa": "/ɪnˈæk.tɪv/",
+                    "level": "B1, B2",
+                    "vi": "ít vận động, thụ động",
+                    "word_family": "inactivity (n), active (antonym)",
+                    "example_en": "Hours of watching television each evening can push young children into an inactive routine.",
+                    "example_vi": "Nhiều giờ xem tivi mỗi tối có thể đẩy trẻ nhỏ vào thói quen sinh hoạt ít vận động."
+                  },
+                  {
+                    "word": "endurance",
+                    "pos": "n",
+                    "ipa": "/ɪnˈdjʊə.rəns/",
+                    "level": "B1, B2",
+                    "vi": "sức bền",
+                    "word_family": "endure (v)",
+                    "example_en": "Swimming and jogging twice a week help students steadily build physical endurance.",
+                    "example_vi": "Bơi lội và chạy bộ hai lần mỗi tuần giúp học sinh tăng dần sức bền thể chất."
+                  },
+                  {
+                    "word": "coordination",
+                    "pos": "n",
+                    "ipa": "/kəʊˌɔː.dɪˈneɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "khả năng phối hợp vận động",
+                    "word_family": "coordinate (v)",
+                    "example_en": "Team games like basketball and badminton improve children's balance and body coordination.",
+                    "example_vi": "Các môn đồng đội như bóng rổ và cầu lông cải thiện khả năng giữ thăng bằng và phối hợp cơ thể của trẻ."
+                  },
+                  {
+                    "word": "fitness",
+                    "pos": "n",
+                    "ipa": "/ˈfɪt.nəs/",
+                    "level": "B1, B2",
+                    "vi": "thể lực, sự cân đối",
+                    "word_family": "fit (adj)",
+                    "example_en": "PE teachers should match running distances to each pupil's current level of fitness.",
+                    "example_vi": "Giáo viên thể dục nên điều chỉnh cự ly chạy phù hợp với mức thể lực hiện tại của từng học sinh."
+                  },
+                  {
+                    "word": "enrol",
+                    "pos": "v",
+                    "ipa": "/ɪnˈrəʊl/",
+                    "level": "B1, B2",
+                    "vi": "đăng ký theo học",
+                    "word_family": "enrolment (n)",
+                    "example_en": "Low-income families often cannot afford to enrol their children in private swimming clubs.",
+                    "example_vi": "Các gia đình thu nhập thấp thường không đủ tiền đăng ký cho con học tại câu lạc bộ bơi tư nhân."
+                  },
+                  {
+                    "word": "supervised",
+                    "pos": "adj",
+                    "ipa": "/ˈsuː.pə.vaɪzd/",
+                    "level": "B1, B2",
+                    "vi": "có sự giám sát, hướng dẫn",
+                    "word_family": "supervise (v), supervision (n)",
+                    "example_en": "School playgrounds offer safe, supervised sports activities for children of all ages.",
+                    "example_vi": "Sân trường cung cấp các hoạt động thể thao an toàn và có giám sát cho trẻ ở mọi lứa tuổi."
+                  },
+                  {
+                    "word": "nutrient",
+                    "pos": "n",
+                    "ipa": "/ˈnjuː.tri.ənt/",
+                    "level": "B1, B2",
+                    "vi": "chất dinh dưỡng",
+                    "word_family": "nutrition (n), nutritious (adj)",
+                    "example_en": "Fresh fruits, vegetables, and milk supply almost every essential nutrient for growth.",
+                    "example_vi": "Trái cây tươi, rau xanh và sữa cung cấp gần như mọi dưỡng chất thiết yếu cho sự phát triển."
+                  },
+                  {
+                    "word": "intake",
+                    "pos": "n",
+                    "ipa": "/ˈɪn.teɪk/",
+                    "level": "B1, B2",
+                    "vi": "lượng tiêu thụ, nạp vào",
+                    "word_family": "calorie intake (n)",
+                    "example_en": "Reducing daily sugar intake is just as important as increasing exercise time.",
+                    "example_vi": "Giảm lượng đường nạp vào hằng ngày cũng quan trọng ngang với việc tăng thời gian tập thể dục."
+                  },
+                  {
+                    "word": "intense",
+                    "pos": "adj",
+                    "ipa": "/ɪnˈtens/",
+                    "level": "B1, B2",
+                    "vi": "cường độ cao, mạnh",
+                    "word_family": "intensity (n)",
+                    "example_en": "Very intense running drills may feel too difficult for overweight primary school students.",
+                    "example_vi": "Các bài chạy cường độ rất cao có thể quá sức với học sinh tiểu học đang thừa cân."
+                  },
+                  {
+                    "word": "injury",
+                    "pos": "n",
+                    "ipa": "/ˈɪn.dʒər.i/",
+                    "level": "B1, B2",
+                    "vi": "chấn thương",
+                    "word_family": "injure (v), injured (adj)",
+                    "example_en": "Proper warm-up exercises before PE lessons protect young pupils from a painful ankle injury.",
+                    "example_vi": "Khởi động kỹ trước giờ thể dục giúp bảo vệ học sinh khỏi chấn thương mắt cá chân."
+                  },
+                  {
+                    "word": "exhausted",
+                    "pos": "adj",
+                    "ipa": "/ɪɡˈzɔː.stɪd/",
+                    "level": "B1, B2",
+                    "vi": "kiệt sức",
+                    "word_family": "exhaustion (n)",
+                    "example_en": "If PE classes are too demanding, tired pupils may feel exhausted during afternoon lessons.",
+                    "example_vi": "Nếu tiết thể dục quá nặng, học sinh có thể cảm thấy kiệt sức trong các tiết học buổi chiều."
+                  },
+                  {
+                    "word": "cooperation",
+                    "pos": "n",
+                    "ipa": "/kəʊˌɒp.əˈreɪ.ʃən/",
+                    "level": "B1, B2",
+                    "vi": "sự phối hợp, hợp tác",
+                    "word_family": "cooperate (v), cooperative (adj)",
+                    "example_en": "Close cooperation between parents and teachers brings lasting improvements in children's health.",
+                    "example_vi": "Sự phối hợp chặt chẽ giữa cha mẹ và giáo viên mang lại cải thiện bền vững cho sức khỏe của trẻ."
+                  }
+                ],
+                "collocation_groups": [
+                  {
+                    "id": "disagree",
+                    "name": "Lý do Không đồng ý – Cần kết hợp nhiều giải pháp (Disagree)",
+                    "icon": "🥗",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "unhealthy eating habits",
+                        "vi": "thói quen ăn uống không lành mạnh",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Extra sports lessons cannot solve weight gain if children keep unhealthy eating habits.",
+                        "example_vi": "Thêm giờ thể thao không thể giải quyết tăng cân nếu trẻ vẫn giữ thói quen ăn uống không lành mạnh."
+                      },
+                      {
+                        "en": "sugary drinks",
+                        "vi": "đồ uống có đường",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Replacing sugary drinks with plain water helps primary students cut excess daily calories.",
+                        "example_vi": "Thay đồ uống có đường bằng nước lọc giúp học sinh tiểu học giảm lượng calo thừa hằng ngày."
+                      },
+                      {
+                        "en": "essential nutrients",
+                        "vi": "chất dinh dưỡng thiết yếu",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Sweet snacks contain lots of energy but lack vitamins, fibre, and essential nutrients.",
+                        "example_vi": "Đồ ăn vặt ngọt chứa nhiều năng lượng nhưng thiếu vitamin, chất xơ và dưỡng chất thiết yếu."
+                      },
+                      {
+                        "en": "energy intake",
+                        "vi": "lượng năng lượng nạp vào",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Children gain excess weight when their daily energy intake stays higher than their activity level.",
+                        "example_vi": "Trẻ tăng cân quá mức khi lượng năng lượng nạp vào hằng ngày cao hơn mức vận động."
+                      },
+                      {
+                        "en": "nutrition education",
+                        "vi": "giáo dục dinh dưỡng",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Practical nutrition education teaches pupils how to build balanced lunches at school.",
+                        "example_vi": "Giáo dục dinh dưỡng thực tế dạy học sinh cách chọn bữa trưa cân bằng ở trường."
+                      },
+                      {
+                        "en": "outside school hours",
+                        "vi": "ngoài giờ học",
+                        "type": "Prep Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Many teenagers spend four or five hours on mobile phones outside school hours.",
+                        "example_vi": "Nhiều thanh thiếu niên dành bốn đến năm tiếng dùng điện thoại ngoài giờ học."
+                      },
+                      {
+                        "en": "limit screen time",
+                        "vi": "hạn chế thời gian sử dụng màn hình",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Parents should set clear rules to limit screen time before dinner and bedtime.",
+                        "example_vi": "Cha mẹ nên đặt quy tắc rõ ràng để hạn chế thời gian sử dụng màn hình trước bữa tối và giờ ngủ."
+                      },
+                      {
+                        "en": "play outdoors",
+                        "vi": "chơi ngoài trời",
+                        "type": "Verb + Adv",
+                        "level": "B1, B2",
+                        "example_en": "Encouraging children to play outdoors with friends keeps them active after school.",
+                        "example_vi": "Khuyến khích trẻ chơi ngoài trời cùng bạn bè giúp các em năng động sau giờ học."
+                      },
+                      {
+                        "en": "physical condition",
+                        "vi": "thể trạng",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "PE teachers should design gentle exercises for pupils with a weaker physical condition.",
+                        "example_vi": "Giáo viên thể dục nên thiết kế bài tập nhẹ nhàng cho học sinh có thể trạng yếu hơn."
+                      },
+                      {
+                        "en": "risk of injury",
+                        "vi": "nguy cơ chấn thương",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Forcing untrained children into heavy workouts can increase the risk of injury.",
+                        "example_vi": "Ép trẻ chưa quen vận động tập quá nặng có thể làm tăng nguy cơ chấn thương."
+                      },
+                      {
+                        "en": "family environment",
+                        "vi": "môi trường gia đình",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "A supportive family environment plays a decisive role in shaping children's eating habits.",
+                        "example_vi": "Môi trường gia đình tích cực đóng vai trò quyết định trong việc hình thành thói quen ăn uống của trẻ."
+                      },
+                      {
+                        "en": "healthy school meals",
+                        "vi": "bữa ăn học đường lành mạnh",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Providing healthy school meals with fresh vegetables helps pupils control their weight naturally.",
+                        "example_vi": "Cung cấp bữa ăn học đường lành mạnh nhiều rau tươi giúp học sinh kiểm soát cân nặng tự nhiên."
+                      },
+                      {
+                        "en": "combination of measures",
+                        "vi": "sự kết hợp nhiều biện pháp",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Fighting childhood obesity requires a smart combination of measures at school and at home.",
+                        "example_vi": "Phòng chống béo phì ở trẻ đòi hỏi sự kết hợp khéo léo nhiều biện pháp ở cả trường và nhà."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "agree",
+                    "name": "Lý do Đồng ý – Lợi ích của việc tăng giờ thể dục (Agree)",
+                    "icon": "⚽",
+                    "badge": "13 cụm",
+                    "items": [
+                      {
+                        "en": "physical education",
+                        "vi": "môn Giáo dục thể chất",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Regular physical education classes ensure every child gets weekly exercise at school.",
+                        "example_vi": "Các tiết Giáo dục thể chất đều đặn đảm bảo mọi trẻ em đều được vận động hằng tuần tại trường."
+                      },
+                      {
+                        "en": "burn calories",
+                        "vi": "đốt cháy calo",
+                        "type": "Verb + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Active games like football and jumping rope help young students quickly burn calories.",
+                        "example_vi": "Các trò vận động như đá bóng và nhảy dây giúp học sinh nhanh chóng đốt cháy calo."
+                      },
+                      {
+                        "en": "excess calories",
+                        "vi": "lượng calo dư thừa",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Daily sports practice prevents excess calories from turning into unwanted body fat.",
+                        "example_vi": "Tập thể thao hằng ngày ngăn lượng calo dư thừa chuyển hóa thành mỡ thừa cơ thể."
+                      },
+                      {
+                        "en": "energy balance",
+                        "vi": "sự cân bằng năng lượng",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Regular movement helps growing children keep a healthy energy balance every day.",
+                        "example_vi": "Vận động thường xuyên giúp trẻ đang lớn duy trì sự cân bằng năng lượng lành mạnh mỗi ngày."
+                      },
+                      {
+                        "en": "maintain a healthy weight",
+                        "vi": "duy trì cân nặng hợp lý",
+                        "type": "Verb Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Combining weekly sports with nutritious meals helps children maintain a healthy weight.",
+                        "example_vi": "Kết hợp thể thao hằng tuần với bữa ăn bổ dưỡng giúp trẻ duy trì cân nặng hợp lý."
+                      },
+                      {
+                        "en": "inactive lifestyle",
+                        "vi": "lối sống ít vận động",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Extra PE sessions pull children away from screens and break an inactive lifestyle.",
+                        "example_vi": "Thêm tiết thể dục kéo trẻ khỏi màn hình và phá vỡ lối sống ít vận động."
+                      },
+                      {
+                        "en": "active lifestyle",
+                        "vi": "lối sống năng động",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "Fun school sports motivate children to enjoy an active lifestyle well into adulthood.",
+                        "example_vi": "Thể thao học đường vui nhộn tạo động lực để trẻ tận hưởng lối sống năng động tới tận khi trưởng thành."
+                      },
+                      {
+                        "en": "muscle strength",
+                        "vi": "sức mạnh cơ bắp",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Climbing, swimming, and ball sports steadily improve children's endurance and muscle strength.",
+                        "example_vi": "Leo trèo, bơi lội và các môn bóng cải thiện đều đặn sức bền và sức mạnh cơ bắp của trẻ."
+                      },
+                      {
+                        "en": "physical development",
+                        "vi": "sự phát triển thể chất",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Structured exercise supports strong bones, healthy lungs, and overall physical development.",
+                        "example_vi": "Vận động bài bản hỗ trợ xương chắc khỏe, phổi khỏe và sự phát triển thể chất toàn diện."
+                      },
+                      {
+                        "en": "from an early age",
+                        "vi": "từ khi còn nhỏ",
+                        "type": "Prep Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Teaching children to enjoy sports from an early age protects their lifelong health.",
+                        "example_vi": "Dạy trẻ yêu thích thể thao từ khi còn nhỏ giúp bảo vệ sức khỏe suốt đời."
+                      },
+                      {
+                        "en": "daily routines",
+                        "vi": "lịch trình hằng ngày",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "When exercise is part of school daily routines, students view sport as a normal habit.",
+                        "example_vi": "Khi vận động nằm trong lịch trình hằng ngày ở trường, học sinh xem thể thao như thói quen tự nhiên."
+                      },
+                      {
+                        "en": "sports facilities",
+                        "vi": "cơ sở thể thao",
+                        "type": "Noun Phrase",
+                        "level": "B1, B2",
+                        "example_en": "Public schools give low-income pupils free access to courts, fields, and sports facilities.",
+                        "example_vi": "Trường công lập cho học sinh thu nhập thấp tiếp cận miễn phí sân bãi và cơ sở thể thao."
+                      },
+                      {
+                        "en": "economic backgrounds",
+                        "vi": "hoàn cảnh kinh tế",
+                        "type": "Adj + Noun",
+                        "level": "B1, B2",
+                        "example_en": "School PE ensures children from all economic backgrounds have equal chances to stay fit.",
+                        "example_vi": "Thể dục học đường đảm bảo trẻ từ mọi hoàn cảnh kinh tế đều có cơ hội rèn luyện ngang nhau."
+                      }
+                    ]
+                  }
+                ]
+              },
+              "sample_b1": "Nowadays, the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong> has become a common topic of discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>increasing physical-education time helps children exercise more and burn excess calories</em></strong>. When children take part in activities such as running, playing football, and jumping rope, they have to move their bodies continuously. These activities help children burn calories and prevent extra energy from becoming body fat. If they exercise regularly, children can control their weight better and reduce the risk of obesity.\n\n<strong>Another important reason is that</strong> <strong><em>increasing physical-education time helps children spend less time sitting and avoid an inactive lifestyle</em></strong>. Many children spend most of their day sitting in class, watching television, or using phones. Physical-education lessons give children opportunities to get up, move around, and take part in outdoor activities. As a result, children can spend less time sitting and maintain a more active lifestyle.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>increasing physical-education time gives all students opportunities to take part in sports, including children without exercise opportunities outside school</em></strong>. Not every family has enough money to enrol their children in sports classes or clubs. Physical-education lessons at school give children opportunities to run, play sports, and exercise without paying extra fees. As a result, children from different economic backgrounds can all take part in physical activities.\n\nIn conclusion, I strongly agree with the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong>. The reasons above clearly explain why I support this viewpoint. Therefore, it is essential that <strong>schools and parents</strong> take this matter into consideration.",
+              "translation_b1": "Ngày nay, quan điểm cho rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong> đã trở thành một chủ đề thảo luận phổ biến. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>tăng thời lượng Giáo dục thể chất giúp trẻ vận động nhiều hơn và đốt cháy lượng calo dư thừa</em></strong>. Khi tham gia các hoạt động như chạy bộ, đá bóng và nhảy dây, trẻ phải vận động cơ thể liên tục. Những hoạt động này giúp trẻ đốt cháy calo và ngăn năng lượng thừa trở thành mỡ cơ thể. Nếu tập thường xuyên, trẻ có thể kiểm soát cân nặng tốt hơn và giảm nguy cơ béo phì.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>tăng thời lượng Giáo dục thể chất giúp trẻ giảm thời gian ngồi và tránh lối sống ít vận động</em></strong>. Nhiều trẻ dành phần lớn thời gian trong ngày để ngồi học, xem tivi hoặc dùng điện thoại. Các tiết Giáo dục thể chất cho trẻ cơ hội đứng dậy, vận động và tham gia hoạt động ngoài trời. Nhờ đó, trẻ giảm thời gian ngồi và duy trì lối sống năng động hơn.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>tăng thời lượng Giáo dục thể chất giúp mọi học sinh có cơ hội chơi thể thao, kể cả trẻ không có điều kiện vận động ngoài trường</em></strong>. Không phải gia đình nào cũng có đủ tiền cho con đăng ký lớp hay câu lạc bộ thể thao. Các tiết thể dục tại trường giúp trẻ chạy, chơi thể thao và vận động mà không mất thêm phí. Nhờ đó, trẻ em từ mọi hoàn cảnh kinh tế đều có thể tham gia hoạt động thể chất.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong>. Những lý do trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, điều thiết yếu là <strong>nhà trường và phụ huynh</strong> cần xem xét kỹ vấn đề này.",
+              "sample_b2": "In recent years, the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong> has attracted considerable public attention and discussion. From my perspective, I completely agree with this opinion for several important reasons. <strong>This essay will present the main arguments supporting my viewpoint.</strong>\n\n<strong>The first reason why I agree with this opinion is that</strong> <strong><em>more physical-education hours increase calorie expenditure and help children maintain a healthy weight</em></strong>. Active sports such as running, swimming, and football help the body burn excess calories and preserve energy balance. Adding PE sessions also breaks long hours of sitting in classrooms and directly counters an inactive lifestyle. In addition, regular training strengthens muscles, improves heart and lung health, and supports healthy physical development.\n\n<strong>Another important reason is that</strong> <strong><em>integrating frequent PE into school timetables fosters lifelong exercise habits from an early age</em></strong>. Children build lasting habits much more easily when regular movement becomes part of their daily routines. Through PE lessons, students learn to see exercise as an essential part of life and discover favourite sports for their free time. Childhood exercise habits often continue into adulthood and reduce the long-term risk of obesity.\n\n<strong>A further reason supporting my viewpoint is that</strong> <strong><em>expanded school PE guarantees equal access to safe, supervised exercise regardless of family income</em></strong>. Many low-income parents cannot afford private sports facilities, swimming lessons, or paid extracurricular clubs outside school. By providing more organised physical education on campus, schools ensure every child receives regular, supervised exercise. This fair approach directly protects children from different economic backgrounds against weight gain.\n\nIn conclusion, I strongly agree with the idea that <strong>increasing physical-education time is the best way to reduce obesity among children</strong>. The arguments presented above clearly explain why I support this viewpoint. Therefore, I believe that this perspective should be carefully considered in modern society.",
+              "translation_b2": "Trong những năm gần đây, quan điểm cho rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong> đã thu hút nhiều sự quan tâm và thảo luận của công chúng. Theo quan điểm của tôi, tôi hoàn toàn đồng ý với ý kiến này vì một số lý do quan trọng. <strong>Bài luận này sẽ trình bày những lập luận chính ủng hộ quan điểm của tôi.</strong>\n\n<strong>Lý do đầu tiên khiến tôi đồng ý với quan điểm này là</strong> <strong><em>tăng giờ Giáo dục thể chất giúp tăng tiêu hao calo và hỗ trợ trẻ duy trì cân nặng hợp lý</em></strong>. Các môn năng động như chạy, bơi lội và bóng đá giúp cơ thể đốt calo thừa và giữ cân bằng năng lượng. Thêm tiết PE cũng ngắt quãng nhiều giờ ngồi trong lớp và trực tiếp đẩy lùi lối sống ít vận động. Ngoài ra, tập luyện đều đặn còn tăng sức mạnh cơ bắp, cải thiện sức khỏe tim phổi và hỗ trợ phát triển thể chất khỏe mạnh.\n\n<strong>Một lý do quan trọng khác là</strong> <strong><em>đưa nhiều tiết thể dục vào thời khóa biểu giúp hình thành thói quen tập luyện suốt đời từ khi còn nhỏ</em></strong>. Trẻ xây dựng thói quen bền vững dễ dàng hơn nhiều khi vận động trở thành một phần lịch trình hằng ngày. Qua tiết PE, học sinh xem tập thể dục là phần thiết yếu của cuộc sống và khám phá môn thể thao yêu thích cho thời gian rảnh. Thói quen vận động từ tuổi thơ thường tiếp nối đến tuổi trưởng thành và giảm nguy cơ béo phì lâu dài.\n\n<strong>Một lý do nữa ủng hộ quan điểm của tôi là</strong> <strong><em>mở rộng giờ thể dục tại trường đảm bảo cơ hội vận động an toàn, có hướng dẫn bình đẳng bất kể thu nhập gia đình</em></strong>. Nhiều phụ huynh thu nhập thấp không đủ khả năng chi trả cơ sở thể thao tư nhân, lớp bơi hay câu lạc bộ ngoại khóa ngoài trường. Khi tăng cường giáo dục thể chất bài bản trong trường, nhà trường đảm bảo mọi trẻ em đều được vận động có giám sát. Cách tiếp cận công bằng này trực tiếp bảo vệ trẻ từ nhiều hoàn cảnh kinh tế trước nguy cơ tăng cân.\n\nTóm lại, tôi hoàn toàn đồng ý với quan điểm rằng <strong>tăng thời lượng Giáo dục thể chất là cách tốt nhất để giảm béo phì ở trẻ em</strong>. Các lập luận trình bày ở trên đã giải thích rõ vì sao tôi ủng hộ quan điểm này. Vì vậy, tôi tin rằng góc nhìn này cần được xem xét cẩn trọng trong xã hội hiện đại.",
+              "reference_articles": [
+                {
+                  "title": "Ending Childhood Obesity: Diet, Activity, and Family Action",
+                  "source": "World Health Organization (WHO)",
+                  "summary": "Recommends combining school physical activity with healthy school meals, nutrition education, and family lifestyle changes.",
+                  "link": "https://www.who.int/health-topics/obesity"
+                },
+                {
+                  "title": "Physical Activity Guidelines for Children and Adolescents",
+                  "source": "Centers for Disease Control and Prevention (CDC)",
+                  "summary": "Details how daily physical activity improves weight control, heart health, muscle strength, and lifelong active habits.",
+                  "link": "https://www.cdc.gov/physical-activity-basics/guidelines/children.html"
+                },
+                {
+                  "title": "Healthy School Environments and Nutrition Education",
+                  "source": "UNICEF – Childhood Nutrition",
+                  "summary": "Explains why limiting sugary drinks and improving school and home diets must accompany physical education.",
+                  "link": "https://www.unicef.org/nutrition/childhood-overweight"
+                },
+                {
+                  "title": "Quality Physical Education for All Students",
+                  "source": "UNESCO – Quality Physical Education",
+                  "summary": "Highlights inclusive, age-appropriate PE programmes that adapt to diverse fitness levels and economic backgrounds.",
+                  "link": "https://www.unesco.org/en/sport-and-anti-doping/qpe"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "id": 15,
