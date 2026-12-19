@@ -340857,7 +340857,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Những người đang đi làm thường phải ưu tiên thời gian cho công việc để đảm bảo thu nhập và duy trì sự ổn định tài chính. Bên cạnh đó, việc chăm sóc con cái và hỗ trợ các thành viên trong gia đình có thể chiếm phần lớn thời gian rảnh của họ. Những trách nhiệm này khiến họ khó duy trì lịch học ổn định hoặc hoàn thành các chương trình đào tạo dài hạn. Vì vậy, cơ hội học tập trên thực tế có thể bị giới hạn bởi hoàn cảnh sống chứ không chỉ bởi động lực cá nhân.",
-                    "evidence_en": "Working adults often have to prioritise their jobs to maintain their income and financial stability. In addition, taking care of children and supporting family members can take up much of their free time. These responsibilities make it difficult for them to maintain a regular study schedule or complete long-term training programmes. Therefore, learning opportunities in practice may be limited by personal circumstances rather than individual motivation alone.",
+                    "evidence_en": "Working adults often have to give priority to their jobs to maintain their income and financial stability. In addition, taking care of children and supporting family members can take up much of their free time. These responsibilities make it difficult for them to maintain a regular study schedule or complete long-term training programmes. Therefore, learning opportunities in practice may be limited by personal circumstances rather than individual motivation alone.",
                     "evidence_collocations": [
                       [
                         {
@@ -340865,7 +340865,7 @@ const ESSAY_DATA = [
                           "vi": "người trưởng thành đang đi làm"
                         },
                         {
-                          "en": "prioritise",
+                          "en": "give priority to",
                           "vi": "ưu tiên"
                         },
                         {
@@ -340950,7 +340950,7 @@ const ESSAY_DATA = [
                         "vi": "người trưởng thành đang đi làm"
                       },
                       {
-                        "en": "prioritise",
+                        "en": "give priority to",
                         "vi": "ưu tiên"
                       },
                       {
@@ -341203,7 +341203,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Một số bệnh lý liên quan đến tuổi tác có thể ảnh hưởng đến thị lực, thính lực hoặc khả năng ghi nhớ của người học. Những hạn chế này có thể khiến họ gặp khó khăn khi tham gia các lớp học truyền thống hoặc sử dụng tài liệu học tập trực tuyến. Những người mắc bệnh mãn tính cũng có thể cần ưu tiên việc điều trị và nghỉ ngơi thay vì dành thời gian cho các chương trình học tập căng thẳng. Vì vậy, khả năng tiếp tục học tập của mỗi người còn phụ thuộc vào tình trạng sức khỏe và điều kiện cá nhân.",
-                    "evidence_en": "Certain age-related health conditions can affect learners' eyesight, hearing, or memory. These limitations may make it difficult for them to attend traditional classes or use online learning materials. People with chronic illnesses may also need to prioritise medical treatment and rest instead of spending time on demanding study programmes. Therefore, each person's ability to continue learning also depends on their health and personal circumstances.",
+                    "evidence_en": "Certain age-related health conditions can affect learners' eyesight, hearing, or memory. These limitations may make it difficult for them to attend traditional classes or use online learning materials. People with chronic illnesses may also need to give priority to medical treatment and rest instead of spending time on demanding study programmes. Therefore, each person's ability to continue learning also depends on their health and personal circumstances.",
                     "evidence_collocations": [
                       [
                         {
@@ -341247,7 +341247,7 @@ const ESSAY_DATA = [
                           "vi": "bệnh mãn tính"
                         },
                         {
-                          "en": "prioritise",
+                          "en": "give priority to",
                           "vi": "ưu tiên"
                         },
                         {
@@ -341328,7 +341328,7 @@ const ESSAY_DATA = [
                         "vi": "bệnh mãn tính"
                       },
                       {
-                        "en": "prioritise",
+                        "en": "give priority to",
                         "vi": "ưu tiên"
                       },
                       {
@@ -343223,7 +343223,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "So với việc sở hữu và vận hành phương tiện cá nhân, sử dụng xe buýt thường đòi hỏi khoản chi phí đi lại thấp hơn. Hành khách không phải thường xuyên chi trả cho nhiên liệu, bảo dưỡng, sửa chữa và phí đỗ xe. Những khoản tiết kiệm này có thể giúp các gia đình phân bổ ngân sách cho những nhu cầu thiết yếu khác như giáo dục và chăm sóc sức khỏe. Điều này đặc biệt có ý nghĩa đối với sinh viên và người lao động có thu nhập thấp, vì chi phí đi lại ảnh hưởng trực tiếp đến ngân sách hằng tháng của họ.",
-                "evidence_en": "Compared with owning and operating private vehicles, using buses usually involves lower transportation expenses. Passengers do not have to pay regularly for fuel, maintenance, repairs, and parking fees. These savings allow families to allocate their budgets to other essential needs, such as education and healthcare. This is particularly important for students and low-income workers because transportation costs directly affect their monthly budgets.",
+                "evidence_en": "Compared with owning and operating private vehicles, using buses usually involves lower transportation expenses. Passengers do not have to pay regularly for fuel, maintenance, repairs, and parking fees. These savings allow families to spend their budgets on other essential needs, such as education and healthcare. This is particularly important for students and low-income workers because transportation costs directly affect their monthly budgets.",
                 "evidence_collocations": [
                   [
                     {
@@ -343271,8 +343271,8 @@ const ESSAY_DATA = [
                       "vi": "khoản tiền tiết kiệm"
                     },
                     {
-                      "en": "allocate a budget",
-                      "vi": "phân bổ ngân sách"
+                      "en": "spend a budget on",
+                      "vi": "dành ngân sách cho"
                     },
                     {
                       "en": "essential needs",
@@ -343356,8 +343356,8 @@ const ESSAY_DATA = [
                     "vi": "khoản tiền tiết kiệm"
                   },
                   {
-                    "en": "allocate a budget",
-                    "vi": "phân bổ ngân sách"
+                    "en": "spend a budget on",
+                    "vi": "dành ngân sách cho"
                   },
                   {
                     "en": "essential needs",
@@ -343404,7 +343404,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Khi nhiều hành khách sử dụng chung một phương tiện, lượng nhiên liệu tiêu thụ và khí thải tính trên mỗi hành khách có thể giảm so với việc mỗi người sử dụng một phương tiện riêng. Việc giảm khí thải từ giao thông góp phần hạn chế ô nhiễm không khí tại các khu vực đô thị đông dân. Không khí sạch hơn có thể làm giảm mức độ tiếp xúc với các chất ô nhiễm và hạn chế những nguy cơ đối với hệ hô hấp. Vì vậy, ưu tiên giao thông công cộng như xe buýt có thể mang lại lợi ích lâu dài cho cả môi trường và sức khỏe cộng đồng.",
-                "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per passenger can be lower than when everyone uses a separate vehicle. Reducing transport emissions helps limit air pollution in densely populated urban areas. Cleaner air can reduce people's exposure to pollutants and lower the risks to their respiratory systems. Therefore, prioritising public transportation such as buses can bring long-term benefits to both the environment and public health.",
+                "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per passenger can be lower than when everyone uses a separate vehicle. Reducing transport emissions helps limit air pollution in densely populated urban areas. Cleaner air can reduce people's exposure to pollutants and lower the risks to their respiratory systems. Therefore, giving priority to public transportation such as buses can bring long-term benefits to both the environment and public health.",
                 "evidence_collocations": [
                   [
                     {
@@ -343462,7 +343462,7 @@ const ESSAY_DATA = [
                   ],
                   [
                     {
-                      "en": "prioritise",
+                      "en": "give priority to",
                       "vi": "ưu tiên"
                     },
                     {
@@ -343541,7 +343541,7 @@ const ESSAY_DATA = [
                     "vi": "hệ hô hấp"
                   },
                   {
-                    "en": "prioritise",
+                    "en": "give priority to",
                     "vi": "ưu tiên"
                   },
                   {
@@ -345194,7 +345194,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "So với việc sở hữu và vận hành phương tiện cá nhân, sử dụng xe buýt thường đòi hỏi khoản chi phí đi lại thấp hơn. Hành khách không phải thường xuyên chi trả cho nhiên liệu, bảo dưỡng, sửa chữa và phí đỗ xe. Những khoản tiết kiệm này có thể giúp các gia đình phân bổ ngân sách cho những nhu cầu thiết yếu khác như giáo dục và chăm sóc sức khỏe. Điều này đặc biệt có ý nghĩa đối với sinh viên và người lao động có thu nhập thấp, vì chi phí đi lại ảnh hưởng trực tiếp đến ngân sách hằng tháng của họ.",
-                    "evidence_en": "Compared with owning and operating private vehicles, using buses usually involves lower transportation expenses. Passengers do not have to pay regularly for fuel, maintenance, repairs, and parking fees. These savings allow families to allocate their budgets to other essential needs, such as education and healthcare. This is particularly important for students and low-income workers because transportation costs directly affect their monthly budgets.",
+                    "evidence_en": "Compared with owning and operating private vehicles, using buses usually involves lower transportation expenses. Passengers do not have to pay regularly for fuel, maintenance, repairs, and parking fees. These savings allow families to spend their budgets on other essential needs, such as education and healthcare. This is particularly important for students and low-income workers because transportation costs directly affect their monthly budgets.",
                     "evidence_collocations": [
                       [
                         {
@@ -345242,8 +345242,8 @@ const ESSAY_DATA = [
                           "vi": "khoản tiền tiết kiệm"
                         },
                         {
-                          "en": "allocate a budget",
-                          "vi": "phân bổ ngân sách"
+                          "en": "spend a budget on",
+                          "vi": "dành ngân sách cho"
                         },
                         {
                           "en": "essential needs",
@@ -345327,8 +345327,8 @@ const ESSAY_DATA = [
                         "vi": "khoản tiền tiết kiệm"
                       },
                       {
-                        "en": "allocate a budget",
-                        "vi": "phân bổ ngân sách"
+                        "en": "spend a budget on",
+                        "vi": "dành ngân sách cho"
                       },
                       {
                         "en": "essential needs",
@@ -345375,7 +345375,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Khi nhiều hành khách sử dụng chung một phương tiện, lượng nhiên liệu tiêu thụ và khí thải tính trên mỗi hành khách có thể giảm so với việc mỗi người sử dụng một phương tiện riêng. Việc giảm khí thải từ giao thông góp phần hạn chế ô nhiễm không khí tại các khu vực đô thị đông dân. Không khí sạch hơn có thể làm giảm mức độ tiếp xúc với các chất ô nhiễm và hạn chế những nguy cơ đối với hệ hô hấp. Vì vậy, ưu tiên giao thông công cộng như xe buýt có thể mang lại lợi ích lâu dài cho cả môi trường và sức khỏe cộng đồng.",
-                    "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per passenger can be lower than when everyone uses a separate vehicle. Reducing transport emissions helps limit air pollution in densely populated urban areas. Cleaner air can reduce people's exposure to pollutants and lower the risks to their respiratory systems. Therefore, prioritising public transportation such as buses can bring long-term benefits to both the environment and public health.",
+                    "evidence_en": "When many passengers share one vehicle, fuel consumption and emissions per passenger can be lower than when everyone uses a separate vehicle. Reducing transport emissions helps limit air pollution in densely populated urban areas. Cleaner air can reduce people's exposure to pollutants and lower the risks to their respiratory systems. Therefore, giving priority to public transportation such as buses can bring long-term benefits to both the environment and public health.",
                     "evidence_collocations": [
                       [
                         {
@@ -345433,7 +345433,7 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "prioritise",
+                          "en": "give priority to",
                           "vi": "ưu tiên"
                         },
                         {
@@ -345512,7 +345512,7 @@ const ESSAY_DATA = [
                         "vi": "hệ hô hấp"
                       },
                       {
-                        "en": "prioritise",
+                        "en": "give priority to",
                         "vi": "ưu tiên"
                       },
                       {
@@ -349119,11 +349119,11 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Ở những giai đoạn học tập quan trọng, trẻ cần ưu tiên việc học để củng cố kiến thức và đạt kết quả tốt trong các kỳ thi. Các hoạt động như chơi thể thao, học nhạc hoặc tham gia câu lạc bộ giúp trẻ khám phá năng lực và phát triển sở thích cá nhân. Việc phải đảm nhận quá nhiều trách nhiệm gia đình có thể tạo thêm áp lực và ảnh hưởng đến sức khỏe tinh thần của trẻ. Cha mẹ có thể phân chia công việc gia đình hợp lý để trẻ có đủ thời gian cân bằng giữa học tập, giải trí và nghỉ ngơi.",
-                "evidence_en": "During important stages of education, children need to prioritize their studies to strengthen their knowledge and achieve good examination results. Activities such as playing sports, learning music, or joining clubs help children discover their abilities and develop personal interests. Having to take on too many family responsibilities can create additional pressure and affect children's mental well-being. Parents can divide household responsibilities appropriately so that children have enough time to balance their studies, entertainment, and rest.",
+                "evidence_en": "During important stages of education, children need to focus first on their studies to strengthen their knowledge and achieve good examination results. Activities such as playing sports, learning music, or joining clubs help children discover their abilities and develop personal interests. Having to take on too many family responsibilities can create additional pressure and affect children's mental well-being. Parents can divide household responsibilities appropriately so that children have enough time to balance their studies, entertainment, and rest.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "prioritize their studies",
+                      "en": "focus first on their studies",
                       "vi": "ưu tiên việc học"
                     },
                     {
@@ -349196,7 +349196,7 @@ const ESSAY_DATA = [
                     "vi": "sở thích cá nhân"
                   },
                   {
-                    "en": "prioritize their studies",
+                    "en": "focus first on their studies",
                     "vi": "ưu tiên việc học"
                   },
                   {
@@ -351348,11 +351348,11 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Ở những giai đoạn học tập quan trọng, trẻ cần ưu tiên việc học để củng cố kiến thức và đạt kết quả tốt trong các kỳ thi. Các hoạt động như chơi thể thao, học nhạc hoặc tham gia câu lạc bộ giúp trẻ khám phá năng lực và phát triển sở thích cá nhân. Việc phải đảm nhận quá nhiều trách nhiệm gia đình có thể tạo thêm áp lực và ảnh hưởng đến sức khỏe tinh thần của trẻ. Cha mẹ có thể phân chia công việc gia đình hợp lý để trẻ có đủ thời gian cân bằng giữa học tập, giải trí và nghỉ ngơi.",
-                    "evidence_en": "During important stages of education, children need to prioritize their studies to strengthen their knowledge and achieve good examination results. Activities such as playing sports, learning music, or joining clubs help children discover their abilities and develop personal interests. Having to take on too many family responsibilities can create additional pressure and affect children's mental well-being. Parents can divide household responsibilities appropriately so that children have enough time to balance their studies, entertainment, and rest.",
+                    "evidence_en": "During important stages of education, children need to focus first on their studies to strengthen their knowledge and achieve good examination results. Activities such as playing sports, learning music, or joining clubs help children discover their abilities and develop personal interests. Having to take on too many family responsibilities can create additional pressure and affect children's mental well-being. Parents can divide household responsibilities appropriately so that children have enough time to balance their studies, entertainment, and rest.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "prioritize their studies",
+                          "en": "focus first on their studies",
                           "vi": "ưu tiên việc học"
                         },
                         {
@@ -351425,7 +351425,7 @@ const ESSAY_DATA = [
                         "vi": "sở thích cá nhân"
                       },
                       {
-                        "en": "prioritize their studies",
+                        "en": "focus first on their studies",
                         "vi": "ưu tiên việc học"
                       },
                       {
@@ -361692,12 +361692,12 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Người chơi có thể ưu tiên các hoạt động trực tuyến hơn những cuộc trò chuyện trực tiếp với người thân và bạn bè. Việc thiếu tương tác xã hội thường xuyên có thể khiến một số người cảm thấy cô đơn và bị cô lập khỏi cộng đồng. Những người ít tham gia các hoạt động ngoài đời thực có thể bỏ lỡ cơ hội xây dựng tình bạn và học cách giao tiếp hiệu quả. Theo thời gian, sự xa cách này có thể tạo ra hiểu lầm trong gia đình và khiến các mối quan hệ thân thiết dần trở nên lỏng lẻo.",
-                "evidence_en": "Players may prioritise online activities over face-to-face conversations with family members and friends. A lack of regular social interaction can make some people feel lonely and isolated from their communities. People who rarely join real-life activities may miss opportunities to build friendships and learn how to communicate effectively. Over time, this growing distance can cause misunderstandings within families and make close relationships gradually weaker.",
+                "evidence_en": "Players may put online activities ahead of face-to-face conversations with family members and friends. A lack of regular social interaction can make some people feel lonely and isolated from their communities. People who rarely join real-life activities may miss opportunities to build friendships and learn how to communicate effectively. Over time, this growing distance can cause misunderstandings within families and make close relationships gradually weaker.",
                 "evidence_collocations": [
                   [
                     {
-                      "en": "prioritise",
-                      "vi": "ưu tiên"
+                      "en": "put ... ahead of",
+                      "vi": "ưu tiên ... hơn"
                     },
                     {
                       "en": "online activities",
@@ -361785,8 +361785,8 @@ const ESSAY_DATA = [
                     "vi": "ảnh hưởng xấu đến mối quan hệ cá nhân"
                   },
                   {
-                    "en": "prioritise",
-                    "vi": "ưu tiên"
+                    "en": "put ... ahead of",
+                    "vi": "ưu tiên ... hơn"
                   },
                   {
                     "en": "online activities",
@@ -363829,12 +363829,12 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Người chơi có thể ưu tiên các hoạt động trực tuyến hơn những cuộc trò chuyện trực tiếp với người thân và bạn bè. Việc thiếu tương tác xã hội thường xuyên có thể khiến một số người cảm thấy cô đơn và bị cô lập khỏi cộng đồng. Những người ít tham gia các hoạt động ngoài đời thực có thể bỏ lỡ cơ hội xây dựng tình bạn và học cách giao tiếp hiệu quả. Theo thời gian, sự xa cách này có thể tạo ra hiểu lầm trong gia đình và khiến các mối quan hệ thân thiết dần trở nên lỏng lẻo.",
-                    "evidence_en": "Players may prioritise online activities over face-to-face conversations with family members and friends. A lack of regular social interaction can make some people feel lonely and isolated from their communities. People who rarely join real-life activities may miss opportunities to build friendships and learn how to communicate effectively. Over time, this growing distance can cause misunderstandings within families and make close relationships gradually weaker.",
+                    "evidence_en": "Players may put online activities ahead of face-to-face conversations with family members and friends. A lack of regular social interaction can make some people feel lonely and isolated from their communities. People who rarely join real-life activities may miss opportunities to build friendships and learn how to communicate effectively. Over time, this growing distance can cause misunderstandings within families and make close relationships gradually weaker.",
                     "evidence_collocations": [
                       [
                         {
-                          "en": "prioritise",
-                          "vi": "ưu tiên"
+                          "en": "put ... ahead of",
+                          "vi": "ưu tiên ... hơn"
                         },
                         {
                           "en": "online activities",
@@ -363922,8 +363922,8 @@ const ESSAY_DATA = [
                         "vi": "ảnh hưởng xấu đến mối quan hệ cá nhân"
                       },
                       {
-                        "en": "prioritise",
-                        "vi": "ưu tiên"
+                        "en": "put ... ahead of",
+                        "vi": "ưu tiên ... hơn"
                       },
                       {
                         "en": "online activities",
@@ -367961,11 +367961,11 @@ const ESSAY_DATA = [
                   {
                     "title": "LÝ DO ĐỒNG Ý 02: HUY ĐỘNG NGÂN SÁCH LỚN TRIỂN KHAI DỰ ÁN MÔI TRƯỜNG QUY MÔ RỘNG",
                     "point_vi": "Chính phủ có khả năng huy động nguồn ngân sách lớn để triển khai các dự án môi trường trên quy mô rộng.",
-                    "point_en": "Governments can allocate substantial public funds to carry out large-scale environmental projects.",
+                    "point_en": "Governments can devote substantial public funds to carrying out large-scale environmental projects.",
                     "point_collocations": [
                       {
-                        "en": "allocate public funds",
-                        "vi": "phân bổ ngân sách công"
+                        "en": "devote public funds to",
+                        "vi": "dành ngân sách công cho"
                       },
                       {
                         "en": "carry out projects",
@@ -368054,8 +368054,8 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "allocate public funds",
-                        "vi": "phân bổ ngân sách công"
+                        "en": "devote public funds to",
+                        "vi": "dành ngân sách công cho"
                       },
                       {
                         "en": "carry out projects",
@@ -368150,7 +368150,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Các cơ quan môi trường có thể kiểm tra lượng khí thải tại nhà máy và yêu cầu doanh nghiệp lắp đặt hệ thống xử lý khí thải đạt tiêu chuẩn. Việc kiểm soát các ngành công nghiệp lớn cần sự phối hợp giữa nhiều cơ quan và những quy định thống nhất trên toàn quốc. Nếu thiếu sự giám sát của chính phủ, một số doanh nghiệp có thể ưu tiên lợi nhuận hơn việc bảo vệ môi trường. Do đó, vai trò kiểm soát trực tiếp của nhà nước là yếu tố quyết định để hạn chế ô nhiễm từ các nhà máy lớn.",
-                    "evidence_en": "Environmental agencies can inspect factory emissions and require businesses to install standard emission treatment systems. Controlling major industries requires cooperation among different authorities and consistent regulations nationwide. Without government supervision, some businesses may prioritise profits over environmental protection. Therefore, direct state control plays a decisive role in limiting pollution from major industrial plants.",
+                    "evidence_en": "Environmental agencies can inspect factory emissions and require businesses to install standard emission treatment systems. Controlling major industries requires cooperation among different authorities and consistent regulations nationwide. Without government supervision, some businesses may put profits ahead of environmental protection. Therefore, direct state control plays a decisive role in limiting pollution from major industrial plants.",
                     "evidence_collocations": [
                       [
                         {
@@ -368198,8 +368198,8 @@ const ESSAY_DATA = [
                           "vi": "sự giám sát của chính phủ"
                         },
                         {
-                          "en": "prioritise profits",
-                          "vi": "ưu tiên lợi nhuận"
+                          "en": "put profits ahead of",
+                          "vi": "ưu tiên lợi nhuận hơn"
                         },
                         {
                           "en": "environmental protection",
@@ -368283,8 +368283,8 @@ const ESSAY_DATA = [
                         "vi": "sự giám sát của chính phủ"
                       },
                       {
-                        "en": "prioritise profits",
-                        "vi": "ưu tiên lợi nhuận"
+                        "en": "put profits ahead of",
+                        "vi": "ưu tiên lợi nhuận hơn"
                       },
                       {
                         "en": "environmental protection",
@@ -372883,11 +372883,11 @@ const ESSAY_DATA = [
               {
                 "title": "LÝ DO ĐỒNG Ý 02: HUY ĐỘNG NGÂN SÁCH LỚN TRIỂN KHAI DỰ ÁN MÔI TRƯỜNG QUY MÔ RỘNG",
                 "point_vi": "Chính phủ có khả năng huy động nguồn ngân sách lớn để triển khai các dự án môi trường trên quy mô rộng.",
-                "point_en": "Governments can allocate substantial public funds to carry out large-scale environmental projects.",
+                "point_en": "Governments can devote substantial public funds to carrying out large-scale environmental projects.",
                 "point_collocations": [
                   {
-                    "en": "allocate public funds",
-                    "vi": "phân bổ ngân sách công"
+                    "en": "devote public funds to",
+                    "vi": "dành ngân sách công cho"
                   },
                   {
                     "en": "carry out projects",
@@ -372976,8 +372976,8 @@ const ESSAY_DATA = [
                 ],
                 "collocations": [
                   {
-                    "en": "allocate public funds",
-                    "vi": "phân bổ ngân sách công"
+                    "en": "devote public funds to",
+                    "vi": "dành ngân sách công cho"
                   },
                   {
                     "en": "carry out projects",
@@ -373072,7 +373072,7 @@ const ESSAY_DATA = [
                   }
                 ],
                 "evidence_vi": "Các cơ quan môi trường có thể kiểm tra lượng khí thải tại nhà máy và yêu cầu doanh nghiệp lắp đặt hệ thống xử lý khí thải đạt tiêu chuẩn. Việc kiểm soát các ngành công nghiệp lớn cần sự phối hợp giữa nhiều cơ quan và những quy định thống nhất trên toàn quốc. Nếu thiếu sự giám sát của chính phủ, một số doanh nghiệp có thể ưu tiên lợi nhuận hơn việc bảo vệ môi trường. Do đó, vai trò kiểm soát trực tiếp của nhà nước là yếu tố quyết định để hạn chế ô nhiễm từ các nhà máy lớn.",
-                "evidence_en": "Environmental agencies can inspect factory emissions and require businesses to install standard emission treatment systems. Controlling major industries requires cooperation among different authorities and consistent regulations nationwide. Without government supervision, some businesses may prioritise profits over environmental protection. Therefore, direct state control plays a decisive role in limiting pollution from major industrial plants.",
+                "evidence_en": "Environmental agencies can inspect factory emissions and require businesses to install standard emission treatment systems. Controlling major industries requires cooperation among different authorities and consistent regulations nationwide. Without government supervision, some businesses may put profits ahead of environmental protection. Therefore, direct state control plays a decisive role in limiting pollution from major industrial plants.",
                 "evidence_collocations": [
                   [
                     {
@@ -373120,8 +373120,8 @@ const ESSAY_DATA = [
                       "vi": "sự giám sát của chính phủ"
                     },
                     {
-                      "en": "prioritise profits",
-                      "vi": "ưu tiên lợi nhuận"
+                      "en": "put profits ahead of",
+                      "vi": "ưu tiên lợi nhuận hơn"
                     },
                     {
                       "en": "environmental protection",
@@ -373205,8 +373205,8 @@ const ESSAY_DATA = [
                     "vi": "sự giám sát của chính phủ"
                   },
                   {
-                    "en": "prioritise profits",
-                    "vi": "ưu tiên lợi nhuận"
+                    "en": "put profits ahead of",
+                    "vi": "ưu tiên lợi nhuận hơn"
                   },
                   {
                     "en": "environmental protection",
@@ -392340,7 +392340,7 @@ const ESSAY_DATA = [
                       }
                     ],
                     "evidence_vi": "Các bệnh liên quan đến chế độ ăn uống có thể đòi hỏi sự chăm sóc y tế dài hạn, thuốc men và các đợt kiểm tra sức khỏe định kỳ. Những chi phí này có thể đặt ra gánh nặng tài chính cho cá nhân và gia đình của họ. Chính phủ cũng có thể phải phân bổ thêm ngân sách công cho các bệnh viện và chương trình chăm sóc sức khỏe. Giảm tiêu thụ thực phẩm không lành mạnh có thể giúp giảm áp lực tài chính lên hệ thống y tế.",
-                    "evidence_en": "Diet-related diseases can require long-term medical care, medication, and regular health examinations. These expenses can place a financial burden on individuals and their families. Governments may also need to allocate more public funds to hospitals and healthcare programmes. Reducing the consumption of unhealthy food could help lower the financial pressure on healthcare systems.",
+                    "evidence_en": "Diet-related diseases can require long-term medical care, medication, and regular health examinations. These expenses can place a financial burden on individuals and their families. Governments may also need to devote more public funds to hospitals and healthcare programmes. Reducing the consumption of unhealthy food could help lower the financial pressure on healthcare systems.",
                     "evidence_collocations": [
                       [
                         {
@@ -392372,8 +392372,8 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "allocate public funds",
-                          "vi": "phân bổ ngân sách công"
+                          "en": "devote public funds to",
+                          "vi": "dành ngân sách công cho"
                         },
                         {
                           "en": "hospitals",
@@ -392437,8 +392437,8 @@ const ESSAY_DATA = [
                         "vi": "cá nhân và gia đình"
                       },
                       {
-                        "en": "allocate public funds",
-                        "vi": "phân bổ ngân sách công"
+                        "en": "devote public funds to",
+                        "vi": "dành ngân sách công cho"
                       },
                       {
                         "en": "hospitals",
@@ -403960,6 +403960,10 @@ const ESSAY_DATA = [
                     {
                       "en": "communities",
                       "vi": "cộng đồng"
+                    },
+                    {
+                      "en": "learn about",
+                      "vi": "tìm hiểu về"
                     }
                   ],
                   [
@@ -404017,6 +404021,10 @@ const ESSAY_DATA = [
                   {
                     "en": "communities",
                     "vi": "cộng đồng"
+                  },
+                  {
+                    "en": "learn about",
+                    "vi": "tìm hiểu về"
                   },
                   {
                     "en": "respect",
@@ -404883,6 +404891,10 @@ const ESSAY_DATA = [
                     {
                       "en": "digital media",
                       "vi": "truyền thông kỹ thuật số"
+                    },
+                    {
+                      "en": "design",
+                      "vi": "thiết kế"
                     }
                   ],
                   [
@@ -404970,6 +404982,10 @@ const ESSAY_DATA = [
                   {
                     "en": "digital media",
                     "vi": "truyền thông kỹ thuật số"
+                  },
+                  {
+                    "en": "design",
+                    "vi": "thiết kế"
                   },
                   {
                     "en": "non-artistic occupations",
@@ -405965,6 +405981,10 @@ const ESSAY_DATA = [
                         {
                           "en": "communities",
                           "vi": "cộng đồng"
+                        },
+                        {
+                          "en": "learn about",
+                          "vi": "tìm hiểu về"
                         }
                       ],
                       [
@@ -406022,6 +406042,10 @@ const ESSAY_DATA = [
                       {
                         "en": "communities",
                         "vi": "cộng đồng"
+                      },
+                      {
+                        "en": "learn about",
+                        "vi": "tìm hiểu về"
                       },
                       {
                         "en": "respect",
@@ -406888,6 +406912,10 @@ const ESSAY_DATA = [
                         {
                           "en": "digital media",
                           "vi": "truyền thông kỹ thuật số"
+                        },
+                        {
+                          "en": "design",
+                          "vi": "thiết kế"
                         }
                       ],
                       [
@@ -406975,6 +407003,10 @@ const ESSAY_DATA = [
                       {
                         "en": "digital media",
                         "vi": "truyền thông kỹ thuật số"
+                      },
+                      {
+                        "en": "design",
+                        "vi": "thiết kế"
                       },
                       {
                         "en": "non-artistic occupations",
@@ -407883,10 +407915,6 @@ const ESSAY_DATA = [
                         {
                           "en": "parents",
                           "vi": "phụ huynh"
-                        },
-                        {
-                          "en": "require",
-                          "vi": "đòi hỏi, yêu cầu"
                         }
                       ],
                       [
@@ -407948,10 +407976,6 @@ const ESSAY_DATA = [
                       {
                         "en": "parents",
                         "vi": "phụ huynh"
-                      },
-                      {
-                        "en": "require",
-                        "vi": "đòi hỏi, yêu cầu"
                       },
                       {
                         "en": "budget",
@@ -409664,8 +409688,8 @@ const ESSAY_DATA = [
                       "vi": "thực phẩm có nhiều đường"
                     },
                     {
-                      "en": "eat too much",
-                      "vi": "ăn quá nhiều"
+                      "en": "eat",
+                      "vi": "ăn"
                     }
                   ],
                   [
@@ -409719,8 +409743,8 @@ const ESSAY_DATA = [
                     "vi": "thực phẩm có nhiều đường"
                   },
                   {
-                    "en": "eat too much",
-                    "vi": "ăn quá nhiều"
+                    "en": "eat",
+                    "vi": "ăn"
                   },
                   {
                     "en": "provide",
@@ -410584,6 +410608,10 @@ const ESSAY_DATA = [
                     {
                       "en": "not necessarily",
                       "vi": "không nhất thiết"
+                    },
+                    {
+                      "en": "improve",
+                      "vi": "cải thiện"
                     }
                   ],
                   [
@@ -410661,6 +410689,10 @@ const ESSAY_DATA = [
                   {
                     "en": "not necessarily",
                     "vi": "không nhất thiết"
+                  },
+                  {
+                    "en": "improve",
+                    "vi": "cải thiện"
                   },
                   {
                     "en": "focus on",
@@ -411533,8 +411565,8 @@ const ESSAY_DATA = [
                           "vi": "thực phẩm có nhiều đường"
                         },
                         {
-                          "en": "eat too much",
-                          "vi": "ăn quá nhiều"
+                          "en": "eat",
+                          "vi": "ăn"
                         }
                       ],
                       [
@@ -411588,8 +411620,8 @@ const ESSAY_DATA = [
                         "vi": "thực phẩm có nhiều đường"
                       },
                       {
-                        "en": "eat too much",
-                        "vi": "ăn quá nhiều"
+                        "en": "eat",
+                        "vi": "ăn"
                       },
                       {
                         "en": "provide",
@@ -412453,6 +412485,10 @@ const ESSAY_DATA = [
                         {
                           "en": "not necessarily",
                           "vi": "không nhất thiết"
+                        },
+                        {
+                          "en": "improve",
+                          "vi": "cải thiện"
                         }
                       ],
                       [
@@ -412530,6 +412566,10 @@ const ESSAY_DATA = [
                       {
                         "en": "not necessarily",
                         "vi": "không nhất thiết"
+                      },
+                      {
+                        "en": "improve",
+                        "vi": "cải thiện"
                       },
                       {
                         "en": "focus on",
@@ -414302,6 +414342,10 @@ const ESSAY_DATA = [
                         {
                           "en": "voluntarily",
                           "vi": "một cách tự nguyện"
+                        },
+                        {
+                          "en": "become",
+                          "vi": "trở nên, trở thành"
                         }
                       ],
                       [
@@ -414373,6 +414417,10 @@ const ESSAY_DATA = [
                         "vi": "một cách tự nguyện"
                       },
                       {
+                        "en": "become",
+                        "vi": "trở nên, trở thành"
+                      },
+                      {
                         "en": "particularly valuable",
                         "vi": "đặc biệt có giá trị"
                       },
@@ -414423,6 +414471,10 @@ const ESSAY_DATA = [
                         {
                           "en": "physical fitness",
                           "vi": "thể lực"
+                        },
+                        {
+                          "en": "improve",
+                          "vi": "cải thiện"
                         }
                       ],
                       [
@@ -414496,6 +414548,10 @@ const ESSAY_DATA = [
                       {
                         "en": "physical fitness",
                         "vi": "thể lực"
+                      },
+                      {
+                        "en": "improve",
+                        "vi": "cải thiện"
                       },
                       {
                         "en": "develop muscles",
@@ -415794,6 +415850,10 @@ const ESSAY_DATA = [
                     {
                       "en": "abroad",
                       "vi": "ở nước ngoài"
+                    },
+                    {
+                      "en": "learn about",
+                      "vi": "tìm hiểu về"
                     }
                   ],
                   [
@@ -415847,6 +415907,10 @@ const ESSAY_DATA = [
                   {
                     "en": "abroad",
                     "vi": "ở nước ngoài"
+                  },
+                  {
+                    "en": "learn about",
+                    "vi": "tìm hiểu về"
                   },
                   {
                     "en": "gain knowledge",
@@ -416272,6 +416336,10 @@ const ESSAY_DATA = [
                     {
                       "en": "face language difficulties",
                       "vi": "gặp khó khăn về ngôn ngữ"
+                    },
+                    {
+                      "en": "follow",
+                      "vi": "tuân theo, theo dõi"
                     }
                   ],
                   [
@@ -416351,6 +416419,10 @@ const ESSAY_DATA = [
                   {
                     "en": "face language difficulties",
                     "vi": "gặp khó khăn về ngôn ngữ"
+                  },
+                  {
+                    "en": "follow",
+                    "vi": "tuân theo, theo dõi"
                   },
                   {
                     "en": "international lecturers",
@@ -417699,6 +417771,10 @@ const ESSAY_DATA = [
                         {
                           "en": "abroad",
                           "vi": "ở nước ngoài"
+                        },
+                        {
+                          "en": "learn about",
+                          "vi": "tìm hiểu về"
                         }
                       ],
                       [
@@ -417752,6 +417828,10 @@ const ESSAY_DATA = [
                       {
                         "en": "abroad",
                         "vi": "ở nước ngoài"
+                      },
+                      {
+                        "en": "learn about",
+                        "vi": "tìm hiểu về"
                       },
                       {
                         "en": "gain knowledge",
@@ -418177,6 +418257,10 @@ const ESSAY_DATA = [
                         {
                           "en": "face language difficulties",
                           "vi": "gặp khó khăn về ngôn ngữ"
+                        },
+                        {
+                          "en": "follow",
+                          "vi": "tuân theo, theo dõi"
                         }
                       ],
                       [
@@ -418256,6 +418340,10 @@ const ESSAY_DATA = [
                       {
                         "en": "face language difficulties",
                         "vi": "gặp khó khăn về ngôn ngữ"
+                      },
+                      {
+                        "en": "follow",
+                        "vi": "tuân theo, theo dõi"
                       },
                       {
                         "en": "international lecturers",
@@ -420384,10 +420472,6 @@ const ESSAY_DATA = [
                         {
                           "en": "misleading content",
                           "vi": "nội dung sai lệch"
-                        },
-                        {
-                          "en": "need",
-                          "vi": "cần"
                         }
                       ],
                       [
@@ -420471,10 +420555,6 @@ const ESSAY_DATA = [
                       {
                         "en": "misleading content",
                         "vi": "nội dung sai lệch"
-                      },
-                      {
-                        "en": "need",
-                        "vi": "cần"
                       },
                       {
                         "en": "background knowledge",
@@ -421443,6 +421523,10 @@ const ESSAY_DATA = [
                     {
                       "en": "available",
                       "vi": "có sẵn"
+                    },
+                    {
+                      "en": "use",
+                      "vi": "sử dụng"
                     }
                   ],
                   [
@@ -421498,6 +421582,10 @@ const ESSAY_DATA = [
                   {
                     "en": "available",
                     "vi": "có sẵn"
+                  },
+                  {
+                    "en": "use",
+                    "vi": "sử dụng"
                   },
                   {
                     "en": "design materials",
@@ -421954,6 +422042,10 @@ const ESSAY_DATA = [
                     {
                       "en": "programme",
                       "vi": "chương trình"
+                    },
+                    {
+                      "en": "read",
+                      "vi": "đọc"
                     }
                   ],
                   [
@@ -421972,6 +422064,10 @@ const ESSAY_DATA = [
                     {
                       "en": "communication situations",
                       "vi": "tình huống giao tiếp"
+                    },
+                    {
+                      "en": "help",
+                      "vi": "giúp, giúp đỡ"
                     }
                   ],
                   [
@@ -422041,6 +422137,10 @@ const ESSAY_DATA = [
                     "vi": "chương trình"
                   },
                   {
+                    "en": "read",
+                    "vi": "đọc"
+                  },
+                  {
                     "en": "combination",
                     "vi": "sự kết hợp"
                   },
@@ -422055,6 +422155,10 @@ const ESSAY_DATA = [
                   {
                     "en": "communication situations",
                     "vi": "tình huống giao tiếp"
+                  },
+                  {
+                    "en": "help",
+                    "vi": "giúp, giúp đỡ"
                   },
                   {
                     "en": "be organised around",
@@ -422123,6 +422227,10 @@ const ESSAY_DATA = [
                     {
                       "en": "preparation workload",
                       "vi": "khối lượng công việc chuẩn bị"
+                    },
+                    {
+                      "en": "provide",
+                      "vi": "cung cấp"
                     }
                   ],
                   [
@@ -422196,6 +422304,10 @@ const ESSAY_DATA = [
                   {
                     "en": "preparation workload",
                     "vi": "khối lượng công việc chuẩn bị"
+                  },
+                  {
+                    "en": "provide",
+                    "vi": "cung cấp"
                   },
                   {
                     "en": "particularly useful",
@@ -422455,6 +422567,10 @@ const ESSAY_DATA = [
                     {
                       "en": "master the content",
                       "vi": "nắm vững nội dung"
+                    },
+                    {
+                      "en": "support",
+                      "vi": "hỗ trợ, ủng hộ"
                     }
                   ]
                 ],
@@ -422518,6 +422634,10 @@ const ESSAY_DATA = [
                   {
                     "en": "master the content",
                     "vi": "nắm vững nội dung"
+                  },
+                  {
+                    "en": "support",
+                    "vi": "hỗ trợ, ủng hộ"
                   }
                 ]
               }
@@ -423659,6 +423779,10 @@ const ESSAY_DATA = [
                         {
                           "en": "available",
                           "vi": "có sẵn"
+                        },
+                        {
+                          "en": "use",
+                          "vi": "sử dụng"
                         }
                       ],
                       [
@@ -423714,6 +423838,10 @@ const ESSAY_DATA = [
                       {
                         "en": "available",
                         "vi": "có sẵn"
+                      },
+                      {
+                        "en": "use",
+                        "vi": "sử dụng"
                       },
                       {
                         "en": "design materials",
@@ -424170,6 +424298,10 @@ const ESSAY_DATA = [
                         {
                           "en": "programme",
                           "vi": "chương trình"
+                        },
+                        {
+                          "en": "read",
+                          "vi": "đọc"
                         }
                       ],
                       [
@@ -424188,6 +424320,10 @@ const ESSAY_DATA = [
                         {
                           "en": "communication situations",
                           "vi": "tình huống giao tiếp"
+                        },
+                        {
+                          "en": "help",
+                          "vi": "giúp, giúp đỡ"
                         }
                       ],
                       [
@@ -424257,6 +424393,10 @@ const ESSAY_DATA = [
                         "vi": "chương trình"
                       },
                       {
+                        "en": "read",
+                        "vi": "đọc"
+                      },
+                      {
                         "en": "combination",
                         "vi": "sự kết hợp"
                       },
@@ -424271,6 +424411,10 @@ const ESSAY_DATA = [
                       {
                         "en": "communication situations",
                         "vi": "tình huống giao tiếp"
+                      },
+                      {
+                        "en": "help",
+                        "vi": "giúp, giúp đỡ"
                       },
                       {
                         "en": "be organised around",
@@ -424339,6 +424483,10 @@ const ESSAY_DATA = [
                         {
                           "en": "preparation workload",
                           "vi": "khối lượng công việc chuẩn bị"
+                        },
+                        {
+                          "en": "provide",
+                          "vi": "cung cấp"
                         }
                       ],
                       [
@@ -424412,6 +424560,10 @@ const ESSAY_DATA = [
                       {
                         "en": "preparation workload",
                         "vi": "khối lượng công việc chuẩn bị"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "cung cấp"
                       },
                       {
                         "en": "particularly useful",
@@ -424671,6 +424823,10 @@ const ESSAY_DATA = [
                         {
                           "en": "master the content",
                           "vi": "nắm vững nội dung"
+                        },
+                        {
+                          "en": "support",
+                          "vi": "hỗ trợ, ủng hộ"
                         }
                       ]
                     ],
@@ -424734,6 +424890,10 @@ const ESSAY_DATA = [
                       {
                         "en": "master the content",
                         "vi": "nắm vững nội dung"
+                      },
+                      {
+                        "en": "support",
+                        "vi": "hỗ trợ, ủng hộ"
                       }
                     ]
                   }
@@ -426006,10 +426166,6 @@ const ESSAY_DATA = [
                         {
                           "en": "pronunciation",
                           "vi": "phát âm"
-                        },
-                        {
-                          "en": "use",
-                          "vi": "sử dụng"
                         }
                       ],
                       [
@@ -426069,10 +426225,6 @@ const ESSAY_DATA = [
                       {
                         "en": "pronunciation",
                         "vi": "phát âm"
-                      },
-                      {
-                        "en": "use",
-                        "vi": "sử dụng"
                       },
                       {
                         "en": "online materials",
@@ -426311,6 +426463,10 @@ const ESSAY_DATA = [
                         {
                           "en": "effectiveness",
                           "vi": "hiệu quả"
+                        },
+                        {
+                          "en": "have an influence on",
+                          "vi": "có ảnh hưởng đến"
                         }
                       ]
                     ],
@@ -426386,6 +426542,10 @@ const ESSAY_DATA = [
                       {
                         "en": "effectiveness",
                         "vi": "hiệu quả"
+                      },
+                      {
+                        "en": "have an influence on",
+                        "vi": "có ảnh hưởng đến"
                       }
                     ]
                   },
@@ -426422,10 +426582,6 @@ const ESSAY_DATA = [
                         {
                           "en": "use something in practice",
                           "vi": "vận dụng điều gì vào thực tế"
-                        },
-                        {
-                          "en": "require",
-                          "vi": "đòi hỏi, yêu cầu"
                         }
                       ],
                       [
@@ -426478,8 +426634,8 @@ const ESSAY_DATA = [
                           "vi": "bên cạnh"
                         },
                         {
-                          "en": "use",
-                          "vi": "sử dụng"
+                          "en": "consider",
+                          "vi": "cân nhắc, xem xét"
                         }
                       ]
                     ],
@@ -426507,10 +426663,6 @@ const ESSAY_DATA = [
                       {
                         "en": "use something in practice",
                         "vi": "vận dụng điều gì vào thực tế"
-                      },
-                      {
-                        "en": "require",
-                        "vi": "đòi hỏi, yêu cầu"
                       },
                       {
                         "en": "role-playing",
@@ -426557,8 +426709,8 @@ const ESSAY_DATA = [
                         "vi": "bên cạnh"
                       },
                       {
-                        "en": "use",
-                        "vi": "sử dụng"
+                        "en": "consider",
+                        "vi": "cân nhắc, xem xét"
                       }
                     ]
                   },
@@ -426800,6 +426952,10 @@ const ESSAY_DATA = [
                         {
                           "en": "fixed textbook",
                           "vi": "sách giáo khoa cố định"
+                        },
+                        {
+                          "en": "choose",
+                          "vi": "lựa chọn"
                         }
                       ],
                       [
@@ -426881,6 +427037,10 @@ const ESSAY_DATA = [
                       {
                         "en": "fixed textbook",
                         "vi": "sách giáo khoa cố định"
+                      },
+                      {
+                        "en": "choose",
+                        "vi": "lựa chọn"
                       },
                       {
                         "en": "variety",
@@ -430483,10 +430643,6 @@ const ESSAY_DATA = [
                         {
                           "en": "acquire knowledge",
                           "vi": "tiếp thu kiến thức"
-                        },
-                        {
-                          "en": "need",
-                          "vi": "cần"
                         }
                       ],
                       [
@@ -430542,10 +430698,6 @@ const ESSAY_DATA = [
                       {
                         "en": "acquire knowledge",
                         "vi": "tiếp thu kiến thức"
-                      },
-                      {
-                        "en": "need",
-                        "vi": "cần"
                       },
                       {
                         "en": "choose all the content",
@@ -431125,10 +431277,6 @@ const ESSAY_DATA = [
                         {
                           "en": "decide the content",
                           "vi": "quyết định nội dung"
-                        },
-                        {
-                          "en": "select",
-                          "vi": "lựa chọn"
                         }
                       ]
                     ],
@@ -431204,10 +431352,6 @@ const ESSAY_DATA = [
                       {
                         "en": "decide the content",
                         "vi": "quyết định nội dung"
-                      },
-                      {
-                        "en": "select",
-                        "vi": "lựa chọn"
                       }
                     ]
                   },
@@ -431280,6 +431424,10 @@ const ESSAY_DATA = [
                         {
                           "en": "age and level",
                           "vi": "độ tuổi và trình độ"
+                        },
+                        {
+                          "en": "select",
+                          "vi": "lựa chọn"
                         }
                       ],
                       [
@@ -431353,6 +431501,10 @@ const ESSAY_DATA = [
                       {
                         "en": "age and level",
                         "vi": "độ tuổi và trình độ"
+                      },
+                      {
+                        "en": "select",
+                        "vi": "lựa chọn"
                       },
                       {
                         "en": "support teachers",
@@ -431608,6 +431760,10 @@ const ESSAY_DATA = [
                         {
                           "en": "personal preferences",
                           "vi": "sở thích cá nhân"
+                        },
+                        {
+                          "en": "select",
+                          "vi": "lựa chọn"
                         }
                       ]
                     ],
@@ -431679,6 +431835,10 @@ const ESSAY_DATA = [
                       {
                         "en": "personal preferences",
                         "vi": "sở thích cá nhân"
+                      },
+                      {
+                        "en": "select",
+                        "vi": "lựa chọn"
                       }
                     ]
                   },
@@ -436240,8 +436400,8 @@ const ESSAY_DATA = [
                 "point_en": "Sharing personal life can spread positive messages and encourage community support.",
                 "point_collocations": [
                   {
-                    "en": "support",
-                    "vi": "hỗ trợ, ủng hộ"
+                    "en": "encourage",
+                    "vi": "khuyến khích"
                   },
                   {
                     "en": "positive messages",
@@ -436300,8 +436460,8 @@ const ESSAY_DATA = [
                 ],
                 "collocations": [
                   {
-                    "en": "support",
-                    "vi": "hỗ trợ, ủng hộ"
+                    "en": "encourage",
+                    "vi": "khuyến khích"
                   },
                   {
                     "en": "positive messages",
@@ -436608,10 +436768,6 @@ const ESSAY_DATA = [
                     {
                       "en": "suitable materials",
                       "vi": "tài liệu phù hợp"
-                    },
-                    {
-                      "en": "encourage",
-                      "vi": "khuyến khích"
                     }
                   ],
                   [
@@ -436681,10 +436837,6 @@ const ESSAY_DATA = [
                   {
                     "en": "suitable materials",
                     "vi": "tài liệu phù hợp"
-                  },
-                  {
-                    "en": "encourage",
-                    "vi": "khuyến khích"
                   },
                   {
                     "en": "inaccurate information",
@@ -436910,6 +437062,10 @@ const ESSAY_DATA = [
                     {
                       "en": "personal information",
                       "vi": "thông tin cá nhân"
+                    },
+                    {
+                      "en": "post",
+                      "vi": "đăng tải"
                     }
                   ],
                   [
@@ -436989,6 +437145,10 @@ const ESSAY_DATA = [
                     "vi": "thông tin cá nhân"
                   },
                   {
+                    "en": "post",
+                    "vi": "đăng tải"
+                  },
+                  {
                     "en": "agree to",
                     "vi": "đồng ý"
                   },
@@ -437036,8 +437196,8 @@ const ESSAY_DATA = [
                 "point_en": "Sharing personal life can spread positive messages and encourage community support.",
                 "point_collocations": [
                   {
-                    "en": "support",
-                    "vi": "hỗ trợ, ủng hộ"
+                    "en": "encourage",
+                    "vi": "khuyến khích"
                   },
                   {
                     "en": "positive messages",
@@ -437118,8 +437278,8 @@ const ESSAY_DATA = [
                 ],
                 "collocations": [
                   {
-                    "en": "support",
-                    "vi": "hỗ trợ, ủng hộ"
+                    "en": "encourage",
+                    "vi": "khuyến khích"
                   },
                   {
                     "en": "positive messages",
@@ -438215,8 +438375,8 @@ const ESSAY_DATA = [
                     "point_en": "Sharing personal life can spread positive messages and encourage community support.",
                     "point_collocations": [
                       {
-                        "en": "support",
-                        "vi": "hỗ trợ, ủng hộ"
+                        "en": "encourage",
+                        "vi": "khuyến khích"
                       },
                       {
                         "en": "positive messages",
@@ -438275,8 +438435,8 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "support",
-                        "vi": "hỗ trợ, ủng hộ"
+                        "en": "encourage",
+                        "vi": "khuyến khích"
                       },
                       {
                         "en": "positive messages",
@@ -438583,10 +438743,6 @@ const ESSAY_DATA = [
                         {
                           "en": "suitable materials",
                           "vi": "tài liệu phù hợp"
-                        },
-                        {
-                          "en": "encourage",
-                          "vi": "khuyến khích"
                         }
                       ],
                       [
@@ -438656,10 +438812,6 @@ const ESSAY_DATA = [
                       {
                         "en": "suitable materials",
                         "vi": "tài liệu phù hợp"
-                      },
-                      {
-                        "en": "encourage",
-                        "vi": "khuyến khích"
                       },
                       {
                         "en": "inaccurate information",
@@ -438885,6 +439037,10 @@ const ESSAY_DATA = [
                         {
                           "en": "personal information",
                           "vi": "thông tin cá nhân"
+                        },
+                        {
+                          "en": "post",
+                          "vi": "đăng tải"
                         }
                       ],
                       [
@@ -438964,6 +439120,10 @@ const ESSAY_DATA = [
                         "vi": "thông tin cá nhân"
                       },
                       {
+                        "en": "post",
+                        "vi": "đăng tải"
+                      },
+                      {
                         "en": "agree to",
                         "vi": "đồng ý"
                       },
@@ -439011,8 +439171,8 @@ const ESSAY_DATA = [
                     "point_en": "Sharing personal life can spread positive messages and encourage community support.",
                     "point_collocations": [
                       {
-                        "en": "support",
-                        "vi": "hỗ trợ, ủng hộ"
+                        "en": "encourage",
+                        "vi": "khuyến khích"
                       },
                       {
                         "en": "positive messages",
@@ -439093,8 +439253,8 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "support",
-                        "vi": "hỗ trợ, ủng hộ"
+                        "en": "encourage",
+                        "vi": "khuyến khích"
                       },
                       {
                         "en": "positive messages",
@@ -439716,6 +439876,10 @@ const ESSAY_DATA = [
                       {
                         "en": "at any time",
                         "vi": "bất cứ lúc nào"
+                      },
+                      {
+                        "en": "decide",
+                        "vi": "quyết định"
                       }
                     ],
                     "evidence_vi": "Nếu cảm thấy khó chịu với bài đăng của ai đó, người xem có thể dễ dàng lướt qua, ẩn bài viết hoặc hủy kết bạn. Không ai bị ép buộc phải xem hay tin vào mọi thứ người khác đăng tải trên trang cá nhân. Vì vậy, việc có bị ảnh hưởng hay không phần lớn phụ thuộc vào cách chọn lọc của người xem chứ không phải người đăng.",
@@ -439761,6 +439925,10 @@ const ESSAY_DATA = [
                         {
                           "en": "the poster",
                           "vi": "người đăng bài"
+                        },
+                        {
+                          "en": "affect",
+                          "vi": "ảnh hưởng đến"
                         }
                       ]
                     ],
@@ -439776,6 +439944,10 @@ const ESSAY_DATA = [
                       {
                         "en": "at any time",
                         "vi": "bất cứ lúc nào"
+                      },
+                      {
+                        "en": "decide",
+                        "vi": "quyết định"
                       },
                       {
                         "en": "feel uncomfortable",
@@ -439812,6 +439984,10 @@ const ESSAY_DATA = [
                       {
                         "en": "the poster",
                         "vi": "người đăng bài"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       }
                     ]
                   },
@@ -439862,6 +440038,10 @@ const ESSAY_DATA = [
                         {
                           "en": "ordinary posts",
                           "vi": "bài viết bình thường"
+                        },
+                        {
+                          "en": "pass on",
+                          "vi": "truyền lại"
                         }
                       ],
                       [
@@ -439915,6 +440095,10 @@ const ESSAY_DATA = [
                       {
                         "en": "ordinary posts",
                         "vi": "bài viết bình thường"
+                      },
+                      {
+                        "en": "pass on",
+                        "vi": "truyền lại"
                       },
                       {
                         "en": "exaggerate",
@@ -440061,6 +440245,10 @@ const ESSAY_DATA = [
                       {
                         "en": "online posts",
                         "vi": "bài đăng trên mạng"
+                      },
+                      {
+                        "en": "show",
+                        "vi": "cho thấy, thể hiện"
                       }
                     ],
                     "evidence_vi": "Ai cũng biết rằng hình ảnh trên mạng thường đã qua chỉnh sửa và mọi người ai cũng có lúc vui lúc buồn. Vì hiểu rõ điều này, phần lớn người trưởng thành chỉ xem mạng xã hội để giải trí nhẹ nhàng trong lúc rảnh rỗi. Do đó, họ vẫn tập trung vào cuộc sống thật của mình thay vì để bài đăng của người khác chi phối cảm xúc.",
@@ -440078,6 +440266,10 @@ const ESSAY_DATA = [
                         {
                           "en": "online photos",
                           "vi": "hình ảnh trên mạng"
+                        },
+                        {
+                          "en": "know",
+                          "vi": "biết"
                         }
                       ],
                       [
@@ -440123,6 +440315,10 @@ const ESSAY_DATA = [
                         "vi": "bài đăng trên mạng"
                       },
                       {
+                        "en": "show",
+                        "vi": "cho thấy, thể hiện"
+                      },
+                      {
                         "en": "edited",
                         "vi": "đã qua chỉnh sửa"
                       },
@@ -440133,6 +440329,10 @@ const ESSAY_DATA = [
                       {
                         "en": "online photos",
                         "vi": "hình ảnh trên mạng"
+                      },
+                      {
+                        "en": "know",
+                        "vi": "biết"
                       },
                       {
                         "en": "light entertainment",
@@ -440207,6 +440407,10 @@ const ESSAY_DATA = [
                         {
                           "en": "real stress and sadness",
                           "vi": "áp lực và nỗi buồn thực sự"
+                        },
+                        {
+                          "en": "work",
+                          "vi": "làm việc"
                         }
                       ],
                       [
@@ -440221,6 +440425,10 @@ const ESSAY_DATA = [
                         {
                           "en": "unfair to blame",
                           "vi": "không công bằng khi đổ lỗi"
+                        },
+                        {
+                          "en": "affect",
+                          "vi": "ảnh hưởng đến"
                         }
                       ]
                     ],
@@ -440262,6 +440470,10 @@ const ESSAY_DATA = [
                         "vi": "áp lực và nỗi buồn thực sự"
                       },
                       {
+                        "en": "work",
+                        "vi": "làm việc"
+                      },
+                      {
                         "en": "personal sharing",
                         "vi": "việc chia sẻ cá nhân"
                       },
@@ -440272,6 +440484,10 @@ const ESSAY_DATA = [
                       {
                         "en": "unfair to blame",
                         "vi": "không công bằng khi đổ lỗi"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       }
                     ]
                   }
@@ -440313,6 +440529,10 @@ const ESSAY_DATA = [
                         {
                           "en": "forced to read",
                           "vi": "bị ép buộc phải đọc"
+                        },
+                        {
+                          "en": "watch",
+                          "vi": "xem"
                         }
                       ],
                       [
@@ -440355,6 +440575,10 @@ const ESSAY_DATA = [
                         {
                           "en": "very limited",
                           "vi": "rất hạn chế"
+                        },
+                        {
+                          "en": "remain",
+                          "vi": "vẫn, duy trì"
                         }
                       ]
                     ],
@@ -440382,6 +440606,10 @@ const ESSAY_DATA = [
                       {
                         "en": "forced to read",
                         "vi": "bị ép buộc phải đọc"
+                      },
+                      {
+                        "en": "watch",
+                        "vi": "xem"
                       },
                       {
                         "en": "irrelevant or unwelcome",
@@ -440418,6 +440646,10 @@ const ESSAY_DATA = [
                       {
                         "en": "very limited",
                         "vi": "rất hạn chế"
+                      },
+                      {
+                        "en": "remain",
+                        "vi": "vẫn, duy trì"
                       }
                     ]
                   },
@@ -440482,6 +440714,10 @@ const ESSAY_DATA = [
                         {
                           "en": "quickly forgotten",
                           "vi": "nhanh chóng bị lãng quên"
+                        },
+                        {
+                          "en": "post",
+                          "vi": "đăng tải"
                         }
                       ],
                       [
@@ -440496,6 +440732,10 @@ const ESSAY_DATA = [
                         {
                           "en": "an exaggeration",
                           "vi": "sự phóng đại"
+                        },
+                        {
+                          "en": "share",
+                          "vi": "chia sẻ"
                         }
                       ]
                     ],
@@ -440549,6 +440789,10 @@ const ESSAY_DATA = [
                         "vi": "nhanh chóng bị lãng quên"
                       },
                       {
+                        "en": "post",
+                        "vi": "đăng tải"
+                      },
+                      {
                         "en": "everyday personal sharing",
                         "vi": "chia sẻ cá nhân đời thường"
                       },
@@ -440559,6 +440803,10 @@ const ESSAY_DATA = [
                       {
                         "en": "an exaggeration",
                         "vi": "sự phóng đại"
+                      },
+                      {
+                        "en": "share",
+                        "vi": "chia sẻ"
                       }
                     ]
                   },
@@ -440578,6 +440826,10 @@ const ESSAY_DATA = [
                       {
                         "en": "wider public",
                         "vi": "công chúng rộng rãi"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       }
                     ],
                     "evidence_vi": "Nhiều người sử dụng chế độ chỉ mình tôi hoặc tài khoản khóa riêng tư đơn thuần như một kho lưu trữ số cá nhân theo từng năm. Một số khác chỉ chia sẻ hình ảnh gia đình trong nhóm kín nhỏ gồm những người thân thực sự quan tâm. Những bài viết bị giới hạn này hoàn toàn không xuất hiện trên bảng tin công khai và không thể tiếp cận người lạ. Do đó, việc chia sẻ đời sống cá nhân bằng các thiết lập quyền riêng tư không gây ra tác động nào đến xã hội xung quanh.",
@@ -440623,6 +440875,10 @@ const ESSAY_DATA = [
                         {
                           "en": "general public",
                           "vi": "công chúng nói chung"
+                        },
+                        {
+                          "en": "remain",
+                          "vi": "vẫn, duy trì"
                         }
                       ],
                       [
@@ -440637,6 +440893,10 @@ const ESSAY_DATA = [
                         {
                           "en": "chosen circle",
                           "vi": "vòng tròn người xem đã chọn"
+                        },
+                        {
+                          "en": "share",
+                          "vi": "chia sẻ"
                         }
                       ]
                     ],
@@ -440652,6 +440912,10 @@ const ESSAY_DATA = [
                       {
                         "en": "wider public",
                         "vi": "công chúng rộng rãi"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       },
                       {
                         "en": "locked private accounts",
@@ -440690,6 +440954,10 @@ const ESSAY_DATA = [
                         "vi": "công chúng nói chung"
                       },
                       {
+                        "en": "remain",
+                        "vi": "vẫn, duy trì"
+                      },
+                      {
                         "en": "no real effect",
                         "vi": "không có tác động thực tế"
                       },
@@ -440700,6 +440968,10 @@ const ESSAY_DATA = [
                       {
                         "en": "chosen circle",
                         "vi": "vòng tròn người xem đã chọn"
+                      },
+                      {
+                        "en": "share",
+                        "vi": "chia sẻ"
                       }
                     ]
                   },
@@ -440736,6 +441008,10 @@ const ESSAY_DATA = [
                         {
                           "en": "online photographs",
                           "vi": "hình ảnh trên mạng"
+                        },
+                        {
+                          "en": "complete",
+                          "vi": "hoàn thành"
                         }
                       ],
                       [
@@ -440750,6 +441026,10 @@ const ESSAY_DATA = [
                         {
                           "en": "bad days",
                           "vi": "những ngày không vui"
+                        },
+                        {
+                          "en": "recognise",
+                          "vi": "nhận ra, công nhận"
                         }
                       ],
                       [
@@ -440807,6 +441087,10 @@ const ESSAY_DATA = [
                         "vi": "hình ảnh trên mạng"
                       },
                       {
+                        "en": "complete",
+                        "vi": "hoàn thành"
+                      },
+                      {
                         "en": "ordinary struggles",
                         "vi": "những khó khăn thường ngày"
                       },
@@ -440817,6 +441101,10 @@ const ESSAY_DATA = [
                       {
                         "en": "bad days",
                         "vi": "những ngày không vui"
+                      },
+                      {
+                        "en": "recognise",
+                        "vi": "nhận ra, công nhận"
                       },
                       {
                         "en": "realistic awareness",
@@ -440919,6 +441207,10 @@ const ESSAY_DATA = [
                         {
                           "en": "significantly shaping",
                           "vi": "định hình đáng kể"
+                        },
+                        {
+                          "en": "share",
+                          "vi": "chia sẻ"
                         }
                       ]
                     ],
@@ -440982,6 +441274,10 @@ const ESSAY_DATA = [
                       {
                         "en": "significantly shaping",
                         "vi": "định hình đáng kể"
+                      },
+                      {
+                        "en": "share",
+                        "vi": "chia sẻ"
                       }
                     ]
                   }
@@ -441807,16 +442103,16 @@ const ESSAY_DATA = [
                     "point_en": "This trend can weaken cultural identity and traditional food values.",
                     "point_collocations": [
                       {
-                        "en": "value",
-                        "vi": "coi trọng, đánh giá cao"
+                        "en": "weaken",
+                        "vi": "làm suy yếu"
+                      },
+                      {
+                        "en": "traditional food values",
+                        "vi": "giá trị ẩm thực truyền thống"
                       },
                       {
                         "en": "cultural identity",
                         "vi": "bản sắc văn hóa"
-                      },
-                      {
-                        "en": "weaken",
-                        "vi": "làm suy yếu"
                       }
                     ],
                     "evidence_vi": "Các món ăn truyền thống là một phần quan trọng của văn hóa mỗi quốc gia. Chúng giúp thế hệ trẻ hiểu hơn về phong tục và lối sống của gia đình. Nếu mọi người ít ăn những món này, các truyền thống ẩm thực có thể dần bị lãng quên.",
@@ -441875,16 +442171,16 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "value",
-                        "vi": "coi trọng, đánh giá cao"
+                        "en": "weaken",
+                        "vi": "làm suy yếu"
+                      },
+                      {
+                        "en": "traditional food values",
+                        "vi": "giá trị ẩm thực truyền thống"
                       },
                       {
                         "en": "cultural identity",
                         "vi": "bản sắc văn hóa"
-                      },
-                      {
-                        "en": "weaken",
-                        "vi": "làm suy yếu"
                       },
                       {
                         "en": "traditional dishes",
@@ -442092,8 +442388,8 @@ const ESSAY_DATA = [
                           "vi": "điều trị"
                         },
                         {
-                          "en": "money",
-                          "vi": "tiền bạc"
+                          "en": "need",
+                          "vi": "cần"
                         }
                       ],
                       [
@@ -442145,8 +442441,8 @@ const ESSAY_DATA = [
                         "vi": "điều trị"
                       },
                       {
-                        "en": "money",
-                        "vi": "tiền bạc"
+                        "en": "need",
+                        "vi": "cần"
                       },
                       {
                         "en": "place a burden on",
@@ -442543,16 +442839,16 @@ const ESSAY_DATA = [
                     "point_en": "This trend can weaken cultural identity and traditional food values.",
                     "point_collocations": [
                       {
-                        "en": "value",
-                        "vi": "coi trọng, đánh giá cao"
+                        "en": "weaken",
+                        "vi": "làm suy yếu"
+                      },
+                      {
+                        "en": "traditional food values",
+                        "vi": "giá trị ẩm thực truyền thống"
                       },
                       {
                         "en": "cultural identity",
                         "vi": "bản sắc văn hóa"
-                      },
-                      {
-                        "en": "weaken",
-                        "vi": "làm suy yếu"
                       }
                     ],
                     "evidence_vi": "Các món ăn truyền thống không chỉ cung cấp thực phẩm mà còn phản ánh lịch sử, phong tục và bản sắc văn hóa của một quốc gia. Thông qua việc chuẩn bị và thưởng thức những món ăn này, thế hệ trẻ có cơ hội tìm hiểu về nguồn gốc gia đình và những giá trị văn hóa được truyền lại qua nhiều thế hệ. Nếu thức ăn nhanh dần thay thế các món ăn truyền thống trong đời sống hằng ngày, trẻ em có thể ít tiếp xúc với những món ăn và cách chế biến đặc trưng của quê hương mình. Điều này có thể làm giảm sự quan tâm của thế hệ trẻ đối với văn hóa ẩm thực và khiến một số truyền thống địa phương khó được duy trì.",
@@ -442637,16 +442933,16 @@ const ESSAY_DATA = [
                     ],
                     "collocations": [
                       {
-                        "en": "value",
-                        "vi": "coi trọng, đánh giá cao"
+                        "en": "weaken",
+                        "vi": "làm suy yếu"
+                      },
+                      {
+                        "en": "traditional food values",
+                        "vi": "giá trị ẩm thực truyền thống"
                       },
                       {
                         "en": "cultural identity",
                         "vi": "bản sắc văn hóa"
-                      },
-                      {
-                        "en": "weaken",
-                        "vi": "làm suy yếu"
                       },
                       {
                         "en": "reflect",
@@ -442984,10 +443280,6 @@ const ESSAY_DATA = [
                         {
                           "en": "healthcare services",
                           "vi": "dịch vụ chăm sóc sức khỏe"
-                        },
-                        {
-                          "en": "increase",
-                          "vi": "tăng, làm tăng"
                         }
                       ],
                       [
@@ -443069,10 +443361,6 @@ const ESSAY_DATA = [
                       {
                         "en": "healthcare services",
                         "vi": "dịch vụ chăm sóc sức khỏe"
-                      },
-                      {
-                        "en": "increase",
-                        "vi": "tăng, làm tăng"
                       },
                       {
                         "en": "balanced meals",
@@ -444451,12 +444739,12 @@ const ESSAY_DATA = [
                     "evidence_collocations": [
                       [
                         {
-                          "en": "some",
-                          "vi": "một số"
+                          "en": "fast food",
+                          "vi": "thức ăn nhanh"
                         },
                         {
-                          "en": "fast-food items",
-                          "vi": "các món thức ăn nhanh"
+                          "en": "items",
+                          "vi": "món, sản phẩm"
                         },
                         {
                           "en": "quite cheap",
@@ -444506,12 +444794,12 @@ const ESSAY_DATA = [
                         "vi": "có giá phải chăng"
                       },
                       {
-                        "en": "some",
-                        "vi": "một số"
+                        "en": "fast food",
+                        "vi": "thức ăn nhanh"
                       },
                       {
-                        "en": "fast-food items",
-                        "vi": "các món thức ăn nhanh"
+                        "en": "items",
+                        "vi": "món, sản phẩm"
                       },
                       {
                         "en": "quite cheap",
@@ -444820,8 +445108,8 @@ const ESSAY_DATA = [
                           "vi": "phục vụ khách hàng"
                         },
                         {
-                          "en": "need",
-                          "vi": "cần"
+                          "en": "restaurants",
+                          "vi": "nhà hàng"
                         }
                       ],
                       [
@@ -444875,8 +445163,8 @@ const ESSAY_DATA = [
                         "vi": "phục vụ khách hàng"
                       },
                       {
-                        "en": "need",
-                        "vi": "cần"
+                        "en": "restaurants",
+                        "vi": "nhà hàng"
                       },
                       {
                         "en": "industry",
@@ -445129,6 +445417,10 @@ const ESSAY_DATA = [
                         {
                           "en": "ingredients",
                           "vi": "nguyên liệu"
+                        },
+                        {
+                          "en": "make",
+                          "vi": "làm, khiến"
                         }
                       ],
                       [
@@ -445204,6 +445496,10 @@ const ESSAY_DATA = [
                       {
                         "en": "ingredients",
                         "vi": "nguyên liệu"
+                      },
+                      {
+                        "en": "make",
+                        "vi": "làm, khiến"
                       },
                       {
                         "en": "clear menus",
@@ -445282,6 +445578,10 @@ const ESSAY_DATA = [
                         {
                           "en": "instead of",
                           "vi": "thay vì"
+                        },
+                        {
+                          "en": "choose",
+                          "vi": "lựa chọn"
                         }
                       ],
                       [
@@ -445363,6 +445663,10 @@ const ESSAY_DATA = [
                         "vi": "thay vì"
                       },
                       {
+                        "en": "choose",
+                        "vi": "lựa chọn"
+                      },
+                      {
                         "en": "nutritional information",
                         "vi": "thông tin dinh dưỡng"
                       },
@@ -445429,10 +445733,6 @@ const ESSAY_DATA = [
                         {
                           "en": "at every meal",
                           "vi": "trong mọi bữa ăn"
-                        },
-                        {
-                          "en": "require",
-                          "vi": "đòi hỏi, yêu cầu"
                         }
                       ],
                       [
@@ -445479,6 +445779,10 @@ const ESSAY_DATA = [
                         {
                           "en": "food traditions",
                           "vi": "truyền thống ẩm thực"
+                        },
+                        {
+                          "en": "mean",
+                          "vi": "có nghĩa là"
                         }
                       ]
                     ],
@@ -445506,10 +445810,6 @@ const ESSAY_DATA = [
                       {
                         "en": "at every meal",
                         "vi": "trong mọi bữa ăn"
-                      },
-                      {
-                        "en": "require",
-                        "vi": "đòi hỏi, yêu cầu"
                       },
                       {
                         "en": "shared cooking activities",
@@ -445550,6 +445850,10 @@ const ESSAY_DATA = [
                       {
                         "en": "food traditions",
                         "vi": "truyền thống ẩm thực"
+                      },
+                      {
+                        "en": "mean",
+                        "vi": "có nghĩa là"
                       }
                     ]
                   },
@@ -445590,6 +445894,10 @@ const ESSAY_DATA = [
                         {
                           "en": "restaurant management",
                           "vi": "quản lý nhà hàng"
+                        },
+                        {
+                          "en": "create",
+                          "vi": "tạo ra"
                         }
                       ],
                       [
@@ -445671,6 +445979,10 @@ const ESSAY_DATA = [
                       {
                         "en": "restaurant management",
                         "vi": "quản lý nhà hàng"
+                      },
+                      {
+                        "en": "create",
+                        "vi": "tạo ra"
                       },
                       {
                         "en": "provide income",
@@ -446931,16 +447243,16 @@ const ESSAY_DATA = [
                 "point_en": "This trend can weaken cultural identity and traditional food values.",
                 "point_collocations": [
                   {
-                    "en": "value",
-                    "vi": "coi trọng, đánh giá cao"
+                    "en": "weaken",
+                    "vi": "làm suy yếu"
+                  },
+                  {
+                    "en": "traditional food values",
+                    "vi": "giá trị ẩm thực truyền thống"
                   },
                   {
                     "en": "cultural identity",
                     "vi": "bản sắc văn hóa"
-                  },
-                  {
-                    "en": "weaken",
-                    "vi": "làm suy yếu"
                   }
                 ],
                 "evidence_vi": "Các món ăn truyền thống là một phần quan trọng của văn hóa mỗi quốc gia. Chúng giúp thế hệ trẻ hiểu hơn về phong tục và lối sống của gia đình. Nếu mọi người ít ăn những món này, các truyền thống ẩm thực có thể dần bị lãng quên.",
@@ -446999,16 +447311,16 @@ const ESSAY_DATA = [
                 ],
                 "collocations": [
                   {
-                    "en": "value",
-                    "vi": "coi trọng, đánh giá cao"
+                    "en": "weaken",
+                    "vi": "làm suy yếu"
+                  },
+                  {
+                    "en": "traditional food values",
+                    "vi": "giá trị ẩm thực truyền thống"
                   },
                   {
                     "en": "cultural identity",
                     "vi": "bản sắc văn hóa"
-                  },
-                  {
-                    "en": "weaken",
-                    "vi": "làm suy yếu"
                   },
                   {
                     "en": "traditional dishes",
@@ -447216,8 +447528,8 @@ const ESSAY_DATA = [
                       "vi": "điều trị"
                     },
                     {
-                      "en": "money",
-                      "vi": "tiền bạc"
+                      "en": "need",
+                      "vi": "cần"
                     }
                   ],
                   [
@@ -447269,8 +447581,8 @@ const ESSAY_DATA = [
                     "vi": "điều trị"
                   },
                   {
-                    "en": "money",
-                    "vi": "tiền bạc"
+                    "en": "need",
+                    "vi": "cần"
                   },
                   {
                     "en": "place a burden on",
@@ -447667,16 +447979,16 @@ const ESSAY_DATA = [
                 "point_en": "This trend can weaken cultural identity and traditional food values.",
                 "point_collocations": [
                   {
-                    "en": "value",
-                    "vi": "coi trọng, đánh giá cao"
+                    "en": "weaken",
+                    "vi": "làm suy yếu"
+                  },
+                  {
+                    "en": "traditional food values",
+                    "vi": "giá trị ẩm thực truyền thống"
                   },
                   {
                     "en": "cultural identity",
                     "vi": "bản sắc văn hóa"
-                  },
-                  {
-                    "en": "weaken",
-                    "vi": "làm suy yếu"
                   }
                 ],
                 "evidence_vi": "Các món ăn truyền thống không chỉ cung cấp thực phẩm mà còn phản ánh lịch sử, phong tục và bản sắc văn hóa của một quốc gia. Thông qua việc chuẩn bị và thưởng thức những món ăn này, thế hệ trẻ có cơ hội tìm hiểu về nguồn gốc gia đình và những giá trị văn hóa được truyền lại qua nhiều thế hệ. Nếu thức ăn nhanh dần thay thế các món ăn truyền thống trong đời sống hằng ngày, trẻ em có thể ít tiếp xúc với những món ăn và cách chế biến đặc trưng của quê hương mình. Điều này có thể làm giảm sự quan tâm của thế hệ trẻ đối với văn hóa ẩm thực và khiến một số truyền thống địa phương khó được duy trì.",
@@ -447761,16 +448073,16 @@ const ESSAY_DATA = [
                 ],
                 "collocations": [
                   {
-                    "en": "value",
-                    "vi": "coi trọng, đánh giá cao"
+                    "en": "weaken",
+                    "vi": "làm suy yếu"
+                  },
+                  {
+                    "en": "traditional food values",
+                    "vi": "giá trị ẩm thực truyền thống"
                   },
                   {
                     "en": "cultural identity",
                     "vi": "bản sắc văn hóa"
-                  },
-                  {
-                    "en": "weaken",
-                    "vi": "làm suy yếu"
                   },
                   {
                     "en": "reflect",
@@ -448108,10 +448420,6 @@ const ESSAY_DATA = [
                     {
                       "en": "healthcare services",
                       "vi": "dịch vụ chăm sóc sức khỏe"
-                    },
-                    {
-                      "en": "increase",
-                      "vi": "tăng, làm tăng"
                     }
                   ],
                   [
@@ -448193,10 +448501,6 @@ const ESSAY_DATA = [
                   {
                     "en": "healthcare services",
                     "vi": "dịch vụ chăm sóc sức khỏe"
-                  },
-                  {
-                    "en": "increase",
-                    "vi": "tăng, làm tăng"
                   },
                   {
                     "en": "balanced meals",
@@ -449658,8 +449962,8 @@ const ESSAY_DATA = [
                           "vi": "khả năng"
                         },
                         {
-                          "en": "students",
-                          "vi": "học sinh, sinh viên"
+                          "en": "help",
+                          "vi": "giúp, giúp đỡ"
                         }
                       ]
                     ],
@@ -449713,8 +450017,8 @@ const ESSAY_DATA = [
                         "vi": "khả năng"
                       },
                       {
-                        "en": "students",
-                        "vi": "học sinh, sinh viên"
+                        "en": "help",
+                        "vi": "giúp, giúp đỡ"
                       }
                     ]
                   },
@@ -452704,8 +453008,8 @@ const ESSAY_DATA = [
                           "vi": "có động lực"
                         },
                         {
-                          "en": "students",
-                          "vi": "học sinh, sinh viên"
+                          "en": "help",
+                          "vi": "giúp, giúp đỡ"
                         }
                       ]
                     ],
@@ -452755,8 +453059,8 @@ const ESSAY_DATA = [
                         "vi": "có động lực"
                       },
                       {
-                        "en": "students",
-                        "vi": "học sinh, sinh viên"
+                        "en": "help",
+                        "vi": "giúp, giúp đỡ"
                       }
                     ]
                   },
@@ -453279,6 +453583,10 @@ const ESSAY_DATA = [
                         {
                           "en": "alone",
                           "vi": "chỉ bằng, một mình"
+                        },
+                        {
+                          "en": "learn",
+                          "vi": "học, tìm hiểu"
                         }
                       ]
                     ],
@@ -453362,6 +453670,10 @@ const ESSAY_DATA = [
                       {
                         "en": "alone",
                         "vi": "chỉ bằng, một mình"
+                      },
+                      {
+                        "en": "learn",
+                        "vi": "học, tìm hiểu"
                       }
                     ]
                   },
@@ -453798,6 +454110,10 @@ const ESSAY_DATA = [
                         {
                           "en": "provided by",
                           "vi": "được cung cấp bởi"
+                        },
+                        {
+                          "en": "develop",
+                          "vi": "phát triển"
                         }
                       ]
                     ],
@@ -453873,6 +454189,10 @@ const ESSAY_DATA = [
                       {
                         "en": "provided by",
                         "vi": "được cung cấp bởi"
+                      },
+                      {
+                        "en": "develop",
+                        "vi": "phát triển"
                       }
                     ]
                   }
@@ -455592,8 +455912,8 @@ const ESSAY_DATA = [
                       "vi": "khả năng"
                     },
                     {
-                      "en": "students",
-                      "vi": "học sinh, sinh viên"
+                      "en": "help",
+                      "vi": "giúp, giúp đỡ"
                     }
                   ]
                 ],
@@ -455647,8 +455967,8 @@ const ESSAY_DATA = [
                     "vi": "khả năng"
                   },
                   {
-                    "en": "students",
-                    "vi": "học sinh, sinh viên"
+                    "en": "help",
+                    "vi": "giúp, giúp đỡ"
                   }
                 ]
               },
@@ -458668,8 +458988,8 @@ const ESSAY_DATA = [
                       "vi": "việc học trong tương lai"
                     },
                     {
-                      "en": "skills",
-                      "vi": "kỹ năng"
+                      "en": "study",
+                      "vi": "học tập, nghiên cứu"
                     }
                   ]
                 ],
@@ -458719,8 +459039,8 @@ const ESSAY_DATA = [
                     "vi": "việc học trong tương lai"
                   },
                   {
-                    "en": "skills",
-                    "vi": "kỹ năng"
+                    "en": "study",
+                    "vi": "học tập, nghiên cứu"
                   }
                 ]
               },
@@ -458755,8 +459075,8 @@ const ESSAY_DATA = [
                       "vi": "hỏi về"
                     },
                     {
-                      "en": "need",
-                      "vi": "cần"
+                      "en": "students",
+                      "vi": "học sinh, sinh viên"
                     }
                   ],
                   [
@@ -458810,8 +459130,8 @@ const ESSAY_DATA = [
                     "vi": "hỏi về"
                   },
                   {
-                    "en": "need",
-                    "vi": "cần"
+                    "en": "students",
+                    "vi": "học sinh, sinh viên"
                   },
                   {
                     "en": "discuss",
@@ -459169,10 +459489,6 @@ const ESSAY_DATA = [
                     {
                       "en": "take notes",
                       "vi": "ghi chép"
-                    },
-                    {
-                      "en": "create",
-                      "vi": "tạo ra"
                     }
                   ],
                   [
@@ -459254,10 +459570,6 @@ const ESSAY_DATA = [
                   {
                     "en": "take notes",
                     "vi": "ghi chép"
-                  },
-                  {
-                    "en": "create",
-                    "vi": "tạo ra"
                   },
                   {
                     "en": "participate in",
@@ -460611,8 +460923,8 @@ const ESSAY_DATA = [
                           "vi": "việc học trong tương lai"
                         },
                         {
-                          "en": "skills",
-                          "vi": "kỹ năng"
+                          "en": "study",
+                          "vi": "học tập, nghiên cứu"
                         }
                       ]
                     ],
@@ -460662,8 +460974,8 @@ const ESSAY_DATA = [
                         "vi": "việc học trong tương lai"
                       },
                       {
-                        "en": "skills",
-                        "vi": "kỹ năng"
+                        "en": "study",
+                        "vi": "học tập, nghiên cứu"
                       }
                     ]
                   },
@@ -460698,8 +461010,8 @@ const ESSAY_DATA = [
                           "vi": "hỏi về"
                         },
                         {
-                          "en": "need",
-                          "vi": "cần"
+                          "en": "students",
+                          "vi": "học sinh, sinh viên"
                         }
                       ],
                       [
@@ -460753,8 +461065,8 @@ const ESSAY_DATA = [
                         "vi": "hỏi về"
                       },
                       {
-                        "en": "need",
-                        "vi": "cần"
+                        "en": "students",
+                        "vi": "học sinh, sinh viên"
                       },
                       {
                         "en": "discuss",
@@ -461112,10 +461424,6 @@ const ESSAY_DATA = [
                         {
                           "en": "take notes",
                           "vi": "ghi chép"
-                        },
-                        {
-                          "en": "create",
-                          "vi": "tạo ra"
                         }
                       ],
                       [
@@ -461197,10 +461505,6 @@ const ESSAY_DATA = [
                       {
                         "en": "take notes",
                         "vi": "ghi chép"
-                      },
-                      {
-                        "en": "create",
-                        "vi": "tạo ra"
                       },
                       {
                         "en": "participate in",
@@ -462308,6 +462612,10 @@ const ESSAY_DATA = [
                         {
                           "en": "interrupt",
                           "vi": "làm gián đoạn"
+                        },
+                        {
+                          "en": "learn",
+                          "vi": "học, tìm hiểu"
                         }
                       ],
                       [
@@ -462365,6 +462673,10 @@ const ESSAY_DATA = [
                       {
                         "en": "interrupt",
                         "vi": "làm gián đoạn"
+                      },
+                      {
+                        "en": "learn",
+                        "vi": "học, tìm hiểu"
                       },
                       {
                         "en": "make it difficult to",
@@ -463328,6 +463640,10 @@ const ESSAY_DATA = [
                         {
                           "en": "behaviour",
                           "vi": "hành vi"
+                        },
+                        {
+                          "en": "influence",
+                          "vi": "ảnh hưởng, tác động đến"
                         }
                       ],
                       [
@@ -463427,6 +463743,10 @@ const ESSAY_DATA = [
                         "vi": "hành vi"
                       },
                       {
+                        "en": "influence",
+                        "vi": "ảnh hưởng, tác động đến"
+                      },
+                      {
                         "en": "restrict",
                         "vi": "hạn chế"
                       },
@@ -463503,6 +463823,10 @@ const ESSAY_DATA = [
                         {
                           "en": "preparation",
                           "vi": "sự chuẩn bị"
+                        },
+                        {
+                          "en": "reduce",
+                          "vi": "giảm, làm giảm"
                         }
                       ],
                       [
@@ -463590,6 +463914,10 @@ const ESSAY_DATA = [
                       {
                         "en": "preparation",
                         "vi": "sự chuẩn bị"
+                      },
+                      {
+                        "en": "reduce",
+                        "vi": "giảm, làm giảm"
                       },
                       {
                         "en": "honest students",
@@ -464896,7 +465224,7 @@ const ESSAY_DATA = [
                         },
                         {
                           "en": "develop",
-                          "vi": "xây dựng"
+                          "vi": "phát triển"
                         }
                       ]
                     ],
@@ -464947,7 +465275,7 @@ const ESSAY_DATA = [
                       },
                       {
                         "en": "develop",
-                        "vi": "xây dựng"
+                        "vi": "phát triển"
                       }
                     ]
                   }
@@ -464997,6 +465325,10 @@ const ESSAY_DATA = [
                         {
                           "en": "hard work",
                           "vi": "sự nỗ lực"
+                        },
+                        {
+                          "en": "help",
+                          "vi": "giúp, giúp đỡ"
                         }
                       ],
                       [
@@ -465078,6 +465410,10 @@ const ESSAY_DATA = [
                       {
                         "en": "hard work",
                         "vi": "sự nỗ lực"
+                      },
+                      {
+                        "en": "help",
+                        "vi": "giúp, giúp đỡ"
                       },
                       {
                         "en": "achievements",
@@ -465456,10 +465792,6 @@ const ESSAY_DATA = [
                         {
                           "en": "experience",
                           "vi": "kinh nghiệm"
-                        },
-                        {
-                          "en": "help",
-                          "vi": "giúp, giúp đỡ"
                         }
                       ],
                       [
@@ -465492,6 +465824,10 @@ const ESSAY_DATA = [
                         {
                           "en": "career development",
                           "vi": "phát triển nghề nghiệp"
+                        },
+                        {
+                          "en": "provide",
+                          "vi": "cung cấp"
                         }
                       ],
                       [
@@ -465539,10 +465875,6 @@ const ESSAY_DATA = [
                         "vi": "kinh nghiệm"
                       },
                       {
-                        "en": "help",
-                        "vi": "giúp, giúp đỡ"
-                      },
-                      {
                         "en": "create opportunities",
                         "vi": "tạo cơ hội"
                       },
@@ -465569,6 +465901,10 @@ const ESSAY_DATA = [
                       {
                         "en": "career development",
                         "vi": "phát triển nghề nghiệp"
+                      },
+                      {
+                        "en": "provide",
+                        "vi": "cung cấp"
                       },
                       {
                         "en": "benefit",
@@ -466571,8 +466907,8 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "may",
-                          "vi": "có thể"
+                          "en": "this may",
+                          "vi": "điều này có thể"
                         },
                         {
                           "en": "reduce",
@@ -466622,8 +466958,8 @@ const ESSAY_DATA = [
                         "vi": "thành tựu"
                       },
                       {
-                        "en": "may",
-                        "vi": "có thể"
+                        "en": "this may",
+                        "vi": "điều này có thể"
                       },
                       {
                         "en": "reduce",
@@ -469235,7 +469571,7 @@ const ESSAY_DATA = [
                     },
                     {
                       "en": "develop",
-                      "vi": "xây dựng"
+                      "vi": "phát triển"
                     }
                   ]
                 ],
@@ -469286,7 +469622,7 @@ const ESSAY_DATA = [
                   },
                   {
                     "en": "develop",
-                    "vi": "xây dựng"
+                    "vi": "phát triển"
                   }
                 ]
               }
@@ -469336,6 +469672,10 @@ const ESSAY_DATA = [
                     {
                       "en": "hard work",
                       "vi": "sự nỗ lực"
+                    },
+                    {
+                      "en": "help",
+                      "vi": "giúp, giúp đỡ"
                     }
                   ],
                   [
@@ -469417,6 +469757,10 @@ const ESSAY_DATA = [
                   {
                     "en": "hard work",
                     "vi": "sự nỗ lực"
+                  },
+                  {
+                    "en": "help",
+                    "vi": "giúp, giúp đỡ"
                   },
                   {
                     "en": "achievements",
@@ -469795,10 +470139,6 @@ const ESSAY_DATA = [
                     {
                       "en": "experience",
                       "vi": "kinh nghiệm"
-                    },
-                    {
-                      "en": "help",
-                      "vi": "giúp, giúp đỡ"
                     }
                   ],
                   [
@@ -469831,6 +470171,10 @@ const ESSAY_DATA = [
                     {
                       "en": "career development",
                       "vi": "phát triển nghề nghiệp"
+                    },
+                    {
+                      "en": "provide",
+                      "vi": "cung cấp"
                     }
                   ],
                   [
@@ -469878,10 +470222,6 @@ const ESSAY_DATA = [
                     "vi": "kinh nghiệm"
                   },
                   {
-                    "en": "help",
-                    "vi": "giúp, giúp đỡ"
-                  },
-                  {
                     "en": "create opportunities",
                     "vi": "tạo cơ hội"
                   },
@@ -469908,6 +470248,10 @@ const ESSAY_DATA = [
                   {
                     "en": "career development",
                     "vi": "phát triển nghề nghiệp"
+                  },
+                  {
+                    "en": "provide",
+                    "vi": "cung cấp"
                   },
                   {
                     "en": "benefit",
@@ -475831,6 +476175,10 @@ const ESSAY_DATA = [
                         {
                           "en": "widely applied",
                           "vi": "được áp dụng rộng rãi"
+                        },
+                        {
+                          "en": "produce",
+                          "vi": "sản xuất, tạo ra"
                         }
                       ],
                       [
@@ -475912,6 +476260,10 @@ const ESSAY_DATA = [
                       {
                         "en": "widely applied",
                         "vi": "được áp dụng rộng rãi"
+                      },
+                      {
+                        "en": "produce",
+                        "vi": "sản xuất, tạo ra"
                       },
                       {
                         "en": "during this period",
@@ -476173,6 +476525,10 @@ const ESSAY_DATA = [
                         {
                           "en": "climate solutions",
                           "vi": "giải pháp khí hậu"
+                        },
+                        {
+                          "en": "be suitable for",
+                          "vi": "phù hợp với"
                         }
                       ],
                       [
@@ -476262,6 +476618,10 @@ const ESSAY_DATA = [
                       {
                         "en": "climate solutions",
                         "vi": "giải pháp khí hậu"
+                      },
+                      {
+                        "en": "be suitable for",
+                        "vi": "phù hợp với"
                       },
                       {
                         "en": "match actual needs",
@@ -477551,10 +477911,6 @@ const ESSAY_DATA = [
                     {
                       "en": "unnecessary",
                       "vi": "không cần thiết"
-                    },
-                    {
-                      "en": "reduce",
-                      "vi": "giảm, làm giảm"
                     }
                   ]
                 ],
@@ -477634,10 +477990,6 @@ const ESSAY_DATA = [
                   {
                     "en": "unnecessary",
                     "vi": "không cần thiết"
-                  },
-                  {
-                    "en": "reduce",
-                    "vi": "giảm, làm giảm"
                   }
                 ]
               },
@@ -477688,10 +478040,6 @@ const ESSAY_DATA = [
                     {
                       "en": "a separate vehicle",
                       "vi": "một phương tiện riêng"
-                    },
-                    {
-                      "en": "form",
-                      "vi": "hình thành"
                     }
                   ],
                   [
@@ -477763,10 +478111,6 @@ const ESSAY_DATA = [
                   {
                     "en": "a separate vehicle",
                     "vi": "một phương tiện riêng"
-                  },
-                  {
-                    "en": "form",
-                    "vi": "hình thành"
                   },
                   {
                     "en": "switch to",
@@ -479472,10 +479816,6 @@ const ESSAY_DATA = [
                         {
                           "en": "unnecessary",
                           "vi": "không cần thiết"
-                        },
-                        {
-                          "en": "reduce",
-                          "vi": "giảm, làm giảm"
                         }
                       ]
                     ],
@@ -479555,10 +479895,6 @@ const ESSAY_DATA = [
                       {
                         "en": "unnecessary",
                         "vi": "không cần thiết"
-                      },
-                      {
-                        "en": "reduce",
-                        "vi": "giảm, làm giảm"
                       }
                     ]
                   },
@@ -479609,10 +479945,6 @@ const ESSAY_DATA = [
                         {
                           "en": "a separate vehicle",
                           "vi": "một phương tiện riêng"
-                        },
-                        {
-                          "en": "form",
-                          "vi": "hình thành"
                         }
                       ],
                       [
@@ -479684,10 +480016,6 @@ const ESSAY_DATA = [
                       {
                         "en": "a separate vehicle",
                         "vi": "một phương tiện riêng"
-                      },
-                      {
-                        "en": "form",
-                        "vi": "hình thành"
                       },
                       {
                         "en": "switch to",
@@ -482648,8 +482976,8 @@ const ESSAY_DATA = [
                       "vi": "trong một chuyến đi"
                     },
                     {
-                      "en": "train",
-                      "vi": "đào tạo"
+                      "en": "trains",
+                      "vi": "tàu điện, tàu hỏa"
                     }
                   ],
                   [
@@ -482703,8 +483031,8 @@ const ESSAY_DATA = [
                     "vi": "trong một chuyến đi"
                   },
                   {
-                    "en": "train",
-                    "vi": "đào tạo"
+                    "en": "trains",
+                    "vi": "tàu điện, tàu hỏa"
                   },
                   {
                     "en": "private cars",
@@ -483411,6 +483739,10 @@ const ESSAY_DATA = [
                     {
                       "en": "transport sector",
                       "vi": "lĩnh vực giao thông"
+                    },
+                    {
+                      "en": "choose",
+                      "vi": "lựa chọn"
                     }
                   ],
                   [
@@ -483492,6 +483824,10 @@ const ESSAY_DATA = [
                   {
                     "en": "transport sector",
                     "vi": "lĩnh vực giao thông"
+                  },
+                  {
+                    "en": "choose",
+                    "vi": "lựa chọn"
                   },
                   {
                     "en": "limit harmful emissions",
@@ -483598,10 +483934,6 @@ const ESSAY_DATA = [
                     {
                       "en": "spend money on",
                       "vi": "chi tiền cho"
-                    },
-                    {
-                      "en": "need",
-                      "vi": "cần"
                     }
                   ],
                   [
@@ -483681,10 +484013,6 @@ const ESSAY_DATA = [
                   {
                     "en": "spend money on",
                     "vi": "chi tiền cho"
-                  },
-                  {
-                    "en": "need",
-                    "vi": "cần"
                   },
                   {
                     "en": "savings",
@@ -484629,8 +484957,8 @@ const ESSAY_DATA = [
                           "vi": "trong một chuyến đi"
                         },
                         {
-                          "en": "train",
-                          "vi": "đào tạo"
+                          "en": "trains",
+                          "vi": "tàu điện, tàu hỏa"
                         }
                       ],
                       [
@@ -484684,8 +485012,8 @@ const ESSAY_DATA = [
                         "vi": "trong một chuyến đi"
                       },
                       {
-                        "en": "train",
-                        "vi": "đào tạo"
+                        "en": "trains",
+                        "vi": "tàu điện, tàu hỏa"
                       },
                       {
                         "en": "private cars",
@@ -485392,6 +485720,10 @@ const ESSAY_DATA = [
                         {
                           "en": "transport sector",
                           "vi": "lĩnh vực giao thông"
+                        },
+                        {
+                          "en": "choose",
+                          "vi": "lựa chọn"
                         }
                       ],
                       [
@@ -485473,6 +485805,10 @@ const ESSAY_DATA = [
                       {
                         "en": "transport sector",
                         "vi": "lĩnh vực giao thông"
+                      },
+                      {
+                        "en": "choose",
+                        "vi": "lựa chọn"
                       },
                       {
                         "en": "limit harmful emissions",
@@ -485579,10 +485915,6 @@ const ESSAY_DATA = [
                         {
                           "en": "spend money on",
                           "vi": "chi tiền cho"
-                        },
-                        {
-                          "en": "need",
-                          "vi": "cần"
                         }
                       ],
                       [
@@ -485662,10 +485994,6 @@ const ESSAY_DATA = [
                       {
                         "en": "spend money on",
                         "vi": "chi tiền cho"
-                      },
-                      {
-                        "en": "need",
-                        "vi": "cần"
                       },
                       {
                         "en": "savings",
@@ -487538,6 +487866,10 @@ const ESSAY_DATA = [
                         {
                           "en": "necessary option",
                           "vi": "lựa chọn cần thiết"
+                        },
+                        {
+                          "en": "require",
+                          "vi": "đòi hỏi, yêu cầu"
                         }
                       ],
                       [
@@ -487611,6 +487943,10 @@ const ESSAY_DATA = [
                       {
                         "en": "necessary option",
                         "vi": "lựa chọn cần thiết"
+                      },
+                      {
+                        "en": "require",
+                        "vi": "đòi hỏi, yêu cầu"
                       },
                       {
                         "en": "encourage",
@@ -492138,6 +492474,10 @@ const ESSAY_DATA = [
                         {
                           "en": "disturbed",
                           "vi": "bị làm phiền"
+                        },
+                        {
+                          "en": "feel",
+                          "vi": "cảm thấy"
                         }
                       ],
                       [
@@ -492199,6 +492539,10 @@ const ESSAY_DATA = [
                         "vi": "bị làm phiền"
                       },
                       {
+                        "en": "feel",
+                        "vi": "cảm thấy"
+                      },
+                      {
                         "en": "interact with",
                         "vi": "tiếp xúc, tương tác với"
                       },
@@ -492257,10 +492601,6 @@ const ESSAY_DATA = [
                         {
                           "en": "on time",
                           "vi": "đúng giờ"
-                        },
-                        {
-                          "en": "give",
-                          "vi": "mang lại, đưa cho"
                         }
                       ],
                       [
@@ -492316,10 +492656,6 @@ const ESSAY_DATA = [
                       {
                         "en": "on time",
                         "vi": "đúng giờ"
-                      },
-                      {
-                        "en": "give",
-                        "vi": "mang lại, đưa cho"
                       },
                       {
                         "en": "deal with",
@@ -493148,6 +493484,10 @@ const ESSAY_DATA = [
                         {
                           "en": "living environment",
                           "vi": "môi trường sống"
+                        },
+                        {
+                          "en": "live",
+                          "vi": "sống"
                         }
                       ],
                       [
@@ -493235,6 +493575,10 @@ const ESSAY_DATA = [
                       {
                         "en": "living environment",
                         "vi": "môi trường sống"
+                      },
+                      {
+                        "en": "live",
+                        "vi": "sống"
                       },
                       {
                         "en": "washing their hands",
@@ -493947,8 +494291,8 @@ const ESSAY_DATA = [
                           "vi": "những áp lực hằng ngày"
                         },
                         {
-                          "en": "help",
-                          "vi": "giúp, giúp đỡ"
+                          "en": "work",
+                          "vi": "công việc"
                         }
                       ],
                       [
@@ -494000,8 +494344,8 @@ const ESSAY_DATA = [
                         "vi": "những áp lực hằng ngày"
                       },
                       {
-                        "en": "help",
-                        "vi": "giúp, giúp đỡ"
+                        "en": "work",
+                        "vi": "công việc"
                       },
                       {
                         "en": "feel relaxed",
@@ -494191,10 +494535,6 @@ const ESSAY_DATA = [
                         {
                           "en": "fun activities",
                           "vi": "hoạt động vui chơi"
-                        },
-                        {
-                          "en": "take part in",
-                          "vi": "tham gia vào"
                         }
                       ],
                       [
@@ -494252,10 +494592,6 @@ const ESSAY_DATA = [
                       {
                         "en": "fun activities",
                         "vi": "hoạt động vui chơi"
-                      },
-                      {
-                        "en": "take part in",
-                        "vi": "tham gia vào"
                       },
                       {
                         "en": "memories",
@@ -494441,6 +494777,10 @@ const ESSAY_DATA = [
                         {
                           "en": "kayaking",
                           "vi": "chèo thuyền kayak"
+                        },
+                        {
+                          "en": "take part in",
+                          "vi": "tham gia vào"
                         }
                       ],
                       [
@@ -494455,6 +494795,10 @@ const ESSAY_DATA = [
                         {
                           "en": "experiences",
                           "vi": "trải nghiệm"
+                        },
+                        {
+                          "en": "make",
+                          "vi": "làm, khiến"
                         }
                       ]
                     ],
@@ -494496,6 +494840,10 @@ const ESSAY_DATA = [
                         "vi": "chèo thuyền kayak"
                       },
                       {
+                        "en": "take part in",
+                        "vi": "tham gia vào"
+                      },
+                      {
                         "en": "interesting",
                         "vi": "thú vị"
                       },
@@ -494506,6 +494854,10 @@ const ESSAY_DATA = [
                       {
                         "en": "experiences",
                         "vi": "trải nghiệm"
+                      },
+                      {
+                        "en": "make",
+                        "vi": "làm, khiến"
                       }
                     ]
                   }
@@ -494569,6 +494921,10 @@ const ESSAY_DATA = [
                         {
                           "en": "a different environment",
                           "vi": "môi trường khác biệt"
+                        },
+                        {
+                          "en": "allow",
+                          "vi": "cho phép"
                         }
                       ],
                       [
@@ -494648,6 +495004,10 @@ const ESSAY_DATA = [
                       {
                         "en": "a different environment",
                         "vi": "môi trường khác biệt"
+                      },
+                      {
+                        "en": "allow",
+                        "vi": "cho phép"
                       },
                       {
                         "en": "recreational activities",
@@ -494766,6 +495126,10 @@ const ESSAY_DATA = [
                         {
                           "en": "cultural differences",
                           "vi": "sự khác biệt văn hóa"
+                        },
+                        {
+                          "en": "experience",
+                          "vi": "trải nghiệm"
                         }
                       ]
                     ],
@@ -494841,6 +495205,10 @@ const ESSAY_DATA = [
                       {
                         "en": "cultural differences",
                         "vi": "sự khác biệt văn hóa"
+                      },
+                      {
+                        "en": "experience",
+                        "vi": "trải nghiệm"
                       }
                     ]
                   },
@@ -495070,6 +495438,10 @@ const ESSAY_DATA = [
                         {
                           "en": "local sellers",
                           "vi": "người bán hàng địa phương"
+                        },
+                        {
+                          "en": "create",
+                          "vi": "tạo ra"
                         }
                       ],
                       [
@@ -495143,6 +495515,10 @@ const ESSAY_DATA = [
                       {
                         "en": "local sellers",
                         "vi": "người bán hàng địa phương"
+                      },
+                      {
+                        "en": "create",
+                        "vi": "tạo ra"
                       },
                       {
                         "en": "make a contribution to",
@@ -496894,10 +497270,6 @@ const ESSAY_DATA = [
                         {
                           "en": "worship ancestors",
                           "vi": "thờ cúng tổ tiên"
-                        },
-                        {
-                          "en": "spend time",
-                          "vi": "dành thời gian"
                         }
                       ],
                       [
@@ -496979,10 +497351,6 @@ const ESSAY_DATA = [
                       {
                         "en": "worship ancestors",
                         "vi": "thờ cúng tổ tiên"
-                      },
-                      {
-                        "en": "spend time",
-                        "vi": "dành thời gian"
                       },
                       {
                         "en": "take part in",
@@ -497103,6 +497471,10 @@ const ESSAY_DATA = [
                         {
                           "en": "limited incomes",
                           "vi": "thu nhập hạn chế"
+                        },
+                        {
+                          "en": "create",
+                          "vi": "tạo ra"
                         }
                       ],
                       [
@@ -497178,6 +497550,10 @@ const ESSAY_DATA = [
                         "vi": "thu nhập hạn chế"
                       },
                       {
+                        "en": "create",
+                        "vi": "tạo ra"
+                      },
+                      {
                         "en": "spend a large amount of money",
                         "vi": "chi một khoản tiền lớn"
                       },
@@ -497228,6 +497604,10 @@ const ESSAY_DATA = [
                         {
                           "en": "large numbers of visitors",
                           "vi": "số lượng lớn du khách"
+                        },
+                        {
+                          "en": "choose",
+                          "vi": "lựa chọn"
                         }
                       ],
                       [
@@ -497309,6 +497689,10 @@ const ESSAY_DATA = [
                       {
                         "en": "large numbers of visitors",
                         "vi": "số lượng lớn du khách"
+                      },
+                      {
+                        "en": "choose",
+                        "vi": "lựa chọn"
                       },
                       {
                         "en": "overcrowding",
@@ -498344,8 +498728,8 @@ const ESSAY_DATA = [
                       "vi": "những áp lực hằng ngày"
                     },
                     {
-                      "en": "help",
-                      "vi": "giúp, giúp đỡ"
+                      "en": "work",
+                      "vi": "công việc"
                     }
                   ],
                   [
@@ -498397,8 +498781,8 @@ const ESSAY_DATA = [
                     "vi": "những áp lực hằng ngày"
                   },
                   {
-                    "en": "help",
-                    "vi": "giúp, giúp đỡ"
+                    "en": "work",
+                    "vi": "công việc"
                   },
                   {
                     "en": "feel relaxed",
@@ -498588,10 +498972,6 @@ const ESSAY_DATA = [
                     {
                       "en": "fun activities",
                       "vi": "hoạt động vui chơi"
-                    },
-                    {
-                      "en": "take part in",
-                      "vi": "tham gia vào"
                     }
                   ],
                   [
@@ -498649,10 +499029,6 @@ const ESSAY_DATA = [
                   {
                     "en": "fun activities",
                     "vi": "hoạt động vui chơi"
-                  },
-                  {
-                    "en": "take part in",
-                    "vi": "tham gia vào"
                   },
                   {
                     "en": "memories",
@@ -498838,6 +499214,10 @@ const ESSAY_DATA = [
                     {
                       "en": "kayaking",
                       "vi": "chèo thuyền kayak"
+                    },
+                    {
+                      "en": "take part in",
+                      "vi": "tham gia vào"
                     }
                   ],
                   [
@@ -498852,6 +499232,10 @@ const ESSAY_DATA = [
                     {
                       "en": "experiences",
                       "vi": "trải nghiệm"
+                    },
+                    {
+                      "en": "make",
+                      "vi": "làm, khiến"
                     }
                   ]
                 ],
@@ -498893,6 +499277,10 @@ const ESSAY_DATA = [
                     "vi": "chèo thuyền kayak"
                   },
                   {
+                    "en": "take part in",
+                    "vi": "tham gia vào"
+                  },
+                  {
                     "en": "interesting",
                     "vi": "thú vị"
                   },
@@ -498903,6 +499291,10 @@ const ESSAY_DATA = [
                   {
                     "en": "experiences",
                     "vi": "trải nghiệm"
+                  },
+                  {
+                    "en": "make",
+                    "vi": "làm, khiến"
                   }
                 ]
               }
@@ -498966,6 +499358,10 @@ const ESSAY_DATA = [
                     {
                       "en": "a different environment",
                       "vi": "môi trường khác biệt"
+                    },
+                    {
+                      "en": "allow",
+                      "vi": "cho phép"
                     }
                   ],
                   [
@@ -499045,6 +499441,10 @@ const ESSAY_DATA = [
                   {
                     "en": "a different environment",
                     "vi": "môi trường khác biệt"
+                  },
+                  {
+                    "en": "allow",
+                    "vi": "cho phép"
                   },
                   {
                     "en": "recreational activities",
@@ -499163,6 +499563,10 @@ const ESSAY_DATA = [
                     {
                       "en": "cultural differences",
                       "vi": "sự khác biệt văn hóa"
+                    },
+                    {
+                      "en": "experience",
+                      "vi": "trải nghiệm"
                     }
                   ]
                 ],
@@ -499238,6 +499642,10 @@ const ESSAY_DATA = [
                   {
                     "en": "cultural differences",
                     "vi": "sự khác biệt văn hóa"
+                  },
+                  {
+                    "en": "experience",
+                    "vi": "trải nghiệm"
                   }
                 ]
               },
@@ -499467,6 +499875,10 @@ const ESSAY_DATA = [
                     {
                       "en": "local sellers",
                       "vi": "người bán hàng địa phương"
+                    },
+                    {
+                      "en": "create",
+                      "vi": "tạo ra"
                     }
                   ],
                   [
@@ -499540,6 +499952,10 @@ const ESSAY_DATA = [
                   {
                     "en": "local sellers",
                     "vi": "người bán hàng địa phương"
+                  },
+                  {
+                    "en": "create",
+                    "vi": "tạo ra"
                   },
                   {
                     "en": "make a contribution to",
@@ -500694,6 +501110,10 @@ const ESSAY_DATA = [
                         {
                           "en": "try new foods",
                           "vi": "thử món ăn mới"
+                        },
+                        {
+                          "en": "want",
+                          "vi": "muốn"
                         }
                       ],
                       [
@@ -500747,6 +501167,10 @@ const ESSAY_DATA = [
                       {
                         "en": "try new foods",
                         "vi": "thử món ăn mới"
+                      },
+                      {
+                        "en": "want",
+                        "vi": "muốn"
                       },
                       {
                         "en": "encourage somebody to",
@@ -501183,6 +501607,10 @@ const ESSAY_DATA = [
                         {
                           "en": "waiting time",
                           "vi": "thời gian chờ đợi"
+                        },
+                        {
+                          "en": "eat",
+                          "vi": "ăn"
                         }
                       ],
                       [
@@ -501201,6 +501629,10 @@ const ESSAY_DATA = [
                         {
                           "en": "between daily activities",
                           "vi": "giữa các hoạt động hằng ngày"
+                        },
+                        {
+                          "en": "need",
+                          "vi": "cần"
                         }
                       ],
                       [
@@ -501264,6 +501696,10 @@ const ESSAY_DATA = [
                         "vi": "thời gian chờ đợi"
                       },
                       {
+                        "en": "eat",
+                        "vi": "ăn"
+                      },
+                      {
                         "en": "convenience",
                         "vi": "sự tiện lợi"
                       },
@@ -501278,6 +501714,10 @@ const ESSAY_DATA = [
                       {
                         "en": "between daily activities",
                         "vi": "giữa các hoạt động hằng ngày"
+                      },
+                      {
+                        "en": "need",
+                        "vi": "cần"
                       },
                       {
                         "en": "more frequently",
@@ -501696,10 +502136,6 @@ const ESSAY_DATA = [
                         {
                           "en": "since childhood",
                           "vi": "từ thời thơ ấu"
-                        },
-                        {
-                          "en": "be interested in",
-                          "vi": "hứng thú, quan tâm đến"
                         }
                       ],
                       [
@@ -501714,6 +502150,10 @@ const ESSAY_DATA = [
                         {
                           "en": "diets",
                           "vi": "chế độ ăn uống"
+                        },
+                        {
+                          "en": "cause",
+                          "vi": "gây ra"
                         }
                       ]
                     ],
@@ -501779,10 +502219,6 @@ const ESSAY_DATA = [
                         "vi": "từ thời thơ ấu"
                       },
                       {
-                        "en": "be interested in",
-                        "vi": "hứng thú, quan tâm đến"
-                      },
-                      {
                         "en": "change in preferences",
                         "vi": "sự thay đổi sở thích"
                       },
@@ -501793,6 +502229,10 @@ const ESSAY_DATA = [
                       {
                         "en": "diets",
                         "vi": "chế độ ăn uống"
+                      },
+                      {
+                        "en": "cause",
+                        "vi": "gây ra"
                       }
                     ]
                   },
@@ -503349,10 +503789,6 @@ const ESSAY_DATA = [
                         {
                           "en": "enjoy traditional dishes",
                           "vi": "thưởng thức món ăn truyền thống"
-                        },
-                        {
-                          "en": "eat",
-                          "vi": "ăn"
                         }
                       ],
                       [
@@ -503381,10 +503817,6 @@ const ESSAY_DATA = [
                         {
                           "en": "traditional dishes",
                           "vi": "món ăn truyền thống"
-                        },
-                        {
-                          "en": "mean",
-                          "vi": "có nghĩa là"
                         }
                       ]
                     ],
@@ -503414,10 +503846,6 @@ const ESSAY_DATA = [
                         "vi": "thưởng thức món ăn truyền thống"
                       },
                       {
-                        "en": "eat",
-                        "vi": "ăn"
-                      },
-                      {
                         "en": "each type of food",
                         "vi": "mỗi loại thức ăn"
                       },
@@ -503440,10 +503868,6 @@ const ESSAY_DATA = [
                       {
                         "en": "traditional dishes",
                         "vi": "món ăn truyền thống"
-                      },
-                      {
-                        "en": "mean",
-                        "vi": "có nghĩa là"
                       }
                     ]
                   }
@@ -505221,6 +505645,10 @@ const ESSAY_DATA = [
                     {
                       "en": "try new foods",
                       "vi": "thử món ăn mới"
+                    },
+                    {
+                      "en": "want",
+                      "vi": "muốn"
                     }
                   ],
                   [
@@ -505274,6 +505702,10 @@ const ESSAY_DATA = [
                   {
                     "en": "try new foods",
                     "vi": "thử món ăn mới"
+                  },
+                  {
+                    "en": "want",
+                    "vi": "muốn"
                   },
                   {
                     "en": "encourage somebody to",
@@ -505710,6 +506142,10 @@ const ESSAY_DATA = [
                     {
                       "en": "waiting time",
                       "vi": "thời gian chờ đợi"
+                    },
+                    {
+                      "en": "eat",
+                      "vi": "ăn"
                     }
                   ],
                   [
@@ -505728,6 +506164,10 @@ const ESSAY_DATA = [
                     {
                       "en": "between daily activities",
                       "vi": "giữa các hoạt động hằng ngày"
+                    },
+                    {
+                      "en": "need",
+                      "vi": "cần"
                     }
                   ],
                   [
@@ -505791,6 +506231,10 @@ const ESSAY_DATA = [
                     "vi": "thời gian chờ đợi"
                   },
                   {
+                    "en": "eat",
+                    "vi": "ăn"
+                  },
+                  {
                     "en": "convenience",
                     "vi": "sự tiện lợi"
                   },
@@ -505805,6 +506249,10 @@ const ESSAY_DATA = [
                   {
                     "en": "between daily activities",
                     "vi": "giữa các hoạt động hằng ngày"
+                  },
+                  {
+                    "en": "need",
+                    "vi": "cần"
                   },
                   {
                     "en": "more frequently",
@@ -506223,10 +506671,6 @@ const ESSAY_DATA = [
                     {
                       "en": "since childhood",
                       "vi": "từ thời thơ ấu"
-                    },
-                    {
-                      "en": "be interested in",
-                      "vi": "hứng thú, quan tâm đến"
                     }
                   ],
                   [
@@ -506241,6 +506685,10 @@ const ESSAY_DATA = [
                     {
                       "en": "diets",
                       "vi": "chế độ ăn uống"
+                    },
+                    {
+                      "en": "cause",
+                      "vi": "gây ra"
                     }
                   ]
                 ],
@@ -506306,10 +506754,6 @@ const ESSAY_DATA = [
                     "vi": "từ thời thơ ấu"
                   },
                   {
-                    "en": "be interested in",
-                    "vi": "hứng thú, quan tâm đến"
-                  },
-                  {
                     "en": "change in preferences",
                     "vi": "sự thay đổi sở thích"
                   },
@@ -506320,6 +506764,10 @@ const ESSAY_DATA = [
                   {
                     "en": "diets",
                     "vi": "chế độ ăn uống"
+                  },
+                  {
+                    "en": "cause",
+                    "vi": "gây ra"
                   }
                 ]
               },
@@ -507428,6 +507876,10 @@ const ESSAY_DATA = [
                     {
                       "en": "study materials",
                       "vi": "tài liệu học tập"
+                    },
+                    {
+                      "en": "pay for",
+                      "vi": "chi trả cho"
                     }
                   ],
                   [
@@ -507481,6 +507933,10 @@ const ESSAY_DATA = [
                   {
                     "en": "study materials",
                     "vi": "tài liệu học tập"
+                  },
+                  {
+                    "en": "pay for",
+                    "vi": "chi trả cho"
                   },
                   {
                     "en": "reduce dependence on",
@@ -507924,8 +508380,8 @@ const ESSAY_DATA = [
                       "vi": "trưởng thành"
                     },
                     {
-                      "en": "become",
-                      "vi": "trở thành"
+                      "en": "help",
+                      "vi": "giúp, giúp đỡ"
                     }
                   ]
                 ],
@@ -507975,8 +508431,8 @@ const ESSAY_DATA = [
                     "vi": "trưởng thành"
                   },
                   {
-                    "en": "become",
-                    "vi": "trở thành"
+                    "en": "help",
+                    "vi": "giúp, giúp đỡ"
                   }
                 ]
               }
@@ -509299,6 +509755,10 @@ const ESSAY_DATA = [
                         {
                           "en": "study materials",
                           "vi": "tài liệu học tập"
+                        },
+                        {
+                          "en": "pay for",
+                          "vi": "chi trả cho"
                         }
                       ],
                       [
@@ -509352,6 +509812,10 @@ const ESSAY_DATA = [
                       {
                         "en": "study materials",
                         "vi": "tài liệu học tập"
+                      },
+                      {
+                        "en": "pay for",
+                        "vi": "chi trả cho"
                       },
                       {
                         "en": "reduce dependence on",
@@ -509795,8 +510259,8 @@ const ESSAY_DATA = [
                           "vi": "trưởng thành"
                         },
                         {
-                          "en": "become",
-                          "vi": "trở thành"
+                          "en": "help",
+                          "vi": "giúp, giúp đỡ"
                         }
                       ]
                     ],
@@ -509846,8 +510310,8 @@ const ESSAY_DATA = [
                         "vi": "trưởng thành"
                       },
                       {
-                        "en": "become",
-                        "vi": "trở thành"
+                        "en": "help",
+                        "vi": "giúp, giúp đỡ"
                       }
                     ]
                   }
@@ -511174,12 +511638,12 @@ const ESSAY_DATA = [
                       ],
                       [
                         {
-                          "en": "may",
-                          "vi": "có thể"
-                        },
-                        {
                           "en": "have a negative effect on",
                           "vi": "có ảnh hưởng tiêu cực đến"
+                        },
+                        {
+                          "en": "negative effect",
+                          "vi": "ảnh hưởng tiêu cực"
                         },
                         {
                           "en": "academic performance",
@@ -511225,12 +511689,12 @@ const ESSAY_DATA = [
                         "vi": "ôn bài"
                       },
                       {
-                        "en": "may",
-                        "vi": "có thể"
-                      },
-                      {
                         "en": "have a negative effect on",
                         "vi": "có ảnh hưởng tiêu cực đến"
+                      },
+                      {
+                        "en": "negative effect",
+                        "vi": "ảnh hưởng tiêu cực"
                       },
                       {
                         "en": "academic performance",
@@ -511798,6 +512262,10 @@ const ESSAY_DATA = [
                         {
                           "en": "graduate on time",
                           "vi": "tốt nghiệp đúng hạn"
+                        },
+                        {
+                          "en": "affect",
+                          "vi": "ảnh hưởng đến"
                         }
                       ]
                     ],
@@ -511881,6 +512349,10 @@ const ESSAY_DATA = [
                       {
                         "en": "graduate on time",
                         "vi": "tốt nghiệp đúng hạn"
+                      },
+                      {
+                        "en": "affect",
+                        "vi": "ảnh hưởng đến"
                       }
                     ]
                   },
@@ -511957,10 +512429,6 @@ const ESSAY_DATA = [
                         {
                           "en": "mental health",
                           "vi": "sức khỏe tinh thần"
-                        },
-                        {
-                          "en": "affect",
-                          "vi": "ảnh hưởng đến"
                         }
                       ],
                       [
@@ -512042,10 +512510,6 @@ const ESSAY_DATA = [
                       {
                         "en": "mental health",
                         "vi": "sức khỏe tinh thần"
-                      },
-                      {
-                        "en": "affect",
-                        "vi": "ảnh hưởng đến"
                       },
                       {
                         "en": "proper rest",
@@ -512412,6 +512876,10 @@ const ESSAY_DATA = [
                         {
                           "en": "requirements",
                           "vi": "yêu cầu"
+                        },
+                        {
+                          "en": "meet",
+                          "vi": "đáp ứng, gặp gỡ"
                         }
                       ],
                       [
@@ -512493,6 +512961,10 @@ const ESSAY_DATA = [
                       {
                         "en": "requirements",
                         "vi": "yêu cầu"
+                      },
+                      {
+                        "en": "meet",
+                        "vi": "đáp ứng, gặp gỡ"
                       },
                       {
                         "en": "examination schedules",
@@ -513591,10 +514063,6 @@ const ESSAY_DATA = [
                     {
                       "en": "complex tasks",
                       "vi": "nhiệm vụ phức tạp"
-                    },
-                    {
-                      "en": "help",
-                      "vi": "giúp, giúp đỡ"
                     }
                   ],
                   [
@@ -513648,10 +514116,6 @@ const ESSAY_DATA = [
                   {
                     "en": "complex tasks",
                     "vi": "nhiệm vụ phức tạp"
-                  },
-                  {
-                    "en": "help",
-                    "vi": "giúp, giúp đỡ"
                   },
                   {
                     "en": "promote",
@@ -514093,6 +514557,10 @@ const ESSAY_DATA = [
                     {
                       "en": "human judgement",
                       "vi": "đánh giá của con người"
+                    },
+                    {
+                      "en": "make decisions",
+                      "vi": "đưa ra quyết định"
                     }
                   ]
                 ],
@@ -514172,6 +514640,10 @@ const ESSAY_DATA = [
                   {
                     "en": "human judgement",
                     "vi": "đánh giá của con người"
+                  },
+                  {
+                    "en": "make decisions",
+                    "vi": "đưa ra quyết định"
                   }
                 ]
               },
@@ -515335,10 +515807,6 @@ const ESSAY_DATA = [
                         {
                           "en": "complex tasks",
                           "vi": "nhiệm vụ phức tạp"
-                        },
-                        {
-                          "en": "help",
-                          "vi": "giúp, giúp đỡ"
                         }
                       ],
                       [
@@ -515392,10 +515860,6 @@ const ESSAY_DATA = [
                       {
                         "en": "complex tasks",
                         "vi": "nhiệm vụ phức tạp"
-                      },
-                      {
-                        "en": "help",
-                        "vi": "giúp, giúp đỡ"
                       },
                       {
                         "en": "promote",
@@ -515837,6 +516301,10 @@ const ESSAY_DATA = [
                         {
                           "en": "human judgement",
                           "vi": "đánh giá của con người"
+                        },
+                        {
+                          "en": "make decisions",
+                          "vi": "đưa ra quyết định"
                         }
                       ]
                     ],
@@ -515916,6 +516384,10 @@ const ESSAY_DATA = [
                       {
                         "en": "human judgement",
                         "vi": "đánh giá của con người"
+                      },
+                      {
+                        "en": "make decisions",
+                        "vi": "đưa ra quyết định"
                       }
                     ]
                   },
@@ -517201,6 +517673,10 @@ const ESSAY_DATA = [
                         {
                           "en": "administration",
                           "vi": "hành chính"
+                        },
+                        {
+                          "en": "perform",
+                          "vi": "thực hiện"
                         }
                       ],
                       [
@@ -517294,6 +517770,10 @@ const ESSAY_DATA = [
                       {
                         "en": "administration",
                         "vi": "hành chính"
+                      },
+                      {
+                        "en": "perform",
+                        "vi": "thực hiện"
                       },
                       {
                         "en": "recruitment demand",
@@ -517583,6 +518063,10 @@ const ESSAY_DATA = [
                         {
                           "en": "unwanted advertising",
                           "vi": "quảng cáo không mong muốn"
+                        },
+                        {
+                          "en": "advertise",
+                          "vi": "quảng cáo"
                         }
                       ],
                       [
@@ -517660,6 +518144,10 @@ const ESSAY_DATA = [
                       {
                         "en": "unwanted advertising",
                         "vi": "quảng cáo không mong muốn"
+                      },
+                      {
+                        "en": "advertise",
+                        "vi": "quảng cáo"
                       },
                       {
                         "en": "be accompanied by",
@@ -517881,6 +518369,10 @@ const ESSAY_DATA = [
                         {
                           "en": "basic technological skills",
                           "vi": "kỹ năng công nghệ cơ bản"
+                        },
+                        {
+                          "en": "require",
+                          "vi": "đòi hỏi, yêu cầu"
                         }
                       ],
                       [
@@ -517962,6 +518454,10 @@ const ESSAY_DATA = [
                       {
                         "en": "basic technological skills",
                         "vi": "kỹ năng công nghệ cơ bản"
+                      },
+                      {
+                        "en": "require",
+                        "vi": "đòi hỏi, yêu cầu"
                       },
                       {
                         "en": "rural areas",
@@ -518620,10 +519116,6 @@ const ESSAY_DATA = [
                     {
                       "en": "cleaning",
                       "vi": "dọn dẹp"
-                    },
-                    {
-                      "en": "cook",
-                      "vi": "nấu ăn"
                     }
                   ],
                   [
@@ -518679,10 +519171,6 @@ const ESSAY_DATA = [
                   {
                     "en": "cleaning",
                     "vi": "dọn dẹp"
-                  },
-                  {
-                    "en": "cook",
-                    "vi": "nấu ăn"
                   },
                   {
                     "en": "spend time",
@@ -521838,10 +522326,6 @@ const ESSAY_DATA = [
                         {
                           "en": "cleaning",
                           "vi": "dọn dẹp"
-                        },
-                        {
-                          "en": "cook",
-                          "vi": "nấu ăn"
                         }
                       ],
                       [
@@ -521897,10 +522381,6 @@ const ESSAY_DATA = [
                       {
                         "en": "cleaning",
                         "vi": "dọn dẹp"
-                      },
-                      {
-                        "en": "cook",
-                        "vi": "nấu ăn"
                       },
                       {
                         "en": "spend time",
@@ -525420,6 +525900,10 @@ const ESSAY_DATA = [
                         {
                           "en": "fully used",
                           "vi": "được sử dụng đầy đủ"
+                        },
+                        {
+                          "en": "stay at home",
+                          "vi": "ở nhà"
                         }
                       ],
                       [
@@ -525507,6 +525991,10 @@ const ESSAY_DATA = [
                       {
                         "en": "fully used",
                         "vi": "được sử dụng đầy đủ"
+                      },
+                      {
+                        "en": "stay at home",
+                        "vi": "ở nhà"
                       },
                       {
                         "en": "take part in",
@@ -525931,10 +526419,6 @@ const ESSAY_DATA = [
                         {
                           "en": "treat each other",
                           "vi": "đối xử với nhau"
-                        },
-                        {
-                          "en": "learn",
-                          "vi": "học, tìm hiểu"
                         }
                       ]
                     ],
@@ -526002,10 +526486,6 @@ const ESSAY_DATA = [
                       {
                         "en": "treat each other",
                         "vi": "đối xử với nhau"
-                      },
-                      {
-                        "en": "learn",
-                        "vi": "học, tìm hiểu"
                       }
                     ]
                   },
